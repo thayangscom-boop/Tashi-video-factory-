@@ -71,12 +71,12 @@
    "t1": 2.04,
    "words": [
     {
-     "w": "IN",
+     "w": "In",
      "s": 0.0,
      "hot": false
     },
     {
-     "w": "MAY",
+     "w": "May",
      "s": 0.18,
      "hot": true
     },
@@ -92,17 +92,17 @@
    "t1": 2.78,
    "words": [
     {
-     "w": "NEW",
+     "w": "New",
      "s": 2.04,
      "hot": false
     },
     {
-     "w": "YORK",
+     "w": "York",
      "s": 2.12,
      "hot": false
     },
     {
-     "w": "WATCHED",
+     "w": "watched",
      "s": 2.36,
      "hot": false
     }
@@ -118,12 +118,12 @@
      "hot": true
     },
     {
-     "w": "ELEPHANTS",
+     "w": "elephants",
      "s": 3.54,
      "hot": true
     },
     {
-     "w": "WALK",
+     "w": "walk",
      "s": 4.08,
      "hot": false
     }
@@ -134,17 +134,17 @@
    "t1": 5.32,
    "words": [
     {
-     "w": "ACROSS",
+     "w": "across",
      "s": 4.48,
      "hot": false
     },
     {
-     "w": "THE",
+     "w": "the",
      "s": 4.84,
      "hot": false
     },
     {
-     "w": "BROOKLYN",
+     "w": "Brooklyn",
      "s": 5.04,
      "hot": false
     }
@@ -155,7 +155,7 @@
    "t1": 6.08,
    "words": [
     {
-     "w": "BRIDGE,",
+     "w": "Bridge,",
      "s": 5.32,
      "hot": false
     }
@@ -166,17 +166,17 @@
    "t1": 6.72,
    "words": [
     {
-     "w": "NOT",
+     "w": "not",
      "s": 6.08,
      "hot": false
     },
     {
-     "w": "FOR",
+     "w": "for",
      "s": 6.44,
      "hot": false
     },
     {
-     "w": "A",
+     "w": "a",
      "s": 6.62,
      "hot": false
     }
@@ -187,7 +187,7 @@
    "t1": 7.5,
    "words": [
     {
-     "w": "PARADE,",
+     "w": "parade,",
      "s": 6.72,
      "hot": false
     }
@@ -198,17 +198,17 @@
    "t1": 8.26,
    "words": [
     {
-     "w": "FOR",
+     "w": "for",
      "s": 7.5,
      "hot": false
     },
     {
-     "w": "A",
+     "w": "a",
      "s": 7.82,
      "hot": false
     },
     {
-     "w": "SAFETY",
+     "w": "safety",
      "s": 8.0,
      "hot": true
     }
@@ -219,7 +219,7 @@
    "t1": 9.56,
    "words": [
     {
-     "w": "TEST.",
+     "w": "test.",
      "s": 8.26,
      "hot": false
     }
@@ -230,17 +230,17 @@
    "t1": 9.94,
    "words": [
     {
-     "w": "THE",
+     "w": "The",
      "s": 9.56,
      "hot": false
     },
     {
-     "w": "BRIDGE",
+     "w": "bridge",
      "s": 9.56,
      "hot": false
     },
     {
-     "w": "HAD",
+     "w": "had",
      "s": 9.78,
      "hot": false
     }
@@ -251,17 +251,17 @@
    "t1": 10.68,
    "words": [
     {
-     "w": "OPENED",
+     "w": "opened",
      "s": 9.94,
      "hot": false
     },
     {
-     "w": "A",
+     "w": "a",
      "s": 10.26,
      "hot": false
     },
     {
-     "w": "YEAR",
+     "w": "year",
      "s": 10.44,
      "hot": false
     }
@@ -272,17 +272,17 @@
    "t1": 11.68,
    "words": [
     {
-     "w": "EARLIER",
+     "w": "earlier",
      "s": 10.68,
      "hot": false
     },
     {
-     "w": "AND",
+     "w": "and",
      "s": 11.16,
      "hot": false
     },
     {
-     "w": "IT",
+     "w": "it",
      "s": 11.58,
      "hot": false
     }
@@ -293,17 +293,17 @@
    "t1": 12.38,
    "words": [
     {
-     "w": "WAS",
+     "w": "was",
      "s": 11.68,
      "hot": false
     },
     {
-     "w": "THE",
+     "w": "the",
      "s": 11.78,
      "hot": false
     },
     {
-     "w": "LONGEST",
+     "w": "longest",
      "s": 11.96,
      "hot": true
     }
@@ -314,17 +314,17 @@
    "t1": 13.46,
    "words": [
     {
-     "w": "SUSPENSION",
+     "w": "suspension",
      "s": 12.38,
      "hot": false
     },
     {
-     "w": "BRIDGE",
+     "w": "bridge",
      "s": 12.8,
      "hot": false
     },
     {
-     "w": "IN",
+     "w": "in",
      "s": 13.2,
      "hot": false
     }
@@ -335,12 +335,12 @@
    "t1": 14.56,
    "words": [
     {
-     "w": "THE",
+     "w": "the",
      "s": 13.46,
      "hot": false
     },
     {
-     "w": "WORLD,",
+     "w": "world,",
      "s": 13.6,
      "hot": true
     }
@@ -351,17 +351,17 @@
    "t1": 15.3,
    "words": [
     {
-     "w": "BUT",
+     "w": "but",
      "s": 14.56,
      "hot": false
     },
     {
-     "w": "PEOPLE",
+     "w": "people",
      "s": 14.76,
      "hot": false
     },
     {
-     "w": "DIDN'T",
+     "w": "didn't",
      "s": 15.0,
      "hot": false
     }
@@ -372,12 +372,12 @@
    "t1": 16.52,
    "words": [
     {
-     "w": "TRUST",
+     "w": "trust",
      "s": 15.3,
      "hot": true
     },
     {
-     "w": "IT.",
+     "w": "it.",
      "s": 15.5,
      "hot": false
     }
@@ -388,7 +388,7 @@
    "t1": 16.92,
    "words": [
     {
-     "w": "THEN,",
+     "w": "Then,",
      "s": 16.52,
      "hot": false
     }
@@ -399,17 +399,17 @@
    "t1": 17.86,
    "words": [
     {
-     "w": "ONE",
+     "w": "one",
      "s": 16.92,
      "hot": false
     },
     {
-     "w": "WEEK",
+     "w": "week",
      "s": 17.34,
      "hot": false
     },
     {
-     "w": "AFTER",
+     "w": "after",
      "s": 17.56,
      "hot": false
     }
@@ -420,12 +420,12 @@
    "t1": 18.86,
    "words": [
     {
-     "w": "OPENING",
+     "w": "opening",
      "s": 17.86,
      "hot": false
     },
     {
-     "w": "DAY,",
+     "w": "day,",
      "s": 18.18,
      "hot": false
     }
@@ -436,17 +436,17 @@
    "t1": 19.74,
    "words": [
     {
-     "w": "A",
+     "w": "a",
      "s": 18.86,
      "hot": false
     },
     {
-     "w": "RUMOR",
+     "w": "rumor",
      "s": 19.04,
      "hot": true
     },
     {
-     "w": "SPREAD",
+     "w": "spread",
      "s": 19.32,
      "hot": false
     }
@@ -457,17 +457,17 @@
    "t1": 20.94,
    "words": [
     {
-     "w": "THROUGH",
+     "w": "through",
      "s": 19.74,
      "hot": false
     },
     {
-     "w": "THE",
+     "w": "the",
      "s": 19.92,
      "hot": false
     },
     {
-     "w": "CROWD.",
+     "w": "crowd.",
      "s": 20.06,
      "hot": false
     }
@@ -478,17 +478,17 @@
    "t1": 21.54,
    "words": [
     {
-     "w": "THE",
+     "w": "The",
      "s": 20.94,
      "hot": false
     },
     {
-     "w": "BRIDGE",
+     "w": "bridge",
      "s": 21.04,
      "hot": false
     },
     {
-     "w": "IS",
+     "w": "is",
      "s": 21.34,
      "hot": false
     }
@@ -499,7 +499,7 @@
    "t1": 22.84,
    "words": [
     {
-     "w": "COLLAPSING!",
+     "w": "collapsing!",
      "s": 21.54,
      "hot": true
     }
@@ -515,12 +515,12 @@
      "hot": false
     },
     {
-     "w": "WOMAN",
+     "w": "woman",
      "s": 23.08,
      "hot": false
     },
     {
-     "w": "SCREAMED",
+     "w": "screamed",
      "s": 23.28,
      "hot": true
     }
@@ -531,17 +531,17 @@
    "t1": 24.88,
    "words": [
     {
-     "w": "ON",
+     "w": "on",
      "s": 23.8,
      "hot": false
     },
     {
-     "w": "THE",
+     "w": "the",
      "s": 24.04,
      "hot": false
     },
     {
-     "w": "STAIRS.",
+     "w": "stairs.",
      "s": 24.18,
      "hot": false
     }
@@ -552,17 +552,17 @@
    "t1": 25.82,
    "words": [
     {
-     "w": "PEOPLE",
+     "w": "People",
      "s": 24.88,
      "hot": false
     },
     {
-     "w": "PANICKED",
+     "w": "panicked",
      "s": 25.08,
      "hot": true
     },
     {
-     "w": "AND",
+     "w": "and",
      "s": 25.54,
      "hot": false
     }
@@ -573,7 +573,7 @@
    "t1": 26.84,
    "words": [
     {
-     "w": "RAN.",
+     "w": "ran.",
      "s": 25.82,
      "hot": false
     }
@@ -584,17 +584,17 @@
    "t1": 27.4,
    "words": [
     {
-     "w": "ABOUT",
+     "w": "About",
      "s": 26.84,
      "hot": false
     },
     {
-     "w": "A",
+     "w": "a",
      "s": 27.0,
      "hot": false
     },
     {
-     "w": "DOZEN",
+     "w": "dozen",
      "s": 27.18,
      "hot": true
     }
@@ -605,17 +605,17 @@
    "t1": 27.92,
    "words": [
     {
-     "w": "OF",
+     "w": "of",
      "s": 27.4,
      "hot": false
     },
     {
-     "w": "THEM",
+     "w": "them",
      "s": 27.6,
      "hot": false
     },
     {
-     "w": "WERE",
+     "w": "were",
      "s": 27.74,
      "hot": false
     }
@@ -626,17 +626,17 @@
    "t1": 29.22,
    "words": [
     {
-     "w": "CRUSHED",
+     "w": "crushed",
      "s": 27.92,
      "hot": false
     },
     {
-     "w": "TO",
+     "w": "to",
      "s": 28.22,
      "hot": false
     },
     {
-     "w": "DEATH.",
+     "w": "death.",
      "s": 28.44,
      "hot": false
     }
@@ -647,17 +647,17 @@
    "t1": 30.1,
    "words": [
     {
-     "w": "THE",
+     "w": "The",
      "s": 29.22,
      "hot": false
     },
     {
-     "w": "BRIDGE",
+     "w": "bridge",
      "s": 29.5,
      "hot": false
     },
     {
-     "w": "NEVER",
+     "w": "never",
      "s": 29.76,
      "hot": true
     }
@@ -668,17 +668,17 @@
    "t1": 31.74,
    "words": [
     {
-     "w": "MOVED",
+     "w": "moved",
      "s": 30.1,
      "hot": false
     },
     {
-     "w": "AN",
+     "w": "an",
      "s": 30.38,
      "hot": false
     },
     {
-     "w": "INCH.",
+     "w": "inch.",
      "s": 30.56,
      "hot": true
     }
@@ -689,17 +689,17 @@
    "t1": 33.22,
    "words": [
     {
-     "w": "FEAR",
+     "w": "Fear",
      "s": 31.74,
      "hot": true
     },
     {
-     "w": "STUCK",
+     "w": "stuck",
      "s": 31.74,
      "hot": false
     },
     {
-     "w": "ANYWAY.",
+     "w": "anyway.",
      "s": 32.14,
      "hot": false
     }
@@ -710,17 +710,17 @@
    "t1": 35.02,
    "words": [
     {
-     "w": "PEOPLE",
+     "w": "People",
      "s": 33.22,
      "hot": false
     },
     {
-     "w": "WOULDN'T",
+     "w": "wouldn't",
      "s": 33.36,
      "hot": false
     },
     {
-     "w": "CROSS.",
+     "w": "cross.",
      "s": 33.84,
      "hot": false
     }
@@ -731,7 +731,7 @@
    "t1": 35.4,
    "words": [
     {
-     "w": "SO,",
+     "w": "So,",
      "s": 35.28,
      "hot": false
     }
@@ -742,7 +742,7 @@
    "t1": 36.38,
    "words": [
     {
-     "w": "SHOWMAN",
+     "w": "showman",
      "s": 35.4,
      "hot": false
     },
@@ -758,17 +758,17 @@
    "t1": 37.0,
    "words": [
     {
-     "w": "BARNUM",
+     "w": "Barnum",
      "s": 36.38,
      "hot": true
     },
     {
-     "w": "MADE",
+     "w": "made",
      "s": 36.6,
      "hot": false
     },
     {
-     "w": "AN",
+     "w": "an",
      "s": 36.84,
      "hot": false
     }
@@ -779,7 +779,7 @@
    "t1": 37.96,
    "words": [
     {
-     "w": "OFFER.",
+     "w": "offer.",
      "s": 37.0,
      "hot": true
     }
@@ -790,17 +790,17 @@
    "t1": 38.52,
    "words": [
     {
-     "w": "LET",
+     "w": "Let",
      "s": 37.96,
      "hot": false
     },
     {
-     "w": "MY",
+     "w": "my",
      "s": 38.0,
      "hot": false
     },
     {
-     "w": "CIRCUS",
+     "w": "circus",
      "s": 38.18,
      "hot": false
     }
@@ -811,17 +811,17 @@
    "t1": 40.04,
    "words": [
     {
-     "w": "WALK",
+     "w": "walk",
      "s": 38.52,
      "hot": false
     },
     {
-     "w": "ACROSS",
+     "w": "across",
      "s": 38.8,
      "hot": false
     },
     {
-     "w": "IT.",
+     "w": "it.",
      "s": 39.08,
      "hot": false
     }
@@ -832,12 +832,12 @@
    "t1": 40.82,
    "words": [
     {
-     "w": "AT",
+     "w": "At",
      "s": 40.04,
      "hot": false
     },
     {
-     "w": "FIRST,",
+     "w": "first,",
      "s": 40.14,
      "hot": false
     }
@@ -848,17 +848,17 @@
    "t1": 41.26,
    "words": [
     {
-     "w": "THE",
+     "w": "the",
      "s": 40.82,
      "hot": false
     },
     {
-     "w": "CITY",
+     "w": "city",
      "s": 40.88,
      "hot": false
     },
     {
-     "w": "SAID",
+     "w": "said",
      "s": 41.02,
      "hot": false
     }
@@ -869,7 +869,7 @@
    "t1": 42.14,
    "words": [
     {
-     "w": "NO.",
+     "w": "no.",
      "s": 41.26,
      "hot": true
     }
@@ -880,7 +880,7 @@
    "t1": 42.6,
    "words": [
     {
-     "w": "THEN,",
+     "w": "Then,",
      "s": 42.14,
      "hot": false
     }
@@ -891,17 +891,17 @@
    "t1": 44.1,
    "words": [
     {
-     "w": "THEY",
+     "w": "they",
      "s": 42.6,
      "hot": false
     },
     {
-     "w": "SAID",
+     "w": "said",
      "s": 42.84,
      "hot": false
     },
     {
-     "w": "YES.",
+     "w": "yes.",
      "s": 43.02,
      "hot": true
     }
@@ -912,17 +912,17 @@
    "t1": 44.68,
    "words": [
     {
-     "w": "ON",
+     "w": "On",
      "s": 44.1,
      "hot": false
     },
     {
-     "w": "THE",
+     "w": "the",
      "s": 44.26,
      "hot": false
     },
     {
-     "w": "EVENING",
+     "w": "evening",
      "s": 44.38,
      "hot": false
     }
@@ -933,17 +933,17 @@
    "t1": 46.32,
    "words": [
     {
-     "w": "OF",
+     "w": "of",
      "s": 44.68,
      "hot": false
     },
     {
-     "w": "MAY",
+     "w": "May",
      "s": 44.88,
      "hot": true
     },
     {
-     "w": "17TH,",
+     "w": "17th,",
      "s": 45.1,
      "hot": true
     }
@@ -954,17 +954,17 @@
    "t1": 47.06,
    "words": [
     {
-     "w": "THOUSANDS",
+     "w": "thousands",
      "s": 46.32,
      "hot": true
     },
     {
-     "w": "LINED",
+     "w": "lined",
      "s": 46.46,
      "hot": false
     },
     {
-     "w": "THE",
+     "w": "the",
      "s": 46.9,
      "hot": false
     }
@@ -975,7 +975,7 @@
    "t1": 48.2,
    "words": [
     {
-     "w": "RIVERBANK.",
+     "w": "riverbank.",
      "s": 47.06,
      "hot": false
     }
@@ -986,12 +986,12 @@
    "t1": 49.16,
    "words": [
     {
-     "w": "BARNUM'S",
+     "w": "Barnum's",
      "s": 48.2,
      "hot": false
     },
     {
-     "w": "ELEPHANTS,",
+     "w": "elephants,",
      "s": 48.52,
      "hot": true
     }
@@ -1002,17 +1002,17 @@
    "t1": 49.62,
    "words": [
     {
-     "w": "LED",
+     "w": "led",
      "s": 49.16,
      "hot": false
     },
     {
-     "w": "BY",
+     "w": "by",
      "s": 49.3,
      "hot": false
     },
     {
-     "w": "THEIR",
+     "w": "their",
      "s": 49.5,
      "hot": false
     }
@@ -1023,7 +1023,7 @@
    "t1": 50.42,
    "words": [
     {
-     "w": "HANDLERS,",
+     "w": "handlers,",
      "s": 49.62,
      "hot": false
     }
@@ -1034,17 +1034,17 @@
    "t1": 51.12,
    "words": [
     {
-     "w": "WALKED",
+     "w": "walked",
      "s": 50.42,
      "hot": false
     },
     {
-     "w": "ONTO",
+     "w": "onto",
      "s": 50.64,
      "hot": false
     },
     {
-     "w": "THE",
+     "w": "the",
      "s": 50.9,
      "hot": false
     }
@@ -1055,17 +1055,17 @@
    "t1": 52.16,
    "words": [
     {
-     "w": "BRIDGE",
+     "w": "bridge",
      "s": 51.12,
      "hot": false
     },
     {
-     "w": "ONE",
+     "w": "one",
      "s": 51.36,
      "hot": false
     },
     {
-     "w": "AFTER",
+     "w": "after",
      "s": 51.8,
      "hot": false
     }
@@ -1076,17 +1076,17 @@
    "t1": 53.4,
    "words": [
     {
-     "w": "ANOTHER",
+     "w": "another",
      "s": 52.16,
      "hot": false
     },
     {
-     "w": "WITH",
+     "w": "with",
      "s": 52.54,
      "hot": false
     },
     {
-     "w": "CAMELS",
+     "w": "camels",
      "s": 52.98,
      "hot": true
     }
@@ -1097,12 +1097,12 @@
    "t1": 54.46,
    "words": [
     {
-     "w": "BEHIND",
+     "w": "behind",
      "s": 53.4,
      "hot": false
     },
     {
-     "w": "THEM.",
+     "w": "them.",
      "s": 53.7,
      "hot": false
     }
@@ -1113,17 +1113,17 @@
    "t1": 55.82,
    "words": [
     {
-     "w": "THE",
+     "w": "The",
      "s": 54.46,
      "hot": false
     },
     {
-     "w": "BRIDGE",
+     "w": "bridge",
      "s": 54.66,
      "hot": false
     },
     {
-     "w": "HELD,",
+     "w": "held,",
      "s": 54.94,
      "hot": true
     }
@@ -1134,12 +1134,12 @@
    "t1": 57.1,
    "words": [
     {
-     "w": "EVERY",
+     "w": "every",
      "s": 55.82,
      "hot": true
     },
     {
-     "w": "STEP.",
+     "w": "step.",
      "s": 56.3,
      "hot": true
     }
@@ -1150,17 +1150,17 @@
    "t1": 57.9,
    "words": [
     {
-     "w": "AND",
+     "w": "And",
      "s": 57.1,
      "hot": false
     },
     {
-     "w": "NEW",
+     "w": "New",
      "s": 57.44,
      "hot": false
     },
     {
-     "w": "YORKERS",
+     "w": "Yorkers",
      "s": 57.58,
      "hot": false
     }
@@ -1171,17 +1171,17 @@
    "t1": 59.84,
    "words": [
     {
-     "w": "STARTED",
+     "w": "started",
      "s": 57.9,
      "hot": false
     },
     {
-     "w": "CROSSING",
+     "w": "crossing",
      "s": 58.44,
      "hot": true
     },
     {
-     "w": "AGAIN.",
+     "w": "again.",
      "s": 58.78,
      "hot": false
     }
@@ -1197,12 +1197,12 @@
      "hot": false
     },
     {
-     "w": "CIRCUS",
+     "w": "circus",
      "s": 59.96,
      "hot": false
     },
     {
-     "w": "STUNT.",
+     "w": "stunt.",
      "s": 60.28,
      "hot": false
     }
@@ -1218,12 +1218,12 @@
      "hot": false
     },
     {
-     "w": "VERY",
+     "w": "very",
      "s": 61.22,
      "hot": false
     },
     {
-     "w": "BIG,",
+     "w": "big,",
      "s": 61.58,
      "hot": false
     }
@@ -1234,17 +1234,17 @@
    "t1": 64.02,
    "words": [
     {
-     "w": "VERY",
+     "w": "very",
      "s": 62.36,
      "hot": false
     },
     {
-     "w": "HEAVY",
+     "w": "heavy",
      "s": 62.64,
      "hot": false
     },
     {
-     "w": "PROOF.",
+     "w": "proof.",
      "s": 63.0,
      "hot": true
     }
@@ -1255,17 +1255,17 @@
    "t1": 64.46,
    "words": [
     {
-     "w": "AND",
+     "w": "And",
      "s": 64.02,
      "hot": false
     },
     {
-     "w": "THE",
+     "w": "the",
      "s": 64.12,
      "hot": false
     },
     {
-     "w": "BRIDGE",
+     "w": "bridge",
      "s": 64.24,
      "hot": false
     }
@@ -1276,17 +1276,17 @@
    "t1": 65.46,
    "words": [
     {
-     "w": "IS",
+     "w": "is",
      "s": 64.46,
      "hot": false
     },
     {
-     "w": "STILL",
+     "w": "still",
      "s": 64.88,
      "hot": false
     },
     {
-     "w": "STANDING",
+     "w": "standing",
      "s": 65.12,
      "hot": true
     }
@@ -1297,7 +1297,7 @@
    "t1": 66.6,
    "words": [
     {
-     "w": "TODAY.",
+     "w": "today.",
      "s": 65.46,
      "hot": false
     }
