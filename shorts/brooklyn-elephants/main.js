@@ -169,8 +169,8 @@ const SHOT = {
   panic(t) { env(t, 'panic', 'day', V(-225, 12, 0)); const runners = [C.gossip, C.widow, C.mayor, C.clerk, ...A.ped]; const end = t > 27.55;
     if (!end) runners.forEach((c, i) => { const x = -204 - i * 2.1 - 6.4 * (t - 24.7), z = -4.5 + (i * 1.9) % 9; runAt(c, x, stepY(x), z, -HALFPI + (i % 2 ? 0.2 : -0.2), t, i); face(c, 'shout'); arm(c, 'Left', Lw(c, 0.35, 1.2 + 0.2 * Math.sin(t * 9 + i), 0.1)); });
     dustB.forEach((d, i) => { const ph = ((t * 0.9 + i / 16) % 1); d.visible = !end; d.position.set(-205 - 6.4 * (t - 24.7) * (0.5 + rnd(i) * 0.5) - ph * 4, stepY(-215) - 6 * rnd(i), (rnd(i * 3) - 0.5) * 8); d.scale.setScalar(0.8 + ph * 2.2); d.material.opacity = (1 - ph) * 0.3; });
-    hatP.visible = bonnetP.visible = t > 26.4; bonnetP.position.set(-249.6, 0.9, 0.5); hatP.position.set(-253.2, 0.9, -1.3); hatP.rotation.z = 1.2; bonnetP.rotation.x = 0.4;
-    const f = seg(t, 27.4, 28.2); const sh = !end ? shake(t, 0.03) : V(0, 0, 0); look(V(lerp(-238, -256, f), lerp(8.5, 2.4, f), lerp(-10.5, -4, f)).add(sh), V(lerp(-222, -250, f), lerp(12, 1, f), lerp(0, 0.4, f)), lerp(60, 48, f)); },
+    hatP.visible = bonnetP.visible = t > 26.4; bonnetP.position.set(-247.6, 0.9, 0.5); hatP.position.set(-250.8, 0.9, -1.3); bonnetP.scale.setScalar(1.4); hatP.scale.setScalar(1.4); hatP.rotation.z = 1.2; bonnetP.rotation.x = 0.4;
+    const f = seg(t, 27.4, 28.2); const sh = !end ? shake(t, 0.03) : V(0, 0, 0); look(V(lerp(-236, -256, f), lerp(18, 4.2, f), lerp(-17, -5, f)).add(sh), V(lerp(-226, -250, f), lerp(11, 1.2, f), lerp(0, 0.4, f)), lerp(58, 50, f)); },
   // 11 (28.5-31.7) — the bridge never moved an inch: calm, locked-off, towers and cables
   still(t) { env(t, 'day', 'day', V(0, 25, 0)); look(V(-98, 22, 66 - (t - 28.5) * 1.5), V(-12, 34, 0), 48); },
   // 12 (31.7-35.2) — fear stuck: people walk away from the empty entrance
@@ -218,7 +218,7 @@ const SHOT = {
   proof(t) { env(t, 'gold', 'gold', V(0, 24, 0), { lamps: 1.3 }); const g = putEl(2, 0, PROM, 0, HALFPI * 1.0, t, { moving: 0, nod: 0.2 }); handler(A.hand[2], g, 1, t, 0); idle(A.hand[2], t); arm(A.hand[2], 'Left', g.localToWorld(V(1.05, 1.55, 1.2))); const a = lerp(-0.5, 1.0, seg(t, 61.1, 64)), r = lerp(9, 16, seg(t, 61.1, 64));
     look(V(Math.sin(a) * r * 1.0, lerp(PROM + 1.1, PROM + 7, seg(t, 61.1, 64)), -Math.cos(a) * r), V(0, PROM + 1.6, 0), 52); },
   // 25 (64-66.2) — and it is still standing: lit at night, crane up and back
-  standing(t) { env(t, 'night', 'night', V(0, 25, 0), { lamps: 2.0 }); look(mv(t, 64, 66.2, V(-30, 30, 78), V(-60, 62, 178)), V(0, 30, 0), 48); },
+  standing(t) { env(t, 'dusk', 'dusk', V(0, 25, 0), { lamps: 2.6 }); look(mv(t, 64, 66.2, V(-40, 34, 84), V(-70, 70, 190)), V(0, 32, 0), 48); },
 };
 function setupDesk(T0, t) { table.visible = paper.visible = stampP.visible = true; table.position.set(T0.x, DECK + 0.45, T0.z); paper.position.set(T0.x - 0.2, DECK + 0.92, T0.z + 0.1); }
 
