@@ -164,9 +164,9 @@ const SHOT = {
     look(mv(t, 9.4, 13.6, V(-58, 38, 66), V(36, 42, 58)), V(0, 54, -40), 56); },
   // 6 (13.6-16.3) — but people didn't trust it: three of them at the foot of the stairs look up, unconvinced, and walk away
   distrust(t) { env(t, 'day', 'day', V(-250, 2, 0)); crowdOn('streetW'); A.ped.slice(0, 3).forEach((c, i) => { const z = -1.5 + i * 1.5, x = -254 + (i === 1 ? 0.4 : 0), away = seg(t, 15.4 + i * 0.12, 16.0 + i * 0.12);
-      if (away > 0.05) { walkAt(c, x - away * 2.6, 0.6, z, -HALFPI, away * 2.6 + i); } else { place(c, x, 0.6, z, HALFPI + (i - 1) * 0.15); idle(c, t + i); headTurn(c, i === 1 ? 0.45 * Math.sin(t * 6) : 0, -0.32); }
+      if (away > 0.05) { walkAt(c, x - away * 2.6, 0.6, z, -HALFPI, away * 2.6 + i); } else { place(c, x, 0.6, z, -HALFPI + 0.35 + (i - 1) * 0.15); idle(c, t + i); headTurn(c, i === 1 ? 0.45 * Math.sin(t * 6) : (i ? -0.9 : 0.9) * seg(t, 13.9, 14.3), -0.25); }
       face(c, ['suspL', 'worried', 'suspR'][i]); if (i === 2 && away < 0.05) arm(c, 'Right', headC(c).add(V(0.05, -0.18, 0.18))); });
-    look(V(-248.6, 2.4, 0.5), V(-256, 2.3, 0), 50); },
+    look(V(-261.5, 2.1, 2.8), V(-251, 3.3, -0.6), 50); },
   // 7 (16.3-20.9) — one week after opening day: a rumor passes down a line of people; a board counts the days
   rumor(t) { env(t, 'day', 'day', V(-128, PROM, 0)); const row = [C.gossip, C.widow, A.ped[2], A.ped[3], A.ped[0]]; row.forEach((c, i) => { const x = -127.6 + i * 1.6, whisp = seg(t, 16.9 + i * 0.85, 17.4 + i * 0.85), hear = i > 0 ? seg(t, 16.9 + (i - 1) * 0.85, 17.4 + (i - 1) * 0.85) : 0;
       place(c, x, PROM, 0.4, Math.PI); idle(c, t + i); face(c, whisp > 0.5 ? 'worried' : hear > 0.5 ? 'shocked' : 'neutral'); headTurn(c, (i < row.length - 1 ? 0.65 * whisp : 0) - 0.65 * hear, 0.1);
