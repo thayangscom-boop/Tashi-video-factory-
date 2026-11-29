@@ -111,7 +111,7 @@ while t0 < DUR:
 fo = int(1.4 * SR); mus[-fo:] *= np.linspace(1, 0, fo); amb[-fo:] *= np.linspace(1, 0.3, fo)
 
 envv = np.convolve(np.abs(vo), np.ones(int(0.25 * SR)) / int(0.25 * SR), 'same'); duck = 1 - 0.6 * np.clip(envv / 0.05, 0, 1)
-BG_SFX, BG_AMB, BG_MUS = 0.42, 0.36, 0.3     # background kept low under the voice (owner, 2026-11-28)
+BG_SFX, BG_AMB, BG_MUS = 0.6, 0.5, 0.42     # background kept low under the voice (owner, 2026-11-28)
 mix = vo + BG_SFX * sfx * (0.6 + 0.4 * duck) + BG_AMB * amb * (0.7 + 0.3 * duck) + BG_MUS * mus * duck
 rms = lambda x: float(np.sqrt(np.mean(x ** 2)) + 1e-12); print('voice vs background (dB):', round(20 * np.log10(rms(vo) / rms(mix - vo)), 1))
 mix /= max(np.abs(mix).max() / 0.95, 1)
