@@ -1,0 +1,1247 @@
+{
+ "dur": 46.6,
+ "cuts": [
+  0,
+  2.1,
+  3.15,
+  6.2,
+  8.75,
+  11.85,
+  14.25,
+  17.4,
+  19.2,
+  23.95,
+  27.2,
+  30.1,
+  34.25,
+  39.35,
+  44.8
+ ],
+ "shots": [
+  "forge",
+  "kingR",
+  "kingB",
+  "war",
+  "weapons",
+  "march",
+  "front",
+  "nobody",
+  "week",
+  "night",
+  "question",
+  "answer",
+  "paradox",
+  "iron",
+  "end"
+ ],
+ "ev": {
+  "hits": [
+   0.25,
+   0.7,
+   1.15
+  ],
+  "show": 1.45,
+  "handR": 2.4,
+  "handB": 3.6,
+  "glare": 5.0,
+  "raiseR": 9.1,
+  "raiseB": 10.6,
+  "answer": 32.8,
+  "impact": 37.9,
+  "plain": 41.1
+ },
+ "captions": [
+  {
+   "t0": 0.0,
+   "t1": 0.76,
+   "words": [
+    {
+     "w": "A",
+     "s": 0.0,
+     "hot": false
+    },
+    {
+     "w": "blacksmith",
+     "s": 0.18,
+     "hot": false
+    },
+    {
+     "w": "sold",
+     "s": 0.52,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 0.76,
+   "t1": 1.36,
+   "words": [
+    {
+     "w": "a",
+     "s": 0.76,
+     "hot": false
+    },
+    {
+     "w": "spear",
+     "s": 0.92,
+     "hot": false
+    },
+    {
+     "w": "that",
+     "s": 1.16,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 1.36,
+   "t1": 2.16,
+   "words": [
+    {
+     "w": "could",
+     "s": 1.36,
+     "hot": false
+    },
+    {
+     "w": "pierce",
+     "s": 1.48,
+     "hot": false
+    },
+    {
+     "w": "anything",
+     "s": 1.72,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 2.16,
+   "t1": 3.22,
+   "words": [
+    {
+     "w": "to",
+     "s": 2.16,
+     "hot": false
+    },
+    {
+     "w": "one",
+     "s": 2.5,
+     "hot": false
+    },
+    {
+     "w": "king,",
+     "s": 2.74,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 3.22,
+   "t1": 3.76,
+   "words": [
+    {
+     "w": "and",
+     "s": 3.22,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 3.4,
+     "hot": false
+    },
+    {
+     "w": "shield",
+     "s": 3.56,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 3.76,
+   "t1": 4.58,
+   "words": [
+    {
+     "w": "that",
+     "s": 3.76,
+     "hot": false
+    },
+    {
+     "w": "nothing",
+     "s": 4.0,
+     "hot": false
+    },
+    {
+     "w": "could",
+     "s": 4.32,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 4.58,
+   "t1": 5.16,
+   "words": [
+    {
+     "w": "pierce",
+     "s": 4.58,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 4.82,
+     "hot": false
+    },
+    {
+     "w": "his",
+     "s": 5.04,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 5.16,
+   "t1": 6.32,
+   "words": [
+    {
+     "w": "worst",
+     "s": 5.16,
+     "hot": false
+    },
+    {
+     "w": "enemy.",
+     "s": 5.46,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 6.32,
+   "t1": 6.8,
+   "words": [
+    {
+     "w": "The",
+     "s": 6.32,
+     "hot": false
+    },
+    {
+     "w": "two",
+     "s": 6.4,
+     "hot": false
+    },
+    {
+     "w": "kingdoms",
+     "s": 6.6,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 6.8,
+   "t1": 7.34,
+   "words": [
+    {
+     "w": "had",
+     "s": 6.8,
+     "hot": false
+    },
+    {
+     "w": "been",
+     "s": 7.08,
+     "hot": false
+    },
+    {
+     "w": "at",
+     "s": 7.2,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 7.34,
+   "t1": 7.84,
+   "words": [
+    {
+     "w": "war",
+     "s": 7.34,
+     "hot": false
+    },
+    {
+     "w": "for",
+     "s": 7.52,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 7.72,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 7.84,
+   "t1": 8.84,
+   "words": [
+    {
+     "w": "hundred",
+     "s": 7.84,
+     "hot": false
+    },
+    {
+     "w": "years,",
+     "s": 8.18,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 8.84,
+   "t1": 9.7,
+   "words": [
+    {
+     "w": "and",
+     "s": 8.84,
+     "hot": false
+    },
+    {
+     "w": "now",
+     "s": 9.04,
+     "hot": false
+    },
+    {
+     "w": "each",
+     "s": 9.3,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 9.7,
+   "t1": 10.74,
+   "words": [
+    {
+     "w": "king",
+     "s": 9.7,
+     "hot": false
+    },
+    {
+     "w": "finally",
+     "s": 9.96,
+     "hot": false
+    },
+    {
+     "w": "had",
+     "s": 10.42,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 10.74,
+   "t1": 11.26,
+   "words": [
+    {
+     "w": "the",
+     "s": 10.74,
+     "hot": false
+    },
+    {
+     "w": "weapon",
+     "s": 10.88,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 11.04,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 11.26,
+   "t1": 11.96,
+   "words": [
+    {
+     "w": "end",
+     "s": 11.26,
+     "hot": false
+    },
+    {
+     "w": "it.",
+     "s": 11.46,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 11.96,
+   "t1": 12.72,
+   "words": [
+    {
+     "w": "So",
+     "s": 11.96,
+     "hot": false
+    },
+    {
+     "w": "both",
+     "s": 12.14,
+     "hot": false
+    },
+    {
+     "w": "armies",
+     "s": 12.4,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 12.72,
+   "t1": 13.42,
+   "words": [
+    {
+     "w": "marched",
+     "s": 12.72,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 13.02,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 13.28,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 13.42,
+   "t1": 14.32,
+   "words": [
+    {
+     "w": "same",
+     "s": 13.42,
+     "hot": false
+    },
+    {
+     "w": "field,",
+     "s": 13.66,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 14.32,
+   "t1": 14.86,
+   "words": [
+    {
+     "w": "the",
+     "s": 14.32,
+     "hot": false
+    },
+    {
+     "w": "spear",
+     "s": 14.46,
+     "hot": false
+    },
+    {
+     "w": "at",
+     "s": 14.7,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 14.86,
+   "t1": 15.18,
+   "words": [
+    {
+     "w": "the",
+     "s": 14.86,
+     "hot": false
+    },
+    {
+     "w": "front",
+     "s": 14.94,
+     "hot": false
+    },
+    {
+     "w": "of",
+     "s": 15.06,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 15.18,
+   "t1": 15.6,
+   "words": [
+    {
+     "w": "one,",
+     "s": 15.18,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 15.6,
+   "t1": 16.16,
+   "words": [
+    {
+     "w": "and",
+     "s": 15.6,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 15.82,
+     "hot": false
+    },
+    {
+     "w": "shield",
+     "s": 16.0,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 16.16,
+   "t1": 16.64,
+   "words": [
+    {
+     "w": "at",
+     "s": 16.16,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 16.4,
+     "hot": false
+    },
+    {
+     "w": "front",
+     "s": 16.5,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 16.64,
+   "t1": 17.5,
+   "words": [
+    {
+     "w": "of",
+     "s": 16.64,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 16.74,
+     "hot": false
+    },
+    {
+     "w": "other.",
+     "s": 16.84,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 17.5,
+   "t1": 19.3,
+   "words": [
+    {
+     "w": "Then",
+     "s": 17.5,
+     "hot": false
+    },
+    {
+     "w": "nobody",
+     "s": 17.78,
+     "hot": false
+    },
+    {
+     "w": "moved.",
+     "s": 18.46,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 19.3,
+   "t1": 20.08,
+   "words": [
+    {
+     "w": "A",
+     "s": 19.3,
+     "hot": false
+    },
+    {
+     "w": "whole",
+     "s": 19.5,
+     "hot": false
+    },
+    {
+     "w": "week",
+     "s": 19.76,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 20.08,
+   "t1": 20.74,
+   "words": [
+    {
+     "w": "went",
+     "s": 20.08,
+     "hot": false
+    },
+    {
+     "w": "by",
+     "s": 20.28,
+     "hot": false
+    },
+    {
+     "w": "with",
+     "s": 20.54,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 20.74,
+   "t1": 22.08,
+   "words": [
+    {
+     "w": "10,000",
+     "s": 20.74,
+     "hot": false
+    },
+    {
+     "w": "soldiers",
+     "s": 21.46,
+     "hot": false
+    },
+    {
+     "w": "just",
+     "s": 21.78,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 22.08,
+   "t1": 22.92,
+   "words": [
+    {
+     "w": "staring",
+     "s": 22.08,
+     "hot": false
+    },
+    {
+     "w": "at",
+     "s": 22.52,
+     "hot": false
+    },
+    {
+     "w": "two",
+     "s": 22.7,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 22.92,
+   "t1": 24.08,
+   "words": [
+    {
+     "w": "pieces",
+     "s": 22.92,
+     "hot": false
+    },
+    {
+     "w": "of",
+     "s": 23.12,
+     "hot": false
+    },
+    {
+     "w": "metal.",
+     "s": 23.32,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 24.08,
+   "t1": 24.88,
+   "words": [
+    {
+     "w": "One",
+     "s": 24.08,
+     "hot": false
+    },
+    {
+     "w": "night,",
+     "s": 24.26,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 24.88,
+   "t1": 25.76,
+   "words": [
+    {
+     "w": "each",
+     "s": 24.88,
+     "hot": false
+    },
+    {
+     "w": "king",
+     "s": 25.1,
+     "hot": false
+    },
+    {
+     "w": "secretly",
+     "s": 25.32,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 25.76,
+   "t1": 26.56,
+   "words": [
+    {
+     "w": "sent",
+     "s": 25.76,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 26.08,
+     "hot": false
+    },
+    {
+     "w": "messenger",
+     "s": 26.56,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 26.56,
+   "t1": 27.32,
+   "words": [
+    {
+     "w": "to",
+     "s": 26.56,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 26.74,
+     "hot": false
+    },
+    {
+     "w": "blacksmith",
+     "s": 26.86,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 27.32,
+   "t1": 27.96,
+   "words": [
+    {
+     "w": "with",
+     "s": 27.32,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 27.52,
+     "hot": false
+    },
+    {
+     "w": "same",
+     "s": 27.68,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 27.96,
+   "t1": 28.8,
+   "words": [
+    {
+     "w": "question,",
+     "s": 27.96,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 28.8,
+   "t1": 29.36,
+   "words": [
+    {
+     "w": "which",
+     "s": 28.8,
+     "hot": false
+    },
+    {
+     "w": "one",
+     "s": 29.02,
+     "hot": false
+    },
+    {
+     "w": "is",
+     "s": 29.22,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 29.36,
+   "t1": 30.18,
+   "words": [
+    {
+     "w": "real?",
+     "s": 29.36,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 30.18,
+   "t1": 30.56,
+   "words": [
+    {
+     "w": "And",
+     "s": 30.18,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 30.22,
+     "hot": false
+    },
+    {
+     "w": "both",
+     "s": 30.34,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 30.56,
+   "t1": 31.06,
+   "words": [
+    {
+     "w": "of",
+     "s": 30.56,
+     "hot": false
+    },
+    {
+     "w": "them,",
+     "s": 30.7,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 31.06,
+   "t1": 31.46,
+   "words": [
+    {
+     "w": "he",
+     "s": 31.06,
+     "hot": false
+    },
+    {
+     "w": "gave",
+     "s": 31.16,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 31.28,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 31.46,
+   "t1": 32.8,
+   "words": [
+    {
+     "w": "same",
+     "s": 31.46,
+     "hot": false
+    },
+    {
+     "w": "answer,",
+     "s": 31.72,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 32.8,
+   "t1": 33.62,
+   "words": [
+    {
+     "w": "attack",
+     "s": 32.8,
+     "hot": false
+    },
+    {
+     "w": "and",
+     "s": 32.98,
+     "hot": false
+    },
+    {
+     "w": "find",
+     "s": 33.4,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 33.62,
+   "t1": 34.36,
+   "words": [
+    {
+     "w": "out.",
+     "s": 33.62,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 34.36,
+   "t1": 34.98,
+   "words": [
+    {
+     "w": "You",
+     "s": 34.36,
+     "hot": false
+    },
+    {
+     "w": "see,",
+     "s": 34.44,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 34.98,
+   "t1": 35.46,
+   "words": [
+    {
+     "w": "a",
+     "s": 34.98,
+     "hot": false
+    },
+    {
+     "w": "spear",
+     "s": 35.02,
+     "hot": false
+    },
+    {
+     "w": "that",
+     "s": 35.24,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 35.46,
+   "t1": 36.58,
+   "words": [
+    {
+     "w": "pierces",
+     "s": 35.46,
+     "hot": false
+    },
+    {
+     "w": "anything",
+     "s": 35.78,
+     "hot": false
+    },
+    {
+     "w": "and",
+     "s": 36.24,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 36.58,
+   "t1": 37.34,
+   "words": [
+    {
+     "w": "a",
+     "s": 36.58,
+     "hot": false
+    },
+    {
+     "w": "shield",
+     "s": 36.7,
+     "hot": false
+    },
+    {
+     "w": "nothing",
+     "s": 36.94,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 37.34,
+   "t1": 38.46,
+   "words": [
+    {
+     "w": "can",
+     "s": 37.34,
+     "hot": false
+    },
+    {
+     "w": "pierce",
+     "s": 37.54,
+     "hot": false
+    },
+    {
+     "w": "can't",
+     "s": 37.88,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 38.46,
+   "t1": 39.46,
+   "words": [
+    {
+     "w": "both",
+     "s": 38.46,
+     "hot": false
+    },
+    {
+     "w": "exist.",
+     "s": 38.58,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 39.46,
+   "t1": 40.14,
+   "words": [
+    {
+     "w": "So",
+     "s": 39.46,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 39.62,
+     "hot": false
+    },
+    {
+     "w": "blacksmith",
+     "s": 39.74,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 40.14,
+   "t1": 40.86,
+   "words": [
+    {
+     "w": "made",
+     "s": 40.14,
+     "hot": false
+    },
+    {
+     "w": "both",
+     "s": 40.38,
+     "hot": false
+    },
+    {
+     "w": "out",
+     "s": 40.68,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 40.86,
+   "t1": 41.54,
+   "words": [
+    {
+     "w": "of",
+     "s": 40.86,
+     "hot": false
+    },
+    {
+     "w": "plain",
+     "s": 41.1,
+     "hot": false
+    },
+    {
+     "w": "old",
+     "s": 41.3,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 41.54,
+   "t1": 42.14,
+   "words": [
+    {
+     "w": "iron,",
+     "s": 41.54,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 42.14,
+   "t1": 42.96,
+   "words": [
+    {
+     "w": "knowing",
+     "s": 42.14,
+     "hot": false
+    },
+    {
+     "w": "neither",
+     "s": 42.38,
+     "hot": false
+    },
+    {
+     "w": "king",
+     "s": 42.66,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 42.96,
+   "t1": 43.6,
+   "words": [
+    {
+     "w": "would",
+     "s": 42.96,
+     "hot": false
+    },
+    {
+     "w": "dare",
+     "s": 43.14,
+     "hot": false
+    },
+    {
+     "w": "be",
+     "s": 43.42,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 43.6,
+   "t1": 44.08,
+   "words": [
+    {
+     "w": "the",
+     "s": 43.6,
+     "hot": false
+    },
+    {
+     "w": "first",
+     "s": 43.72,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 43.9,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 44.08,
+   "t1": 44.9,
+   "words": [
+    {
+     "w": "find",
+     "s": 44.08,
+     "hot": false
+    },
+    {
+     "w": "out.",
+     "s": 44.24,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 44.9,
+   "t1": 45.56,
+   "words": [
+    {
+     "w": "And",
+     "s": 44.9,
+     "hot": false
+    },
+    {
+     "w": "that's",
+     "s": 45.06,
+     "hot": false
+    },
+    {
+     "w": "how",
+     "s": 45.42,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 45.56,
+   "t1": 46.02,
+   "words": [
+    {
+     "w": "he",
+     "s": 45.56,
+     "hot": false
+    },
+    {
+     "w": "ended",
+     "s": 45.7,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 45.88,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 46.02,
+   "t1": 47.04,
+   "words": [
+    {
+     "w": "war.",
+     "s": 46.02,
+     "hot": false
+    }
+   ]
+  }
+ ]
+}

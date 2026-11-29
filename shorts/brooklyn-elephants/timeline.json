@@ -1,0 +1,1307 @@
+{
+ "dur": 66.2,
+ "cuts": [
+  0,
+  2.0,
+  6.0,
+  7.5,
+  9.4,
+  13.6,
+  16.3,
+  20.9,
+  22.8,
+  24.7,
+  28.5,
+  31.7,
+  35.2,
+  37.9,
+  40.0,
+  42.1,
+  44.1,
+  46.3,
+  48.2,
+  52.0,
+  54.4,
+  57.0,
+  59.8,
+  61.1,
+  64.0
+ ],
+ "shots": [
+  "hookFoot",
+  "elephantLine",
+  "parade",
+  "test",
+  "opening",
+  "distrust",
+  "rumor",
+  "shout",
+  "scream",
+  "panic",
+  "still",
+  "fear",
+  "barnum",
+  "offer",
+  "no",
+  "yes",
+  "evening",
+  "banks",
+  "procession",
+  "camels",
+  "held",
+  "crossing",
+  "stunt",
+  "proof",
+  "standing"
+ ],
+ "ev": {
+  "shout": 21.54,
+  "scream": 23.28,
+  "run": 25.0,
+  "noStamp": 41.26,
+  "yesStamp": 43.02,
+  "step": [
+   54.9,
+   56.3
+  ]
+ },
+ "captions": [
+  {
+   "t0": 0.0,
+   "t1": 2.04,
+   "words": [
+    {
+     "w": "In",
+     "s": 0.0,
+     "hot": false
+    },
+    {
+     "w": "May",
+     "s": 0.18,
+     "hot": true
+    },
+    {
+     "w": "1884,",
+     "s": 0.44,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 2.04,
+   "t1": 2.78,
+   "words": [
+    {
+     "w": "New",
+     "s": 2.04,
+     "hot": false
+    },
+    {
+     "w": "York",
+     "s": 2.12,
+     "hot": false
+    },
+    {
+     "w": "watched",
+     "s": 2.36,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 2.78,
+   "t1": 4.48,
+   "words": [
+    {
+     "w": "21",
+     "s": 2.78,
+     "hot": true
+    },
+    {
+     "w": "elephants",
+     "s": 3.54,
+     "hot": true
+    },
+    {
+     "w": "walk",
+     "s": 4.08,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 4.48,
+   "t1": 5.32,
+   "words": [
+    {
+     "w": "across",
+     "s": 4.48,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 4.84,
+     "hot": false
+    },
+    {
+     "w": "Brooklyn",
+     "s": 5.04,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 5.32,
+   "t1": 6.08,
+   "words": [
+    {
+     "w": "Bridge,",
+     "s": 5.32,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 6.08,
+   "t1": 6.72,
+   "words": [
+    {
+     "w": "not",
+     "s": 6.08,
+     "hot": false
+    },
+    {
+     "w": "for",
+     "s": 6.44,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 6.62,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 6.72,
+   "t1": 7.5,
+   "words": [
+    {
+     "w": "parade,",
+     "s": 6.72,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 7.5,
+   "t1": 8.26,
+   "words": [
+    {
+     "w": "for",
+     "s": 7.5,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 7.82,
+     "hot": false
+    },
+    {
+     "w": "safety",
+     "s": 8.0,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 8.26,
+   "t1": 9.56,
+   "words": [
+    {
+     "w": "test.",
+     "s": 8.26,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 9.56,
+   "t1": 9.94,
+   "words": [
+    {
+     "w": "The",
+     "s": 9.56,
+     "hot": false
+    },
+    {
+     "w": "bridge",
+     "s": 9.56,
+     "hot": false
+    },
+    {
+     "w": "had",
+     "s": 9.78,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 9.94,
+   "t1": 10.68,
+   "words": [
+    {
+     "w": "opened",
+     "s": 9.94,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 10.26,
+     "hot": false
+    },
+    {
+     "w": "year",
+     "s": 10.44,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 10.68,
+   "t1": 11.68,
+   "words": [
+    {
+     "w": "earlier",
+     "s": 10.68,
+     "hot": false
+    },
+    {
+     "w": "and",
+     "s": 11.16,
+     "hot": false
+    },
+    {
+     "w": "it",
+     "s": 11.58,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 11.68,
+   "t1": 12.38,
+   "words": [
+    {
+     "w": "was",
+     "s": 11.68,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 11.78,
+     "hot": false
+    },
+    {
+     "w": "longest",
+     "s": 11.96,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 12.38,
+   "t1": 13.46,
+   "words": [
+    {
+     "w": "suspension",
+     "s": 12.38,
+     "hot": false
+    },
+    {
+     "w": "bridge",
+     "s": 12.8,
+     "hot": false
+    },
+    {
+     "w": "in",
+     "s": 13.2,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 13.46,
+   "t1": 14.56,
+   "words": [
+    {
+     "w": "the",
+     "s": 13.46,
+     "hot": false
+    },
+    {
+     "w": "world,",
+     "s": 13.6,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 14.56,
+   "t1": 15.3,
+   "words": [
+    {
+     "w": "but",
+     "s": 14.56,
+     "hot": false
+    },
+    {
+     "w": "people",
+     "s": 14.76,
+     "hot": false
+    },
+    {
+     "w": "didn't",
+     "s": 15.0,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 15.3,
+   "t1": 16.52,
+   "words": [
+    {
+     "w": "trust",
+     "s": 15.3,
+     "hot": true
+    },
+    {
+     "w": "it.",
+     "s": 15.5,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 16.52,
+   "t1": 16.92,
+   "words": [
+    {
+     "w": "Then,",
+     "s": 16.52,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 16.92,
+   "t1": 17.86,
+   "words": [
+    {
+     "w": "one",
+     "s": 16.92,
+     "hot": false
+    },
+    {
+     "w": "week",
+     "s": 17.34,
+     "hot": false
+    },
+    {
+     "w": "after",
+     "s": 17.56,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 17.86,
+   "t1": 18.86,
+   "words": [
+    {
+     "w": "opening",
+     "s": 17.86,
+     "hot": false
+    },
+    {
+     "w": "day,",
+     "s": 18.18,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 18.86,
+   "t1": 19.74,
+   "words": [
+    {
+     "w": "a",
+     "s": 18.86,
+     "hot": false
+    },
+    {
+     "w": "rumor",
+     "s": 19.04,
+     "hot": true
+    },
+    {
+     "w": "spread",
+     "s": 19.32,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 19.74,
+   "t1": 20.94,
+   "words": [
+    {
+     "w": "through",
+     "s": 19.74,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 19.92,
+     "hot": false
+    },
+    {
+     "w": "crowd.",
+     "s": 20.06,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 20.94,
+   "t1": 21.54,
+   "words": [
+    {
+     "w": "The",
+     "s": 20.94,
+     "hot": false
+    },
+    {
+     "w": "bridge",
+     "s": 21.04,
+     "hot": false
+    },
+    {
+     "w": "is",
+     "s": 21.34,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 21.54,
+   "t1": 22.84,
+   "words": [
+    {
+     "w": "collapsing!",
+     "s": 21.54,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 22.84,
+   "t1": 23.8,
+   "words": [
+    {
+     "w": "A",
+     "s": 22.84,
+     "hot": false
+    },
+    {
+     "w": "woman",
+     "s": 23.08,
+     "hot": false
+    },
+    {
+     "w": "screamed",
+     "s": 23.28,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "t1": 24.88,
+   "words": [
+    {
+     "w": "on",
+     "s": 23.8,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 24.04,
+     "hot": false
+    },
+    {
+     "w": "stairs.",
+     "s": 24.18,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 24.88,
+   "t1": 25.82,
+   "words": [
+    {
+     "w": "People",
+     "s": 24.88,
+     "hot": false
+    },
+    {
+     "w": "panicked",
+     "s": 25.08,
+     "hot": true
+    },
+    {
+     "w": "and",
+     "s": 25.54,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 25.82,
+   "t1": 26.84,
+   "words": [
+    {
+     "w": "ran.",
+     "s": 25.82,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 26.84,
+   "t1": 27.4,
+   "words": [
+    {
+     "w": "About",
+     "s": 26.84,
+     "hot": false
+    },
+    {
+     "w": "a",
+     "s": 27.0,
+     "hot": false
+    },
+    {
+     "w": "dozen",
+     "s": 27.18,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 27.4,
+   "t1": 27.92,
+   "words": [
+    {
+     "w": "of",
+     "s": 27.4,
+     "hot": false
+    },
+    {
+     "w": "them",
+     "s": 27.6,
+     "hot": false
+    },
+    {
+     "w": "were",
+     "s": 27.74,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 27.92,
+   "t1": 29.22,
+   "words": [
+    {
+     "w": "crushed",
+     "s": 27.92,
+     "hot": false
+    },
+    {
+     "w": "to",
+     "s": 28.22,
+     "hot": false
+    },
+    {
+     "w": "death.",
+     "s": 28.44,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 29.22,
+   "t1": 30.1,
+   "words": [
+    {
+     "w": "The",
+     "s": 29.22,
+     "hot": false
+    },
+    {
+     "w": "bridge",
+     "s": 29.5,
+     "hot": false
+    },
+    {
+     "w": "never",
+     "s": 29.76,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 30.1,
+   "t1": 31.74,
+   "words": [
+    {
+     "w": "moved",
+     "s": 30.1,
+     "hot": false
+    },
+    {
+     "w": "an",
+     "s": 30.38,
+     "hot": false
+    },
+    {
+     "w": "inch.",
+     "s": 30.56,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 31.74,
+   "t1": 33.22,
+   "words": [
+    {
+     "w": "Fear",
+     "s": 31.74,
+     "hot": true
+    },
+    {
+     "w": "stuck",
+     "s": 31.74,
+     "hot": false
+    },
+    {
+     "w": "anyway.",
+     "s": 32.14,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 33.22,
+   "t1": 35.02,
+   "words": [
+    {
+     "w": "People",
+     "s": 33.22,
+     "hot": false
+    },
+    {
+     "w": "wouldn't",
+     "s": 33.36,
+     "hot": false
+    },
+    {
+     "w": "cross.",
+     "s": 33.84,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 35.28,
+   "t1": 35.4,
+   "words": [
+    {
+     "w": "So,",
+     "s": 35.28,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 35.4,
+   "t1": 36.38,
+   "words": [
+    {
+     "w": "showman",
+     "s": 35.4,
+     "hot": false
+    },
+    {
+     "w": "P.T.",
+     "s": 35.76,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 36.38,
+   "t1": 37.0,
+   "words": [
+    {
+     "w": "Barnum",
+     "s": 36.38,
+     "hot": true
+    },
+    {
+     "w": "made",
+     "s": 36.6,
+     "hot": false
+    },
+    {
+     "w": "an",
+     "s": 36.84,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 37.0,
+   "t1": 37.96,
+   "words": [
+    {
+     "w": "offer.",
+     "s": 37.0,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 37.96,
+   "t1": 38.52,
+   "words": [
+    {
+     "w": "Let",
+     "s": 37.96,
+     "hot": false
+    },
+    {
+     "w": "my",
+     "s": 38.0,
+     "hot": false
+    },
+    {
+     "w": "circus",
+     "s": 38.18,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 38.52,
+   "t1": 40.04,
+   "words": [
+    {
+     "w": "walk",
+     "s": 38.52,
+     "hot": false
+    },
+    {
+     "w": "across",
+     "s": 38.8,
+     "hot": false
+    },
+    {
+     "w": "it.",
+     "s": 39.08,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 40.04,
+   "t1": 40.82,
+   "words": [
+    {
+     "w": "At",
+     "s": 40.04,
+     "hot": false
+    },
+    {
+     "w": "first,",
+     "s": 40.14,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 40.82,
+   "t1": 41.26,
+   "words": [
+    {
+     "w": "the",
+     "s": 40.82,
+     "hot": false
+    },
+    {
+     "w": "city",
+     "s": 40.88,
+     "hot": false
+    },
+    {
+     "w": "said",
+     "s": 41.02,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 41.26,
+   "t1": 42.14,
+   "words": [
+    {
+     "w": "no.",
+     "s": 41.26,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 42.14,
+   "t1": 42.6,
+   "words": [
+    {
+     "w": "Then,",
+     "s": 42.14,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 42.6,
+   "t1": 44.1,
+   "words": [
+    {
+     "w": "they",
+     "s": 42.6,
+     "hot": false
+    },
+    {
+     "w": "said",
+     "s": 42.84,
+     "hot": false
+    },
+    {
+     "w": "yes.",
+     "s": 43.02,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 44.1,
+   "t1": 44.68,
+   "words": [
+    {
+     "w": "On",
+     "s": 44.1,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 44.26,
+     "hot": false
+    },
+    {
+     "w": "evening",
+     "s": 44.38,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 44.68,
+   "t1": 46.32,
+   "words": [
+    {
+     "w": "of",
+     "s": 44.68,
+     "hot": false
+    },
+    {
+     "w": "May",
+     "s": 44.88,
+     "hot": true
+    },
+    {
+     "w": "17th,",
+     "s": 45.1,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 46.32,
+   "t1": 47.06,
+   "words": [
+    {
+     "w": "thousands",
+     "s": 46.32,
+     "hot": true
+    },
+    {
+     "w": "lined",
+     "s": 46.46,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 46.9,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 47.06,
+   "t1": 48.2,
+   "words": [
+    {
+     "w": "riverbank.",
+     "s": 47.06,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 48.2,
+   "t1": 49.16,
+   "words": [
+    {
+     "w": "Barnum's",
+     "s": 48.2,
+     "hot": false
+    },
+    {
+     "w": "elephants,",
+     "s": 48.52,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 49.16,
+   "t1": 49.62,
+   "words": [
+    {
+     "w": "led",
+     "s": 49.16,
+     "hot": false
+    },
+    {
+     "w": "by",
+     "s": 49.3,
+     "hot": false
+    },
+    {
+     "w": "their",
+     "s": 49.5,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 49.62,
+   "t1": 50.42,
+   "words": [
+    {
+     "w": "handlers,",
+     "s": 49.62,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 50.42,
+   "t1": 51.12,
+   "words": [
+    {
+     "w": "walked",
+     "s": 50.42,
+     "hot": false
+    },
+    {
+     "w": "onto",
+     "s": 50.64,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 50.9,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 51.12,
+   "t1": 52.16,
+   "words": [
+    {
+     "w": "bridge",
+     "s": 51.12,
+     "hot": false
+    },
+    {
+     "w": "one",
+     "s": 51.36,
+     "hot": false
+    },
+    {
+     "w": "after",
+     "s": 51.8,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 52.16,
+   "t1": 53.4,
+   "words": [
+    {
+     "w": "another",
+     "s": 52.16,
+     "hot": false
+    },
+    {
+     "w": "with",
+     "s": 52.54,
+     "hot": false
+    },
+    {
+     "w": "camels",
+     "s": 52.98,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 53.4,
+   "t1": 54.46,
+   "words": [
+    {
+     "w": "behind",
+     "s": 53.4,
+     "hot": false
+    },
+    {
+     "w": "them.",
+     "s": 53.7,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 54.46,
+   "t1": 55.82,
+   "words": [
+    {
+     "w": "The",
+     "s": 54.46,
+     "hot": false
+    },
+    {
+     "w": "bridge",
+     "s": 54.66,
+     "hot": false
+    },
+    {
+     "w": "held,",
+     "s": 54.94,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 55.82,
+   "t1": 57.1,
+   "words": [
+    {
+     "w": "every",
+     "s": 55.82,
+     "hot": true
+    },
+    {
+     "w": "step.",
+     "s": 56.3,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 57.1,
+   "t1": 57.9,
+   "words": [
+    {
+     "w": "And",
+     "s": 57.1,
+     "hot": false
+    },
+    {
+     "w": "New",
+     "s": 57.44,
+     "hot": false
+    },
+    {
+     "w": "Yorkers",
+     "s": 57.58,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 57.9,
+   "t1": 59.84,
+   "words": [
+    {
+     "w": "started",
+     "s": 57.9,
+     "hot": false
+    },
+    {
+     "w": "crossing",
+     "s": 58.44,
+     "hot": true
+    },
+    {
+     "w": "again.",
+     "s": 58.78,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 59.84,
+   "t1": 61.18,
+   "words": [
+    {
+     "w": "A",
+     "s": 59.84,
+     "hot": false
+    },
+    {
+     "w": "circus",
+     "s": 59.96,
+     "hot": false
+    },
+    {
+     "w": "stunt.",
+     "s": 60.28,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 61.18,
+   "t1": 62.36,
+   "words": [
+    {
+     "w": "A",
+     "s": 61.18,
+     "hot": false
+    },
+    {
+     "w": "very",
+     "s": 61.22,
+     "hot": false
+    },
+    {
+     "w": "big,",
+     "s": 61.58,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 62.36,
+   "t1": 64.02,
+   "words": [
+    {
+     "w": "very",
+     "s": 62.36,
+     "hot": false
+    },
+    {
+     "w": "heavy",
+     "s": 62.64,
+     "hot": false
+    },
+    {
+     "w": "proof.",
+     "s": 63.0,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 64.02,
+   "t1": 64.46,
+   "words": [
+    {
+     "w": "And",
+     "s": 64.02,
+     "hot": false
+    },
+    {
+     "w": "the",
+     "s": 64.12,
+     "hot": false
+    },
+    {
+     "w": "bridge",
+     "s": 64.24,
+     "hot": false
+    }
+   ]
+  },
+  {
+   "t0": 64.46,
+   "t1": 65.46,
+   "words": [
+    {
+     "w": "is",
+     "s": 64.46,
+     "hot": false
+    },
+    {
+     "w": "still",
+     "s": 64.88,
+     "hot": false
+    },
+    {
+     "w": "standing",
+     "s": 65.12,
+     "hot": true
+    }
+   ]
+  },
+  {
+   "t0": 65.46,
+   "t1": 66.6,
+   "words": [
+    {
+     "w": "today.",
+     "s": 65.46,
+     "hot": false
+    }
+   ]
+  }
+ ]
+}
