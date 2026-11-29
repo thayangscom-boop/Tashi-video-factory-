@@ -60,3 +60,14 @@ signs on unlit materials so they always read, captions kept out of faces (y > 12
 
 Render: `node scripts/render.mjs TashiStreet out/street/v.mp4 0 281 1 4` (~13 min on 4 CPU cores), then
 `python audio/street_test.py <voice_dir> mix.wav` and mux with `-map 0:v:0 -map 1:a:0`.
+
+## "The Wave That Drowned Boston in Molasses" (`src/videos/molasses/`, composition `MolassesShort`)
+68.3 s, 29 shots, 1919 North End set. Pipeline used (repeatable for the next story):
+1. `voice/molasses/script.json` → Piper TTS per line → faster-whisper word times → `timeline.json` (gaps per line).
+2. `timing.ts` (generated): line + word times and the caption groups (l1 | bold | *accent*), one group per word onset.
+3. `mshots.ts`: shot list (screen time → story clock E), cameras, lens, impact kicks, labels, flash.
+4. `boston.ts`: the set (tenements + shops, cobbles, El railway, riveted tank with paint/burst, harbor, firehouse,
+   present-day park), the molasses wave (extruded curling profile + flowing texture + crest spray) and the cast per shot.
+5. `toon.ts`: Tashi heads + props `bucket`, `jar`, `["brush", k]`; fx `fxGoo`, `fxRivet`, `fxSmell`.
+6. `audio/molasses_mix.py`: voice + skill-synth SFX + rag/pad score, ducked; then `ffmpeg loudnorm I=-12 TP=-1`.
+Render: `node scripts/render.mjs MolassesShort out/molasses/v.mp4 0 2049 1 4` (~55 min on 4 cores).
