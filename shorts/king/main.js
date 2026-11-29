@@ -6,7 +6,7 @@ import { makeStickRig } from '/.claude/skills/claude-3d-animated-shorts/engine/s
 import { makePost } from '/.claude/skills/claude-3d-animated-shorts/engine/post.js';
 import { makeCast, poses, V, clamp, eio, seg, lerp, yawTo } from './cast.js';
 import { buildWorld, tm, ctex, spear, shield, INKRES } from './sets.js';
-import { inkAll } from '../brooklyn-elephants/sets.js';
+import { inkAll, makeSign } from '../brooklyn-elephants/sets.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 
 const ENG = '/.claude/skills/claude-3d-animated-shorts/engine';
@@ -33,6 +33,7 @@ const LOOK = {
   dusk: { exp: 0.62, sat: 1.15, con: 1.16, warm: 0.1, vig: 0.95, sun: '#ff9a70', si: 1.8, hemi: 0.5, dir: [0.8, 0.2, 0.4], e: 70 },
   night: { exp: 0.85, sat: 1.15, con: 1.15, warm: -0.02, vig: 0.9, sun: '#a8bcf0', si: 1.6, hemi: 0.7, dir: [0.3, 0.6, 0.6], e: 60 },
   forge: { exp: 0.8, sat: 1.2, con: 1.1, warm: 0.12, vig: 0.85, sun: '#ffd9a8', si: 2.0, hemi: 0.7, dir: [0.3, 0.7, 0.8], e: 14 },
+  nforge: { exp: 0.74, sat: 1.15, con: 1.12, warm: 0.14, vig: 0.95, sun: '#ffb070', si: 1.7, hemi: 0.5, dir: [0.2, 0.5, 0.9], e: 14 },
   moon: { exp: 0.5, sat: 1.05, con: 1.18, warm: -0.18, vig: 1.05, sun: '#7a98ff', si: 1.1, hemi: 0.25, dir: [-0.4, 0.7, -0.6], e: 30 },
   panic: { exp: 0.68, sat: 1.0, con: 1.18, warm: -0.03, vig: 1.0, sun: '#c8d4e8', si: 1.8, hemi: 0.6, dir: [-0.4, 0.7, 0.5], e: 40 } };
 const setLook = (n, focus, mix) => { const l = LOOK[n]; const m = mix ? LOOK[mix[0]] : null, k = mix ? mix[1] : 0; const L = (a) => m ? lerp(l[a], m[a], k) : l[a];
@@ -65,6 +66,8 @@ const sparks = (t, hits, at) => { let best = null; for (const h of hits) if (t >
   for (let i = 0; i < SPK.n; i++) { const a = rnd(i * 3 + best) * 6.283, v = 1.5 + rnd(i * 7) * 3, up = 1 + rnd(i * 11) * 2.5; p.setXYZ(i, at.x + Math.cos(a) * v * tt, at.y + up * tt - 4.9 * tt * tt, at.z + Math.sin(a) * v * tt); } p.needsUpdate = true; SPK.pt.material.opacity = 1 - tt / 0.6; };
 const boulders = [0, 1, 2].map(() => { const b = new THREE.Mesh(new THREE.DodecahedronGeometry(1.6, 1), tm('#8a8478')); b.castShadow = true; scene.add(b); return b; }); inkAll(props, 1.3);
 const smoke = Array.from({ length: 18 }, () => { const s = new THREE.Mesh(new THREE.SphereGeometry(1, 10, 8), new THREE.MeshBasicMaterial({ color: '#8a8480', transparent: true, opacity: 0.5, depthWrite: false })); scene.add(s); return s; });
+const warSign = makeSign('YEARS|AT WAR', { value: '98', cols: ['#b02a2e', '#2a5aa8'], tsize: 84 }); scene.add(warSign.g); warSign.g.position.set(-5, 0, 36.7); warSign.g.rotation.y = 0.99; inkAll(warSign.g, 1.3);
+const nest = new THREE.Group(); scene.add(nest); { const n = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.06, 8, 14), tm('#8a6a3a')); n.rotation.x = Math.PI / 2; nest.add(n); const b = new THREE.Mesh(new THREE.SphereGeometry(0.11, 12, 10), tm('#3a8ad8')); b.position.y = 0.1; b.scale.z = 1.3; nest.add(b); const hd = new THREE.Mesh(new THREE.SphereGeometry(0.075, 10, 8), tm('#3a8ad8')); hd.position.set(0, 0.2, 0.1); nest.add(hd); const bk = new THREE.Mesh(new THREE.ConeGeometry(0.03, 0.08, 6), tm('#f2a020')); bk.rotation.x = Math.PI / 2; bk.position.set(0, 0.2, 0.2); nest.add(bk); const br = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), tm('#f08a50')); br.position.set(0, 0.07, 0.1); nest.add(br); nest.userData.head = hd; } inkAll(nest, 1.2);
 // in-world tally board (days of the stand-off)
 const tallyCv = document.createElement('canvas'); tallyCv.width = 512; tallyCv.height = 384; const tallyT = new THREE.CanvasTexture(tallyCv); tallyT.colorSpace = THREE.SRGBColorSpace; let tallyN = -1;
 const setTally = n => { if (n === tallyN) return; tallyN = n; const g = tallyCv.getContext('2d'); g.fillStyle = '#8a5a34'; g.fillRect(0, 0, 512, 384); for (let i = 0; i < 8; i++) { g.fillStyle = 'rgba(60,30,12,0.18)'; g.fillRect(0, i * 48, 512, 3); } g.strokeStyle = '#4a2a14'; g.lineWidth = 16; g.strokeRect(8, 8, 496, 368);
@@ -111,8 +114,9 @@ function letterFade(t, t0, t1) { const a = clamp((t - t0) / (t1 - t0)); if (a <=
 
 /* ---------- helpers ---------- */
 const ALL = C.all; const EVN = TL.ev;
-const hideAll = () => { ALL.forEach(c => { c.root.visible = false; c.root.rotation.set(0, 0, 0); if (c.hat) c.hat.visible = true; }); [spR, shB, spIron, shIron, champSp, champSh, hammer, coin, sack, glint, tally, ...sweat, ...boulders, ...smoke].forEach(m => (m.visible = false)); SPK.pt.visible = false; W3.armyR.visible = W3.armyB.visible = false; };
-let SKYNOW = 'day'; const env = (t, look, sky, focus, o = {}) => { setLook(look, focus, o.mix); scene.environmentIntensity = look === 'moon' ? 0.1 : 0.45; SKYNOW = sky; W3.update(t, { look: sky }); const L2 = ['forge', 'moon'].includes(look) ? 'gold' : look; W3.sunS.position.copy(V(...LOOK[L2].dir).normalize().multiplyScalar(900)).setY(Math.max(70, LOOK[L2].dir[1] * 800)); };
+const hideAll = () => { ALL.forEach(c => { c.root.visible = false; c.root.rotation.set(0, 0, 0); if (c.hat) c.hat.visible = true; }); [spR, shB, spIron, shIron, champSp, champSh, hammer, coin, sack, glint, tally, warSign.g, nest, ...sweat, ...boulders, ...smoke].forEach(m => (m.visible = false)); SPK.pt.visible = false; W3.armyR.visible = W3.armyB.visible = false; armyInk(true); };
+function armyInk(v) { for (const a of [W3.armyR, W3.armyB]) a.children.forEach(c => { if (c.material && c.material.isShaderMaterial) c.visible = v; }); }
+let SKYNOW = 'day'; const env = (t, look, sky, focus, o = {}) => { setLook(look, focus, o.mix); scene.environmentIntensity = look === 'moon' ? 0.1 : 0.45; SKYNOW = sky; W3.update(t, { look: sky }); const L2 = ['forge', 'moon', 'nforge'].includes(look) ? 'gold' : look; W3.sunS.position.copy(V(...LOOK[L2].dir).normalize().multiplyScalar(900)).setY(Math.max(70, LOOK[L2].dir[1] * 800)); };
 const walkAt = (c, x, y, z, ry, dist) => { place(c, x, y, z, ry); SR.clipAt(c, 'walk', ((dist / c.root.scale.x) / WS) % WD); };
 const runAt = (c, x, y, z, ry, t, k = 0) => { place(c, x, y, z, ry); SR.clipAt(c, 'run', (t + k * 0.17) * 1.7); };
 const hold = (prop, p, ry = 0, rx = 0, rz = 0) => { prop.visible = true; prop.position.copy(p); prop.rotation.set(rx, ry, rz, 'YXZ'); };
@@ -139,14 +143,15 @@ const SHOT = {
     if (t < EVN.show) hammering(s, t, EVN.hits); else { const up = seg(t, EVN.show, EVN.show + 0.3); const hp = Lw(s, -0.3, lerp(1.0, 1.7, up), 0.3); arm(s, 'Right', hp); arm(s, 'Left', Lw(s, 0.3, 0.95, 0.3)); hold(spR, hp.clone().add(V(0, -1.6, 0))); glint.visible = up > 0.6; glint.position.copy(hp).add(V(0, 1.85, 0.05)); glint.scale.setScalar(0.9 * (0.8 + 0.2 * Math.sin(t * 30))); }
     look(V(0.85, 2.1, SZ + 3.9 - t * 0.3), V(0.6, 1.65, SZ - 0.2), 48); dof = camera.position.distanceTo(headC(s)); apt = 0.008; },
   // 2 (2.1-3.15) — "to one king": the red king takes the spear, delighted
-  kingR(t) { env(t, 'forge', 'gold', V(0, 1, SZ)); const k = C.kingR; const s = counter(t, k, 'spear', 2.15); face(s, 'smug'); face(k, 'happy'); look(V(1.4, 1.85, SZ + 4.4), V(1.4, 1.55, SZ + 0.6), 46); },
+  kingR(t) { env(t, 'forge', 'gold', V(0, 1, SZ)); const k = C.kingR; const s = counter(t, k, 'spear', 2.15); face(s, 'smug'); face(k, 'happy'); look(V(0.9, 1.6, SZ + 4.4), V(1.3, 1.65, SZ + 0.3), 50); },
   // 3 (3.15-6.2) — "...and a shield nothing could pierce, to his worst enemy": the blue king, then the smith's sly grin
   kingB(t) { env(t, 'forge', 'gold', V(0, 1, SZ)); const k = C.kingB; const s = counter(t, k, 'shield', 3.3); face(k, t < EVN.glare ? 'smug' : 'suspL'); face(s, t < 5.3 ? 'neutral' : 'smug');
-    if (t < 5.25) look(V(1.4, 1.85, SZ + 4.4 - (t - 3.15) * 0.3), V(1.4, 1.55, SZ + 0.6), 46); else { look(V(0.9, 1.85, SZ + 2.4), headC(s).add(V(0, -0.05, 0)), 40); dof = 2.2; apt = 0.012; } },
+    if (t < 5.25) look(V(1.6 + (t - 3.15) * 0.15, 1.75, SZ + 4.4), V(1.35, 1.5, SZ + 0.3), 50); else { look(V(0.9, 1.85, SZ + 2.4), headC(s).add(V(0, -0.05, 0)), 40); dof = 2.2; apt = 0.012; } },
   // 4 (6.2-8.75) — a hundred years of war: boulders fly between the two castles; a whip pan from red to blue
-  war(t) { env(t, 'day', 'day', V(0, 10, -40)); const yaw = lerp(-0.62, 0.62, seg(t, 7.35, 7.7)); const tg = V(Math.sin(yaw) * 220, 22, 40 - Math.cos(yaw) * 140);
+  war(t) { env(t, 'day', 'day', V(0, 10, -40)); const yaw = lerp(-0.62, 0.62, seg(t, 7.9, 8.2)); const tg = V(Math.sin(yaw) * 220, 22, 40 - Math.cos(yaw) * 140);
     boulders.forEach((b, i) => { const u = ((t - 6.2) * 0.45 + i * 0.36) % 1, dir = i % 2 ? 1 : -1; b.visible = true; b.position.set(dir * lerp(-150, 150, u), 14 + 70 * Math.sin(Math.PI * u), -70 + 25 * Math.sin(u * 3 + i)); b.rotation.set(t * 3, t * 2, 0); });
     smoke.forEach((s, i) => { const ph = (t * 0.25 + i / 18) % 1, sx = i % 2 ? 1 : -1; s.visible = true; s.position.set(sx * (150 + rnd(i) * 30), 10 + ph * 40, -60 + rnd(i * 3) * 20); s.scale.setScalar(4 + ph * 10); s.material.opacity = (1 - ph) * 0.5; });
+    if (t < 7.3) { warSign.g.visible = true; warSign.set(String(98 + Math.min(2, Math.floor((t - 6.3) / 0.45)))); look(V(0.4 - (t - 6.2) * 0.3, 2.5, 40.6), V(-5, 2.9, 36.7), 46); return; }
     look(V(0, 14, 40), tg, 50); },
   // 5 (8.75-11.85) — each king raises his weapon in front of his tent
   weapons(t) { const red = t < 10.3; const k = red ? C.kingR : C.kingB; env(t, 'gold', 'gold', V(red ? -44 : 44, 1, -8)); kingAtTent(k, t, red ? -1 : 1); face(k, 'proud'); const up = seg(t, red ? EVN.raiseR : EVN.raiseB, (red ? EVN.raiseR : EVN.raiseB) + 0.35);
@@ -155,7 +160,7 @@ const SHOT = {
     glint.visible = up > 0.7; glint.position.copy(red ? hp.clone().add(V(0, 1.85, 0.05)) : hp.clone().add(V(0.2, 0.25, 0.2))); glint.scale.setScalar(1.3 * (0.8 + 0.2 * Math.sin(t * 30)));
     const x = red ? -44 : 44; look(V(x + (red ? 1.0 : -1.0), 1.3, -4.3), V(x, 1.95, -8.2), 50); },
   // 6 (11.85-14.25) — both armies march onto the same field (overhead, red from below, blue from above)
-  march(t) { env(t, 'day', 'day', V(0, 0, 0)); const front = lerp(55, 9, seg(t, 11.85, 14.2)); armies(t, front, 1); look(V(0, 68, 14), V(0, 0, 0), 55, 0, V(1, 0, 0)); },
+  march(t) { env(t, 'day', 'day', V(0, 0, 0)); const front = lerp(55, 9, seg(t, 11.85, 14.2)); armies(t, front, 1); armyInk(false); look(V(0, 24 - (t - 11.85) * 1.5, 60 - (t - 11.85) * 2), V(0, 0, -6), 58); },
   // 7 (14.25-17.4) — the spear at the front of one army... the shield at the front of the other
   front(t) { env(t, 'day', 'day', V(0, 1, 0)); armies(t, 9); champions(t); const k = seg(t, 15.6, 16.1);
     look(V(lerp(CR + 1.2, CB - 1.0, k), 1.25, 3.4), V(lerp(CR + 0.3, CB + 0.1, k), 1.35, 0), 46); },
@@ -164,6 +169,7 @@ const SHOT = {
   // 9 (19.2-23.95) — a whole week: days flicker past, the tally board fills; then two pieces of metal
   week(t) { const cyc = ['day', 'gold', 'dusk', 'night']; const ph = Math.floor((t - 19.2) / 0.32) % 4; const lk = t < 21.5 ? cyc[ph] : 'day'; env(t, lk === 'night' ? 'night' : lk === 'dusk' ? 'dusk' : lk === 'gold' ? 'gold' : 'day', lk, V(0, 1, 0));
     armies(t, 9, 0, t < 21.5 ? 1 : 0.4); champions(t, { sit: t < 21.5 ? 1 : 0, fr: t < 21.5 ? 'sleep' : 'suspR', fb: t < 21.5 ? 'yawn' : 'suspL' });
+    if (t > 20.3) { nest.visible = true; nest.position.copy(headC(C.redS[0])).add(V(0, 0.36, 0)); nest.rotation.y = HALFPI; nest.userData.head.position.y = 0.2 + 0.03 * Math.sin(t * 14); }
     tally.visible = true; tally.position.set(CR - 1.4, 0, 2.4); tally.rotation.y = 0.5; setTally(Math.min(7, 1 + Math.floor((t - 19.2) / 0.32)));
     if (t < 21.5) look(V(CR - 3.8, 1.6, 7.2), V(CR + 0.8, 1.4, 0.6), 50); else { look(V((CR + CB) / 2 + 0.9, 1.25, 5.6), V((CR + CB) / 2 + 0.9, 1.05, 0), 60); } },
   // 10 (23.95-27.2) — one night, each king sends a hooded messenger; they run to the village
@@ -172,11 +178,11 @@ const SHOT = {
     const u = seg(t, 25.2, 27.4); runAt(C.msgR, lerp(-1.6, -0.6, u), 0, lerp(56, 76, u), yawTo(-1.6, 56, -0.6, 76), t, 0); runAt(C.msgB, lerp(1.6, 0.6, u), 0, lerp(56, 76, u), yawTo(1.6, 56, 0.6, 76), t, 3); face(C.msgR, 'determined'); face(C.msgB, 'determined');
     { const mz = lerp(56, 76, u); look(V(0, 2.0, mz - 5.5), V(0, 1.0, mz + 4), 54); } },
   // 11 (27.2-30.1) — at the forge, both messengers ask the same question at once
-  question(t) { env(t, 'moon', 'night', V(0, 1, SZ)); const s = smithAt(t); face(s, 'curious'); headTurn(s, 0.4 * Math.sin((t - 27.2) * 3), 0); arm(s, 'Right', Lw(s, -0.3, 0.95, 0.3)); arm(s, 'Left', Lw(s, 0.3, 0.95, 0.3));
+  question(t) { env(t, 'nforge', 'night', V(0, 1, SZ)); const s = smithAt(t); face(s, 'curious'); headTurn(s, 0.4 * Math.sin((t - 27.2) * 3), 0); arm(s, 'Right', Lw(s, -0.3, 0.95, 0.3)); arm(s, 'Left', Lw(s, 0.3, 0.95, 0.3));
     place(C.msgR, -0.45, FL, SZ + 1.7, Math.PI + 0.5); idle(C.msgR, t); face(C.msgR, 'talk'); place(C.msgB, 1.65, FL, SZ + 1.7, Math.PI - 0.5); idle(C.msgB, t + 1); face(C.msgB, 'talk'); headTurn(C.msgR, -0.4 * seg(t, 28.4, 28.8), 0); headTurn(C.msgB, 0.4 * seg(t, 28.4, 28.8), 0);
     look(V(0.6, 2.4, SZ + 6.2 - (t - 27.2) * 0.3), V(0.6, 1.35, SZ + 0.9), 48); },
   // 12 (30.1-34.25) — the same answer to both: "attack and find out"
-  answer(t) { env(t, 'moon', 'night', V(0, 1, SZ)); const s = smithAt(t); const sh = seg(t, EVN.answer - 0.2, EVN.answer + 0.2); face(s, t < EVN.answer ? 'talk' : 'smug'); arm(s, 'Right', Lw(s, -0.42, 1.0 + 0.45 * sh, 0.3)); arm(s, 'Left', Lw(s, 0.42, 1.0 + 0.45 * sh, 0.3)); headTurn(s, 0, -0.1 * sh);
+  answer(t) { env(t, 'nforge', 'night', V(0, 1, SZ)); const s = smithAt(t); const sh = seg(t, EVN.answer - 0.2, EVN.answer + 0.2); face(s, t < EVN.answer ? 'talk' : 'smug'); arm(s, 'Right', Lw(s, -0.42, 1.0 + 0.45 * sh, 0.3)); arm(s, 'Left', Lw(s, 0.42, 1.0 + 0.45 * sh, 0.3)); headTurn(s, 0, -0.1 * sh);
     place(C.msgR, -0.45, FL, SZ + 1.7, Math.PI + 0.5); idle(C.msgR, t); place(C.msgB, 1.65, FL, SZ + 1.7, Math.PI - 0.5); idle(C.msgB, t + 1); const lk = seg(t, 33.6, 33.9); face(C.msgR, lk > 0.5 ? 'shocked' : 'curious'); face(C.msgB, lk > 0.5 ? 'shocked' : 'curious'); headTurn(C.msgR, -0.9 * lk, 0); headTurn(C.msgB, 0.9 * lk, 0);
     if (t < 32.5) look(V(0.6, 2.4, SZ + 6.0), V(0.6, 1.35, SZ + 0.9), 48); else { look(V(0.6, 1.72, SZ + 2.7), headC(s).add(V(0, -0.08, 0)), 40); dof = 2.6; apt = 0.01; } },
   // 13 (34.25-39.35) — a spear that pierces anything vs a shield nothing can pierce: slow motion... they meet... and the idea breaks
