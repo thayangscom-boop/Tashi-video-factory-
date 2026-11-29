@@ -1,0 +1,422 @@
+{
+ "CARD": {
+  "W": 800,
+  "H": 1500,
+  "CX": 400,
+  "GY": 1440
+ },
+ "metrics": {
+  "major": {
+   "px": 949.8760372644529,
+   "headPx": 324,
+   "hy": 636.64
+  },
+  "farmer": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "minister": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "gunner1": {
+   "px": 1072.3434377710357,
+   "headPx": 264,
+   "hy": 487.03999999999996
+  },
+  "gunner2": {
+   "px": 970.0890770618197,
+   "headPx": 348,
+   "hy": 627.28
+  }
+ },
+ "states": {
+  "major_proud": {
+   "who": "major",
+   "pose": "hands_hips",
+   "face": "proud"
+  },
+  "major_shock": {
+   "who": "major",
+   "pose": "flinch",
+   "face": "jawdrop"
+  },
+  "major_point": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "major_point@blink": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "major_back": {
+   "who": "major",
+   "view": "back",
+   "pose": "stand"
+  },
+  "major_crouch_back": {
+   "who": "major",
+   "view": "back",
+   "pose": "crouch"
+  },
+  "major_sus": {
+   "who": "major",
+   "pose": "crouch",
+   "face": "sus"
+  },
+  "major_shout": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:angry",
+   "talk": true
+  },
+  "major_shout@rest": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "major_shout@AI": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "major_shout@E": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "E"
+  },
+  "major_shout@O": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "O"
+  },
+  "major_shout@MBP": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "major_shout@FV": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "major_confused": {
+   "who": "major",
+   "pose": "shrug",
+   "face": "confused"
+  },
+  "major_bruh": {
+   "who": "major",
+   "pose": "hands_hips",
+   "face": "bruh"
+  },
+  "major_write": {
+   "who": "major",
+   "pose": "write",
+   "face": "k:sad",
+   "blink": true
+  },
+  "major_write@blink": {
+   "who": "major",
+   "pose": "write",
+   "face": "k:sad",
+   "blink": "closed"
+  },
+  "major_tired": {
+   "who": "major",
+   "pose": "stand",
+   "face": "tired"
+  },
+  "farmer_proud": {
+   "who": "farmer",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": true
+  },
+  "farmer_proud@blink": {
+   "who": "farmer",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "farmer_point": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:happy",
+   "blink": true
+  },
+  "farmer_point@blink": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "farmer_back": {
+   "who": "farmer",
+   "view": "back",
+   "pose": "stand"
+  },
+  "farmer_shout": {
+   "who": "farmer",
+   "pose": "knock",
+   "face": "k:angry",
+   "talk": true
+  },
+  "farmer_shout@rest": {
+   "who": "farmer",
+   "pose": "knock",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "farmer_shout@AI": {
+   "who": "farmer",
+   "pose": "knock",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "farmer_shout@E": {
+   "who": "farmer",
+   "pose": "knock",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "E"
+  },
+  "farmer_shout@O": {
+   "who": "farmer",
+   "pose": "knock",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "O"
+  },
+  "farmer_shout@MBP": {
+   "who": "farmer",
+   "pose": "knock",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "farmer_shout@FV": {
+   "who": "farmer",
+   "pose": "knock",
+   "face": "k:angry",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "farmer_rage": {
+   "who": "farmer",
+   "pose": "knock",
+   "face": "rage"
+  },
+  "farmer_dead": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "deadInside"
+  },
+  "minister_read": {
+   "who": "minister",
+   "pose": "hold_up",
+   "face": "k:standard",
+   "blink": true
+  },
+  "minister_read@blink": {
+   "who": "minister",
+   "pose": "hold_up",
+   "face": "k:standard",
+   "blink": "closed"
+  },
+  "minister_yes": {
+   "who": "minister",
+   "pose": "point_out",
+   "face": "k:smirk"
+  },
+  "minister_bored": {
+   "who": "minister",
+   "pose": "hands_hips",
+   "face": "tired"
+  },
+  "g1_back": {
+   "who": "gunner1",
+   "view": "back",
+   "pose": "stand"
+  },
+  "g1_talk": {
+   "who": "gunner1",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true
+  },
+  "g1_talk@rest": {
+   "who": "gunner1",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "g1_talk@AI": {
+   "who": "gunner1",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "g1_talk@E": {
+   "who": "gunner1",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "E"
+  },
+  "g1_talk@O": {
+   "who": "gunner1",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "O"
+  },
+  "g1_talk@MBP": {
+   "who": "gunner1",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "g1_talk@FV": {
+   "who": "gunner1",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "g1_att": {
+   "who": "gunner1",
+   "pose": "stand",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "g1_att@blink": {
+   "who": "gunner1",
+   "pose": "stand",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "g1_push": {
+   "who": "gunner1",
+   "pose": "push",
+   "face": "strain"
+  },
+  "g1_scared": {
+   "who": "gunner1",
+   "pose": "flinch",
+   "face": "terrified"
+  },
+  "g1_bounce": {
+   "who": "gunner1",
+   "pose": "push",
+   "face": "scream"
+  },
+  "g2_att": {
+   "who": "gunner2",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": true
+  },
+  "g2_att@blink": {
+   "who": "gunner2",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "g2_crouch": {
+   "who": "gunner2",
+   "pose": "crouch",
+   "face": "sus"
+  },
+  "g2_awk": {
+   "who": "gunner2",
+   "pose": "shrug",
+   "face": "awkward"
+  },
+  "emu_run0": {
+   "who": "emu",
+   "run": 0,
+   "face": "smug"
+  },
+  "emu_peck0": {
+   "who": "emu",
+   "run": 0,
+   "peck": true,
+   "face": "smug"
+  },
+  "emu_run1": {
+   "who": "emu",
+   "run": 1,
+   "face": "smug"
+  },
+  "emu_peck1": {
+   "who": "emu",
+   "run": 1,
+   "peck": true,
+   "face": "smug"
+  },
+  "emu_run2": {
+   "who": "emu",
+   "run": 2,
+   "face": "smug"
+  },
+  "emu_peck2": {
+   "who": "emu",
+   "run": 2,
+   "peck": true,
+   "face": "smug"
+  },
+  "emu_run3": {
+   "who": "emu",
+   "run": 3,
+   "face": "smug"
+  },
+  "emu_peck3": {
+   "who": "emu",
+   "run": 3,
+   "peck": true,
+   "face": "smug"
+  },
+  "emu_blink": {
+   "who": "emu",
+   "run": 1,
+   "face": "blink"
+  },
+  "emu_calm": {
+   "who": "emu",
+   "run": 1,
+   "face": "calm"
+  }
+ },
+ "visemes": [
+  "rest",
+  "AI",
+  "E",
+  "O",
+  "MBP",
+  "FV"
+ ]
+}

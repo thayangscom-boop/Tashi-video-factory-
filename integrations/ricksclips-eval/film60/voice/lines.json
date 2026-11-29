@@ -1,0 +1,141 @@
+[
+ {
+  "id": "l01",
+  "who": "N",
+  "text": "In 1932, Australia sent its army to fight a bird.",
+  "say": "In nineteen thirty-two, Australia sent its army to fight a bird."
+ },
+ {
+  "id": "l02",
+  "who": "N",
+  "text": "And the bird won."
+ },
+ {
+  "id": "l03",
+  "who": "N",
+  "text": "After World War One, veterans were given farms in Western Australia."
+ },
+ {
+  "id": "l04",
+  "who": "N",
+  "text": "They planted wheat. Then the emus arrived."
+ },
+ {
+  "id": "l05",
+  "who": "N",
+  "text": "Thousands of them, eating crops and smashing fences."
+ },
+ {
+  "id": "l05b",
+  "who": "N",
+  "text": "The farmers couldn't stop them."
+ },
+ {
+  "id": "l06",
+  "who": "farmer",
+  "text": "We fought a war. Send us machine guns!"
+ },
+ {
+  "id": "l07",
+  "who": "N",
+  "text": "The Minister of Defence said yes."
+ },
+ {
+  "id": "l08",
+  "who": "N",
+  "text": "Major Meredith. Two gunners. Two Lewis guns. Ten thousand bullets."
+ },
+ {
+  "id": "l08b",
+  "who": "N",
+  "text": "The plan was simple. Find the birds, and shoot."
+ },
+ {
+  "id": "l09",
+  "who": "N",
+  "text": "They hid near a huge flock and waited."
+ },
+ {
+  "id": "l10",
+  "who": "major",
+  "text": "Open fire!"
+ },
+ {
+  "id": "l11",
+  "who": "N",
+  "text": "About a dozen birds fell. Then the gun jammed."
+ },
+ {
+  "id": "l11b",
+  "who": "gunner1",
+  "text": "Sir, it's jammed!"
+ },
+ {
+  "id": "l11c",
+  "who": "N",
+  "text": "The rest of the flock ran in every direction.",
+  "seed": 21
+ },
+ {
+  "id": "l12",
+  "who": "N",
+  "text": "So he bolted a gun onto a truck."
+ },
+ {
+  "id": "l12b",
+  "who": "major",
+  "text": "Faster! After them!"
+ },
+ {
+  "id": "l13",
+  "who": "N",
+  "text": "The road was too rough to aim, and the emus outran the truck."
+ },
+ {
+  "id": "l13b",
+  "who": "N",
+  "text": "An emu can sprint at nearly fifty kilometres an hour.",
+  "say": "An emu can sprint at nearly fifty kilometres an hour."
+ },
+ {
+  "id": "l14",
+  "who": "N",
+  "text": "Meredith said they could face machine guns with the invulnerability of tanks."
+ },
+ {
+  "id": "l15",
+  "who": "N",
+  "text": "In December, he reported 986 kills.",
+  "say": "In December, he reported nine hundred and eighty-six kills."
+ },
+ {
+  "id": "l16",
+  "who": "N",
+  "text": "About ten bullets for every bird."
+ },
+ {
+  "id": "l16b",
+  "who": "N",
+  "text": "Not quite the victory he planned."
+ },
+ {
+  "id": "l17",
+  "who": "N",
+  "text": "The farmers asked for the army again. Three more times."
+ },
+ {
+  "id": "l18",
+  "who": "N",
+  "text": "Every time, the answer was no."
+ },
+ {
+  "id": "l19",
+  "who": "N",
+  "text": "Australia had lost a war to a bird."
+ },
+ {
+  "id": "l20",
+  "who": "N",
+  "text": "And the emus kept the wheat."
+ }
+]

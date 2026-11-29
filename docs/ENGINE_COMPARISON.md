@@ -118,3 +118,13 @@ Gates: see `integrations/ricksclips-eval/review/gate_report.md`.
 
 **Next step if approved:** attach `toons_engine_kit_v7.zip` so I can port the character package into the real v7 `people.ts`
 behind an adapter. Then render this same scene in both engines for a true A/B before any full production.
+
+## 6. Full Short built with the hybrid (after the test was approved)
+
+`integrations/ricksclips-eval/film60/`: "The Emu War", ~66.5 s, 40 shots, all 15 v7 moves, 5 places (farm, office, camp, dam, road),
+5 rig characters plus an original emu herd, lip-sync on the 4 character lines, blinks, story events (fence post, gun jam, stamps).
+Gates: 46 PASS, 6 WARN (explained in the gate report), 0 FAIL. Full-size render of the whole film: about 15 minutes in the cloud
+(3 software-GL browsers on 4 cores). New in the engine for the film, all inside `film60/`: multi-character acts, viseme lip-sync from
+Whisper word timings, blink variants, emu herd behaviours (graze, path, scatter, overtake, formation), truck-relative cameras,
+arc/360° orbits, handheld noise, whip pans with motion blur at scene changes only, story-event animations, and a "subject OR action"
+story gate for montage lines.
