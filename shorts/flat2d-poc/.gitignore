@@ -1,0 +1,3 @@
+out/*
+!out/flat2d-poc.mp4
+audio/mix.wav
