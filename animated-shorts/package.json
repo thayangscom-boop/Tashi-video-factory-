@@ -1,0 +1,29 @@
+{
+  "name": "tashi-animated-shorts",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Tashi T. Films cartoon-in-3D shorts (three.js inside Remotion), based on the free claude-animated-shorts skill",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "tsc": "tsc --noEmit"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/three": "^0.169.0",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@react-three/postprocessing": "^2.16.3",
+    "@remotion/bundler": "^4.0.547",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/renderer": "^4.0.547",
+    "@remotion/three": "^4.0.547",
+    "postprocessing": "^6.36.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.547",
+    "three": "^0.169.0"
+  }
+}
