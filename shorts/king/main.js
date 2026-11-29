@@ -120,7 +120,7 @@ let SKYNOW = 'day'; const env = (t, look, sky, focus, o = {}) => { setLook(look,
 const walkAt = (c, x, y, z, ry, dist) => { place(c, x, y, z, ry); SR.clipAt(c, 'walk', ((dist / c.root.scale.x) / WS) % WD); };
 const runAt = (c, x, y, z, ry, t, k = 0) => { place(c, x, y, z, ry); SR.clipAt(c, 'run', (t + k * 0.17) * 1.7); };
 const hold = (prop, p, ry = 0, rx = 0, rz = 0) => { prop.visible = true; prop.position.copy(p); prop.rotation.set(rx, ry, rz, 'YXZ'); };
-const armies = (t, front = 9, march = 0, sit = 0) => { W3.armyR.visible = W3.armyB.visible = true; W3.armyR.userData.update(front, t, march, sit); W3.armyB.userData.update(front, t, march, sit); };
+const armies = (t, front = 9, march = 0, sit = 0) => { W3.armyR.visible = W3.armyB.visible = true; armyInk(false); W3.armyR.userData.update(front, t, march, sit); W3.armyB.userData.update(front, t, march, sit); };
 function smithAt(t, o = {}) { const s = C.smith; place(s, SM.x, SM.y, SM.z, o.ry ?? 0); idle(s, t); return s; }
 function hammering(s, t, hits) { let k = 0; for (const h of hits) { if (t > h - 0.35 && t < h + 0.12) k = t < h ? seg(t, h - 0.35, h - 0.18) * (1 - seg(t, h - 0.12, h)) : 0; } const hp = V(AN.x - 0.15, AN.y + 0.12 + 0.55 * k, AN.z - 0.05);
   arm(s, 'Right', hp); hold(hammer, hp.clone().add(V(0, -0.05, 0)), 0, -0.4 - 1.6 * k, HALFPI); arm(s, 'Left', V(AN.x + 0.25, AN.y + 0.08, AN.z - 0.1)); }
@@ -160,7 +160,7 @@ const SHOT = {
     glint.visible = up > 0.7; glint.position.copy(red ? hp.clone().add(V(0, 1.85, 0.05)) : hp.clone().add(V(0.2, 0.25, 0.2))); glint.scale.setScalar(1.3 * (0.8 + 0.2 * Math.sin(t * 30)));
     const x = red ? -44 : 44; look(V(x + (red ? 1.0 : -1.0), 1.3, -4.3), V(x, 1.95, -8.2), 50); },
   // 6 (11.85-14.25) — both armies march onto the same field (overhead, red from below, blue from above)
-  march(t) { env(t, 'day', 'day', V(0, 0, 0)); const front = lerp(55, 9, seg(t, 11.85, 14.2)); armies(t, front, 1); armyInk(false); look(V(0, 24 - (t - 11.85) * 1.5, 60 - (t - 11.85) * 2), V(0, 0, -6), 58); },
+  march(t) { env(t, 'day', 'day', V(0, 0, 0)); const front = lerp(30, 9, seg(t, 11.7, 14.2)); armies(t, front, 1); armyInk(false); look(V(0, 24 - (t - 11.85) * 1.5, 60 - (t - 11.85) * 2), V(0, 0, -6), 58); },
   // 7 (14.25-17.4) — the spear at the front of one army... the shield at the front of the other
   front(t) { env(t, 'day', 'day', V(0, 1, 0)); armies(t, 9); champions(t); const k = seg(t, 15.6, 16.1);
     look(V(lerp(CR + 1.2, CB - 1.0, k), 1.25, 3.4), V(lerp(CR + 0.3, CB + 0.1, k), 1.35, 0), 46); },
