@@ -1,0 +1,10 @@
+{
+  "name": "tashi-ricksclips-eval",
+  "private": true,
+  "type": "module",
+  "description": "Tashi T. Films x RicksClips integration test scene (8 s). Not production.",
+  "dependencies": {
+    "three": "0.165.0",
+    "@fontsource/instrument-serif": "5.1.0"
+  }
+}

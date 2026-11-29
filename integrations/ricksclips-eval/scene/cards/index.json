@@ -1,0 +1,81 @@
+{
+ "CARD": {
+  "W": 800,
+  "H": 1500,
+  "CX": 400,
+  "GY": 1440
+ },
+ "major": {
+  "px": 949.8760372644529,
+  "headPx": 324,
+  "hy": 636.64
+ },
+ "states": {
+  "major_proud": {
+   "who": "major",
+   "pose": "hands_hips",
+   "face": "proud"
+  },
+  "major_point": {
+   "who": "major",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "dir": 1
+  },
+  "major_back": {
+   "who": "major",
+   "view": "back",
+   "pose": "stand"
+  },
+  "major_push": {
+   "who": "major",
+   "pose": "push",
+   "face": "strain"
+  },
+  "major_cheer": {
+   "who": "major",
+   "pose": "cheer",
+   "face": "proud"
+  },
+  "major_shock": {
+   "who": "major",
+   "pose": "flinch",
+   "face": "jawdrop"
+  },
+  "major_wail": {
+   "who": "major",
+   "pose": "shrug",
+   "face": "wail"
+  },
+  "emu_run0": {
+   "who": "emu",
+   "run": 0,
+   "face": "smug"
+  },
+  "emu_run1": {
+   "who": "emu",
+   "run": 1,
+   "face": "smug"
+  },
+  "emu_run2": {
+   "who": "emu",
+   "run": 2,
+   "face": "smug"
+  },
+  "emu_run3": {
+   "who": "emu",
+   "run": 3,
+   "face": "smug"
+  },
+  "emu_stand": {
+   "who": "emu",
+   "run": 1,
+   "face": "calm"
+  },
+  "emu_blink": {
+   "who": "emu",
+   "run": 1,
+   "face": "blink"
+  }
+ }
+}
