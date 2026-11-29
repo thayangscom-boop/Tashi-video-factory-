@@ -49,7 +49,7 @@ function makeCard(name, heightM, px) {
   const grp = new THREE.Group(); grp.add(mesh, shadow); grp.name = name; grp.visible = false; S.scene.add(grp);
   return { grp, mesh, shadow, mpp, heightM, state: null };
 }
-async function setCard(c, key) { if (c.state === key) return; const t = await loadCard(key); c.mesh.material.map = t; c.mesh.customDepthMaterial.map = t; c.mesh.material.needsUpdate = c.mesh.customDepthMaterial.needsUpdate = true; c.state = key; }
+async function setCard(c, key) { if (c.state === key) return; const t = await loadCard(key), first = !c.mesh.material.map; c.mesh.material.map = t; c.mesh.customDepthMaterial.map = t; if (first) c.mesh.material.needsUpdate = c.mesh.customDepthMaterial.needsUpdate = true; c.state = key; }   // swapping a map needs no shader rebuild (a rebuild dropped the card's shadow for a frame)
 const yawTo = (p, q) => Math.atan2(q.x - p.x, q.z - p.z);
 
 // lip-sync: while a speaker's word is spoken, cycle visemes on ~8 frames per syllable-ish; rest between words
@@ -169,7 +169,7 @@ window.setup = async function () {
   R.setPixelRatio(1); R.setSize(W, H); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.toneMapping = THREE.NeutralToneMapping; R.outputColorSpace = THREE.SRGBColorSpace;
   document.getElementById('gl').appendChild(R.domElement);
   const scene = S.scene = new THREE.Scene(); scene.fog = new THREE.Fog('#f0c995', 22, 140);
-  S.cam = new THREE.PerspectiveCamera(50, W / H, 0.05, 1200);
+  S.cam = new THREE.PerspectiveCamera(50, W / H, 0.1, 900);   // tighter depth range: fewer z-fights
   S.sun = new THREE.DirectionalLight('#fff', 2.5); S.sun.castShadow = true; S.sun.shadow.mapSize.set(2048, 2048); S.sun.shadow.bias = -0.0004; S.sun.shadow.normalBias = 0.02; scene.add(S.sun, S.sun.target);
   S.hemi = new THREE.HemisphereLight('#fff', '#888', 1); scene.add(S.hemi);
   S.world = buildWorld(scene);
@@ -247,4 +247,10 @@ window.camSpeed = function (a, b) {
   const d = []; for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) { const ndc = new THREE.Vector3(-0.6 + i * 0.6, -0.6 + j * 0.6, 0.5).unproject(ca); const dir = ndc.sub(ca.position).normalize(); const w = ca.position.clone().addScaledVector(dir, Math.max(1, a.focus));
     const p0 = w.clone().project(ca), p1 = w.clone().project(cb); d.push(Math.hypot((p1.x - p0.x) * 360, (p1.y - p0.y) * 640)); }
   d.sort((x, y) => x - y); return d[4];
+};
+
+window.debugState = function () {   // light + card state, for QC debugging
+  const v = o => o.toArray().map(x => +x.toFixed(3));
+  return { sunPos: v(S.sun.position), sunTgt: v(S.sun.target.position), sunI: S.sun.intensity, cam: v(S.cam.position), fov: +S.cam.fov.toFixed(3), focus: +S.bokeh.uniforms.focus.value.toFixed(3),
+    chars: Object.fromEntries(Object.entries(S.chars).filter(([k, c]) => c.grp.visible).map(([k, c]) => [k, { st: c.state, rotY: +c.mesh.rotation.y.toFixed(4), pos: v(c.grp.position) }])) };
 };

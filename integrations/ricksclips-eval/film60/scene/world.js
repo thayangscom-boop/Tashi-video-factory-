@@ -56,7 +56,7 @@ export function buildWorld(scene) {
     for (let i = 0; i < 120; i++) { const x = r() * w, y = r() * h, rad = 30 + r() * 90; const gr = g.createRadialGradient(x, y, 0, x, y, rad); const c = r() > .5 ? '222,198,148' : '196,170,118'; gr.addColorStop(0, `rgba(${c},.35)`); gr.addColorStop(1, `rgba(${c},0)`); g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2); } });
   groundTex.wrapS = groundTex.wrapT = THREE.RepeatWrapping; groundTex.repeat.set(4, 4);
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(800, 800), toon('#ffffff', { map: groundTex })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; ground.name = 'ground'; scene.add(ground);
-  const dirt = (x, z, w, d, ry = 0, col = '#b98a62') => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), toon(col, { transparent: true, opacity: 0.92 })); m.rotation.x = -Math.PI / 2; m.rotation.z = ry; m.position.set(x, 0.006, z); m.receiveShadow = true; m.name = 'dirt'; scene.add(m); return m; };
+  const dirt = (x, z, w, d, ry = 0, col = '#b98a62') => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), toon(col, { transparent: true, opacity: 0.92, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 })); m.rotation.x = -Math.PI / 2; m.rotation.z = ry; m.position.set(x, 0.02, z); /* lifted + offset: no z-fighting with the ground */ m.receiveShadow = true; m.name = 'dirt'; scene.add(m); return m; };
 
   // ---------- reusable pieces ----------
   const tree = (x, z, h, seed) => { const r2 = rng(seed), g = new THREE.Group(); g.name = 'gum_tree';
@@ -129,7 +129,7 @@ export function buildWorld(scene) {
   // =================== OFFICE (interior) ===================
   const O = new THREE.Group(); O.name = 'office'; const OX = 0, OZ = -150;
   const wallM = toon('#d9cdb2'), floorM = toon('#7a5236');
-  O.add(at(box(8, 0.1, 7, '#7a5236', { name: 'floor', mat: floorM, ink: 0 }), 0, -0.05, 0));
+  O.add(at(box(8, 0.1, 7, '#7a5236', { name: 'floor', mat: floorM, ink: 0 }), 0, -0.035, 0));   // top 15 mm above the ground plane: no z-fighting
   O.add(at(box(8, 3.4, 0.2, '#d9cdb2', { name: 'back_wall', mat: wallM, ink: 0 }), 0, 1.7, -3.5));
   O.add(at(box(0.2, 3.4, 7, '#d9cdb2', { name: 'left_wall', mat: wallM, ink: 0 }), -4, 1.7, 0));
   const rw = new THREE.Group(); rw.add(at(box(0.2, 3.4, 2.4, '#d9cdb2', { mat: wallM, ink: 0, name: 'right_wall' }), 0, 1.7, -2.3), at(box(0.2, 3.4, 2.4, '#d9cdb2', { mat: wallM, ink: 0, name: 'right_wall' }), 0, 1.7, 2.3), at(box(0.2, 0.8, 2.2, '#d9cdb2', { mat: wallM, ink: 0, name: 'right_wall' }), 0, 0.4, 0), at(box(0.2, 0.6, 2.2, '#d9cdb2', { mat: wallM, ink: 0, name: 'right_wall' }), 0, 3.1, 0)); O.add(at(rw, 4, 0, 0));   // window opening
@@ -152,7 +152,7 @@ export function buildWorld(scene) {
     const p = paper(0.42, 0.56, letterTex(yr, b), 'letter_' + yr); const g = new THREE.Group(); g.add(p); g.name = 'letter_' + yr; desk.add(at(g, LX[i], 0.845 + i * 0.002, 0.2, (i - 1.5) * -0.05)); letters.push(g); });
   // stamp marks (shown by events), drawn on transparent planes over the letters
   const markTex = (txt, col) => canvasTex(600, 260, (g, w, h) => { g.translate(w / 2, h / 2); g.rotate(-0.12); g.strokeStyle = col; g.fillStyle = col; g.lineWidth = 14; g.globalAlpha = 0.9; g.strokeRect(-w / 2 + 30, -h / 2 + 40, w - 60, h - 80); g.font = FONT(800, 110); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(txt, 0, 6); });
-  const marks = {}; for (const [k, txt, col] of [['approved', 'APPROVED', '#2f6b3a'], ['rej1', 'REJECTED', '#b3261e'], ['rej2', 'REJECTED', '#b3261e'], ['rej3', 'REJECTED', '#b3261e']]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.156), new THREE.MeshBasicMaterial({ map: markTex(txt, col), transparent: true, opacity: 0, depthWrite: false })); m.rotation.x = -Math.PI / 2; m.name = 'mark_' + k; marks[k] = m; desk.add(m); }
+  const marks = {}; for (const [k, txt, col] of [['approved', 'APPROVED', '#2f6b3a'], ['rej1', 'REJECTED', '#b3261e'], ['rej2', 'REJECTED', '#b3261e'], ['rej3', 'REJECTED', '#b3261e']]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.156), new THREE.MeshBasicMaterial({ map: markTex(txt, col), transparent: true, opacity: 0, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 })); m.rotation.x = -Math.PI / 2; m.name = 'mark_' + k; marks[k] = m; desk.add(m); }
   const stamp = new THREE.Group(); stamp.name = 'rubber_stamp'; stamp.add(at(box(0.16, 0.05, 0.08, '#2b2b2b', { name: 'stamp_pad' }), 0, 0.025, 0), at(cyl(0.025, 0.035, 0.12, '#7a2a1a', { seg: 10, name: 'stamp_neck' }), 0, 0.11, 0)); const knob = new THREE.Mesh(new THREE.SphereGeometry(0.05, 14, 10), toon('#8a3020')); inked(knob, 0.8); stamp.add(at(knob, 0, 0.19, 0)); stamp.traverse(o => { if (o.isMesh) o.castShadow = true; }); desk.add(stamp);
   desk.add(at(box(0.16, 0.025, 0.1, '#2a2a3a', { name: 'ink_pad' }), 0.4, 0.855, 0.3));
   at(desk, 0, 0, -0.6); O.add(desk);
@@ -199,8 +199,8 @@ export function buildWorld(scene) {
 
   // =================== DAM ===================
   const DX = 150;
-  const water = new THREE.Mesh(new THREE.CircleGeometry(7, 48), toon('#6fa7b8', { emissive: '#1d4a5a', emissiveIntensity: 0.25 })); water.rotation.x = -Math.PI / 2; water.scale.set(1.3, 1, 1); water.position.set(DX, 0.03, -10); water.receiveShadow = true; water.name = 'water'; scene.add(water);
-  const mud = new THREE.Mesh(new THREE.RingGeometry(6.6, 9.5, 48), toon('#a98058')); mud.rotation.x = -Math.PI / 2; mud.scale.set(1.3, 1, 1); mud.position.set(DX, 0.02, -10); mud.name = 'mud'; scene.add(mud);
+  const water = new THREE.Mesh(new THREE.CircleGeometry(7, 48), toon('#6fa7b8', { emissive: '#1d4a5a', emissiveIntensity: 0.25, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 })); water.rotation.x = -Math.PI / 2; water.scale.set(1.3, 1, 1); water.position.set(DX, 0.06, -10); water.receiveShadow = true; water.name = 'water'; scene.add(water);
+  const mud = new THREE.Mesh(new THREE.RingGeometry(6.6, 9.5, 48), toon('#a98058', { polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); mud.rotation.x = -Math.PI / 2; mud.scale.set(1.3, 1, 1); mud.position.set(DX, 0.035, -10); mud.name = 'mud'; scene.add(mud);
   W.update.push(t => { water.material.emissiveIntensity = 0.22 + 0.04 * Math.sin(t * 2); });
   for (let i = 0; i < 26; i++) { const a = R() * 6.28, r = 12 + R() * 14; bush(DX + Math.cos(a) * r * 1.3, -10 + Math.sin(a) * r, 0.7 + R() * 0.7, 60 + i); }
   bush(DX + 1.8, 4.6, 1.25, 77); bush(DX + 3.0, 5.0, 1.1, 78); A('hide', DX + 2.2, 1.0, 5.0);             // the hiding bush (gunners crouch behind it, z ~ 6)
