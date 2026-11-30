@@ -168,8 +168,8 @@ export const SHOTS = [
   // ---- l23-l24: Edinburgh today, the statue
   { id: 's27', move: 'crane down', from: ['Today', 0, 'l23'], whip: true, light: 'day', place: 'GARDENS', label: { bold: 'Edinburgh', italic: 'today' },
     cam: [{ t: 0, pos: P(GX + 4, 10, GZ + 16), aim: P(GX + 8, 20, GZ - 110), lens: 26 }, { t: 1, pos: P(GX + 1.0, 1.7, GZ + 5.6), aim: P(GX, 1.6, GZ), lens: 28 }], focus: 'plinth',
-    acts: [{ who: 'teen', state: VI.teen, pos: P(GX - 2.4, 0, GZ + 3.0) }, { who: 'mom', state: VI.mom, pos: P(GX + 2.4, 0, GZ + 3.2) }], emus: none },
+    acts: [{ who: 'teen', state: VI.teen, pos: P(GX - 1.9, 0, GZ + 1.7) }, { who: 'mom', state: VI.mom, pos: P(GX + 2.0, 0, GZ + 1.5) }], emus: none },
   { id: 's28', move: '360° orbit', from: ['walking', 0, 'l23'], light: 'day', place: 'GARDENS',
     orbit: { c: P(GX, 1.6, GZ), r: 5.4, y: [1.6, 2.6], a: [1.57, 1.57 + Math.PI * 2] }, lens: 28, focus: 'plinth',
-    acts: [{ who: 'teen', state: VI.teen, pos: P(GX - 2.4, 0, GZ + 3.0) }, { who: 'mom', state: VI.mom, pos: P(GX + 2.4, 0, GZ + 3.2) }], emus: none },
+    acts: [{ who: 'teen', state: VI.teen, pos: P(GX - 1.9, 0, GZ + 1.7) }, { who: 'mom', state: VI.mom, pos: P(GX + 2.0, 0, GZ + 1.5) }], emus: none },
 ];
