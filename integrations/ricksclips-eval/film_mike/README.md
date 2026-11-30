@@ -6,6 +6,13 @@ Lives beside `film60/` (The Emu War) and touches nothing else.
 **Deliverable:** `deliver/mike_v1.mp4` (1080×1920, 30 fps, ~64 s), `deliver/mike_v1_cover.png`, `deliver/PUBLISH.md`.
 **Review:** `review/contact_sheet_v2.png`, `review/gate_report.md`, `review/check_1fps.png`.
 
+## Look: flat 2D characters in a realistic 3D world (requested 2026-11-30)
+Characters are unchanged from the Emu War (RicksClips rig cards, exact drawn colours, not tone-mapped). The world is converted by
+`scene/realism.js`: physically based materials with procedural detail/normal/roughness maps per surface (wood, plaster, tin, canvas,
+rock strata, dirt, asphalt, metal, tile), no ink outlines, displaced rock mesas, leaf-card trees, dry grass, a physical sky
+(Rayleigh/Mie) with image-based lighting, ACES filmic tone mapping, 4K soft shadows and ambient occlusion (GTAO).
+`?toon` in the page URL renders the old v7 toon world for comparison. Cost: about 3 s per frame per browser (toon: about 1.2 s).
+
 ## Story and sources (only facts that several sources agree on)
 - Fruita, Colorado, 10 September 1945: farmer Lloyd Olsen was butchering chickens; one rooster survived the axe, which had left most of
   the brain stem (the part that runs breathing and digestion).

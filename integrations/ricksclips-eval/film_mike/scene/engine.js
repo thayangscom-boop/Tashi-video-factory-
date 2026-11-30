@@ -9,6 +9,9 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { buildWorld, LIGHTS, rng, ZONES } from './world.js';
+import { realify, rockify, foliage, grass, physicalSky } from './realism.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+const REAL = !location.search.includes('toon');   // realistic world by default; ?toon = the old v7 look
 import * as PLAN from './shots.mjs';
 
 const { FPS, W, H } = PLAN;
@@ -42,7 +45,7 @@ async function loadCard(key, scale = 1.5) {
 function makeCard(name, heightM, px) {
   const mpp = heightM / px, w = S.CARD.W * mpp, h = S.CARD.H * mpp;
   const g = new THREE.PlaneGeometry(w, h); g.translate(0, S.CARD.GY * mpp - h / 2, 0);
-  const mesh = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ alphaTest: 0.5, side: THREE.DoubleSide })); mesh.name = name; mesh.castShadow = true;
+  const mesh = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ alphaTest: 0.5, side: THREE.DoubleSide, toneMapped: !REAL }));   // REAL: the 2D characters keep their exact drawn colours mesh.name = name; mesh.castShadow = true;
   mesh.customDepthMaterial = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, alphaTest: 0.5 });
   const shadow = new THREE.Mesh(new THREE.PlaneGeometry(w * 0.55, w * 0.22), new THREE.MeshBasicMaterial({ map: S.blobTex, transparent: true, depthWrite: false, color: '#000', opacity: 0.45 }));
   shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.012;
@@ -121,6 +124,12 @@ function applyLight(name, focus) {
   S.world.sky.uTop.value.set(L.skyTop); S.world.sky.uHor.value.set(L.skyHor); S.world.sky.uSunCol.value.set(L.sunCol); S.world.sky.uSun.value.set(...L.sunDir);
   S.scene.fog.color.set(L.fog); S.scene.fog.near = L.fogN; S.scene.fog.far = L.fogF; S.cardTint.set(L.card); S.grade.uniforms.uWarm.value = L.grade.warm; S.grade.uniforms.uSat.value = L.grade.sat;
   S.world.lampLight.intensity = name === 'night' ? 3.2 : 0.0;
+  if (S.phys) { const night = name === 'night', interior = S.curPlace === 'LAB' || S.curPlace === 'MOTEL';
+    S.phys.sky.visible = !night; if (S.world.skyMesh) S.world.skyMesh.visible = night;
+    const env = S.phys.set(name, L.sunDir, L.sky || { turbidity: 6, rayleigh: 1.6, mie: 0.006 });
+    S.scene.environment = interior ? S.phys.room : env; S.scene.environmentIntensity = night ? 0.2 : interior ? 0.45 : 0.5;
+    S.hemi.intensity = L.hemiI * (night ? 0.5 : 0.25); S.sun.intensity = L.sunI * (night ? 1.0 : 1.35); S.renderer.toneMappingExposure = L.exposure ?? 1.0;
+    S.scene.fog.near = L.fogN * 2.2; S.scene.fog.far = L.fogF * 2.4; }   // realistic: thinner haze
   const d = new THREE.Vector3(...L.sunDir).normalize(), box = 14, texel = (2 * box) / S.sun.shadow.mapSize.x;
   const f = focus.clone(), lm = new THREE.Matrix4().lookAt(new THREE.Vector3(), d.clone().negate(), new THREE.Vector3(0, 1, 0)), inv = lm.clone().invert();
   const ls = f.clone().applyMatrix4(inv); ls.x = Math.round(ls.x / texel) * texel; ls.y = Math.round(ls.y / texel) * texel; f.copy(ls.applyMatrix4(lm));   // fixed, texel-snapped shadow box per shot
@@ -166,13 +175,21 @@ window.setup = async function () {
   for (const sh of S.shots) sh.capHalo = !!sh.dof;
   await document.fonts.load('700 70px "Inter Display"'); await document.fonts.load('italic 400 126px "Instrument Serif"');
   const R = S.renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
-  R.setPixelRatio(1); R.setSize(W, H); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.toneMapping = THREE.NeutralToneMapping; R.outputColorSpace = THREE.SRGBColorSpace;
+  R.setPixelRatio(1); R.setSize(W, H); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.toneMapping = REAL ? THREE.ACESFilmicToneMapping : THREE.NeutralToneMapping; R.outputColorSpace = THREE.SRGBColorSpace;
   document.getElementById('gl').appendChild(R.domElement);
   const scene = S.scene = new THREE.Scene(); scene.fog = new THREE.Fog('#f0c995', 22, 140);
   S.cam = new THREE.PerspectiveCamera(50, W / H, 0.1, 900);   // tighter depth range: fewer z-fights
-  S.sun = new THREE.DirectionalLight('#fff', 2.5); S.sun.castShadow = true; S.sun.shadow.mapSize.set(2048, 2048); S.sun.shadow.bias = -0.0004; S.sun.shadow.normalBias = 0.02; scene.add(S.sun, S.sun.target);
+  S.sun = new THREE.DirectionalLight('#fff', 2.5); S.sun.castShadow = true; S.sun.shadow.mapSize.set(REAL ? 4096 : 2048, REAL ? 4096 : 2048); S.sun.shadow.bias = -0.0003; S.sun.shadow.normalBias = 0.02; scene.add(S.sun, S.sun.target);
   S.hemi = new THREE.HemisphereLight('#fff', '#888', 1); scene.add(S.hemi);
   S.world = buildWorld(scene);
+  if (REAL) {   // characters stay flat 2D cards (made below); the world becomes realistic 3D
+    scene.traverse(o => { if (o.name === 'mesa') rockify(o); });
+    foliage(scene);
+    grass(scene, [[0, 0, 70, 60, 9000], [150, 0, 50, 40, 3000], [-150, 0, 200, 40, 7000]],
+      (x, z) => (Math.abs(x) < 14 && Math.abs(z) < 10) || (Math.abs(x - 150) < 16 && Math.abs(z) < 13) || Math.abs(z) < 3.2 && x < -40 || (x > -14 && x < -4 && z > -8 && z < 0), 5, S.world.update);
+    realify(scene);
+    S.phys = physicalSky(R, scene); S.world.skyMesh = scene.getObjectByName('sky');
+  }
   S.blobTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'), gr = g.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
   S.cardTint = new THREE.Color('#fff');
   S.chars = {}; for (const [who, hM] of Object.entries(PLAN.CAST)) S.chars[who] = makeCard(who, hM, idx.metrics[who].px);
@@ -180,6 +197,7 @@ window.setup = async function () {
   for (const k of Object.keys(idx.states)) await loadCard(k);
   const C = S.composer = new EffectComposer(R); C.setPixelRatio(1); C.setSize(W, H);
   C.addPass(new RenderPass(scene, S.cam));
+  if (REAL && !location.search.includes('noao')) { const ao = new GTAOPass(scene, S.cam, W, H); ao.output = GTAOPass.OUTPUT.Default; ao.blendIntensity = 0.85; ao.updateGtaoMaterial({ radius: 0.6, distanceExponent: 1.2, thickness: 1.0, scale: 1.0 }); C.addPass(ao); S.ao = ao; }
   S.bokeh = new BokehPass(scene, S.cam, { focus: 5, aperture: 0.004, maxblur: 0.012 }); C.addPass(S.bokeh);
   C.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.32, 0.55, 0.92));
   C.addPass(new OutputPass());
@@ -191,7 +209,7 @@ window.setup = async function () {
     fragmentShader: `uniform sampler2D tDiffuse; uniform float uWarm, uSat, uSeed, uAspect; varying vec2 vUv;
       float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + uSeed) * 43758.5453); }
       void main(){ vec3 c = texture2D(tDiffuse, vUv).rgb; float l = dot(c, vec3(.299,.587,.114)); c = mix(vec3(l), c, uSat); c += vec3(uWarm, uWarm*.35, -uWarm*.6) * (1.0 - l) * .6;
-        c = c * 1.03 - 0.012; vec2 q = vUv - .5; q.x *= uAspect; c *= 1.0 - smoothstep(.45, 1.05, length(q)) * .28; c += (h(vUv * 1000.0) - .5) * .014; gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0); }` });
+        c = c * 1.06 - 0.025; vec2 q = vUv - .5; q.x *= uAspect; c *= 1.0 - smoothstep(.5, 1.1, length(q)) * .2; c += (h(vUv * 1000.0) - .5) * .014; gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0); }` });
   C.addPass(S.grade);
   S.out = document.getElementById('out'); S.out.width = W; S.out.height = H; S.g = S.out.getContext('2d');
   return { shots: S.shots.map(s => ({ id: s.id, move: s.move, place: s.place, t0: +s.t0.toFixed(3), t1: +s.t1.toFixed(3), dur: +s.dur.toFixed(3), whip: !!s.whip })), frames: Math.round(S.END * FPS), end: S.END, caps: S.caps };
@@ -220,7 +238,7 @@ window.renderFrame = async function (f, { png = true, dry = false, caps = true }
   for (const c of [...Object.values(S.chars), ...S.emus]) { if (!c.grp.visible) continue; c.mesh.rotation.set(0, yawTo(c.grp.position, S.cam.position), 0); c.mesh.material.color.copy(S.cardTint); }
   for (const c of Object.values(S.chars)) if (c.grp.visible && c.move && c.move.dot(right) < 0) c.mesh.scale.x *= -1;   // walkers face the way they go (the card art faces screen-right)
   for (const c of S.emus) { if (!c.grp.visible) continue; const e = c.lay; const sx = e.toCam || e.still ? 1 : (new THREE.Vector3(e.dirx ?? 1, 0, 0).dot(right) >= 0 ? 1 : -1); c.mesh.scale.set(sx, 1, 1); c.mesh.rotation.z = e.lie ? e.lie * 1.45 : 0; }
-  const fp = focusPoint(shot) || new THREE.Vector3(...ZONES[shot.place]); applyLight(shot.light, fp.clone().setY(0));
+  S.curPlace = shot.place; const fp = focusPoint(shot) || new THREE.Vector3(...ZONES[shot.place]); applyLight(shot.light, fp.clone().setY(0));
   const fd = focusDist(shot, t); S.bokeh.uniforms.focus.value = fd; S.bokeh.uniforms.aperture.value = shot.dof === 'macro' ? 0.012 : shot.rack ? 0.006 : 0.0028; S.bokeh.uniforms.maxblur.value = shot.dof === 'macro' ? 0.016 : 0.011;
   S.whipBlur.uniforms.uAmt.value = cm.blur; S.grade.uniforms.uSeed.value = (f * 7.13) % 100;
   if (dry) return null;   // gates: positions only, no pixels

@@ -54,7 +54,7 @@ export function buildWorld(scene) {
     for (let i = 0; i < 120; i++) { const x = r() * w, y = r() * h, rad = 30 + r() * 90; const gr = g.createRadialGradient(x, y, 0, x, y, rad); const c = r() > .5 ? '214,196,150' : '184,164,118'; gr.addColorStop(0, `rgba(${c},.35)`); gr.addColorStop(1, `rgba(${c},0)`); g.fillStyle = gr; g.fillRect(x - rad, y - rad, rad * 2, rad * 2); } });
   groundTex.wrapS = groundTex.wrapT = THREE.RepeatWrapping; groundTex.repeat.set(4, 4);
   const ground = new THREE.Mesh(new THREE.PlaneGeometry(800, 800), toon('#ffffff', { map: groundTex })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; ground.name = 'ground'; scene.add(ground);
-  const patch = (x, z, w, d, col, ry = 0) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), toon(col, { transparent: true, opacity: 0.95, depthWrite: false, ...OFF })); m.rotation.x = -Math.PI / 2; m.rotation.z = ry; m.position.set(x, 0.02, z); m.receiveShadow = true; m.name = 'patch'; scene.add(m); return m; };
+  const patch = (x, z, w, d, col, ry = 0, name = 'patch') => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), toon(col, { transparent: true, opacity: 0.95, depthWrite: false, ...OFF })); m.rotation.x = -Math.PI / 2; m.rotation.z = ry; m.position.set(x, 0.02, z); m.receiveShadow = true; m.name = name; scene.add(m); return m; };
   const room = (cx, cz, wallCol, floorCol, wallTex) => { const g = new THREE.Group(); const wm = toon(wallTex ? '#ffffff' : wallCol, wallTex ? { map: wallTex } : {}), fm = toon(floorCol);
     g.add(at(box(8, 0.1, 7, floorCol, { name: 'floor', mat: fm, ink: 0 }), 0, -0.035, 0), at(box(8, 3.4, 0.2, wallCol, { name: 'back_wall', mat: wm, ink: 0 }), 0, 1.7, -3.5), at(box(0.2, 3.4, 7, wallCol, { name: 'left_wall', mat: wm, ink: 0 }), -4, 1.7, 0));
     const rw = new THREE.Group(); rw.add(at(box(0.2, 3.4, 2.4, wallCol, { mat: wm, ink: 0, name: 'right_wall' }), 0, 1.7, -2.3), at(box(0.2, 3.4, 2.4, wallCol, { mat: wm, ink: 0, name: 'right_wall' }), 0, 1.7, 2.3), at(box(0.2, 0.8, 2.2, wallCol, { mat: wm, ink: 0, name: 'right_wall' }), 0, 0.4, 0), at(box(0.2, 0.6, 2.2, wallCol, { mat: wm, ink: 0, name: 'right_wall' }), 0, 3.1, 0)); g.add(at(rw, 4, 0, 0));
@@ -80,7 +80,7 @@ export function buildWorld(scene) {
   const wallTex = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#efe6d2'; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(110,90,60,.22)'; for (let i = 0; i < 8; i++) g.fillRect(0, i * 32 + 30, w, 3); });
   house.add(at(box(6, 2.8, 4.4, '#ffffff', { name: 'walls', mat: toon('#ffffff', { map: wallTex }) }), 0, 1.4, 0));
   const roofShape = new THREE.Shape([new THREE.Vector2(-3.4, 0), new THREE.Vector2(3.4, 0), new THREE.Vector2(0, 1.7)]);
-  const roof = new THREE.Mesh(new THREE.ExtrudeGeometry(roofShape, { depth: 5.4, bevelEnabled: false }), toon('#7a3a2c')); roof.castShadow = true; inked(roof, 0.9); house.add(at(roof, 0, 2.8, -2.7));
+  const roof = new THREE.Mesh(new THREE.ExtrudeGeometry(roofShape, { depth: 5.4, bevelEnabled: false }), toon('#7a3a2c')); roof.name = 'roof'; roof.castShadow = true; inked(roof, 0.9); house.add(at(roof, 0, 2.8, -2.7));
   house.add(at(box(6.6, 0.08, 1.8, '#7a3a2c', { name: 'porch_roof' }), 0, 2.45, 3.0)); for (const x of [-3, -1, 1, 3]) house.add(at(cyl(0.06, 0.06, 2.4, '#efe6d2', { seg: 6, name: 'porch_post' }), x, 1.2, 3.8));
   house.add(at(box(0.9, 1.9, 0.08, '#5a7a8a', { name: 'door' }), 0.4, 0.95, 2.22), at(box(1.0, 0.9, 0.08, '#4e6878', { name: 'window' }), -1.8, 1.6, 2.22), at(box(1.0, 0.9, 0.08, '#4e6878', { name: 'window' }), 2.2, 1.6, 2.22));
   at(house, -9, 0, -4, 0.15); scene.add(house); A('house', -9, 1.6, -4);
@@ -129,8 +129,8 @@ export function buildWorld(scene) {
   const FX = 150;
   patch(FX, 0, 30, 24, '#a89070');
   const stripe = canvasTex(512, 128, (g, w, h) => { for (let i = 0; i < 16; i++) { g.fillStyle = i % 2 ? '#f3ead4' : '#c8302a'; g.fillRect(i * 32, 0, 32, h); } }); stripe.wrapS = THREE.RepeatWrapping; stripe.repeat.set(3, 1);
-  const tent = new THREE.Group(); tent.name = 'tent'; const tw = new THREE.Mesh(new THREE.CylinderGeometry(5, 5, 3.2, 40, 1, true, 0.35, Math.PI * 2 - 0.7), toon('#ffffff', { map: stripe, side: THREE.DoubleSide })); tw.castShadow = true; tent.add(at(tw, 0, 1.6, 0));
-  const troof = new THREE.Mesh(new THREE.ConeGeometry(5.6, 3.2, 40), toon('#ffffff', { map: stripe })); troof.castShadow = true; inked(troof, 0.9); tent.add(at(troof, 0, 4.8, 0)); tent.add(at(cyl(0.06, 0.06, 1.4, '#6e4a30', { seg: 6 }), 0, 7.0, 0));
+  const tent = new THREE.Group(); tent.name = 'tent'; const tw = new THREE.Mesh(new THREE.CylinderGeometry(5, 5, 3.2, 40, 1, true, 0.35, Math.PI * 2 - 0.7), toon('#ffffff', { map: stripe, side: THREE.DoubleSide })); tw.name = 'tent_wall'; tw.castShadow = true; tent.add(at(tw, 0, 1.6, 0));
+  const troof = new THREE.Mesh(new THREE.ConeGeometry(5.6, 3.2, 40), toon('#ffffff', { map: stripe })); troof.name = 'tent_roof'; troof.castShadow = true; inked(troof, 0.9); tent.add(at(troof, 0, 4.8, 0)); tent.add(at(cyl(0.06, 0.06, 1.4, '#6e4a30', { seg: 6 }), 0, 7.0, 0));
   const flag = new THREE.Mesh(new THREE.PlaneGeometry(0.7, 0.4), toon('#f2c230', { side: THREE.DoubleSide })); tent.add(at(flag, 0.35, 7.5, 0)); W.update.push(t => { flag.rotation.y = Math.sin(t * 3) * 0.3; });
   const inside = new THREE.Mesh(new THREE.CircleGeometry(4.9, 32), toon('#3a2a22', OFF)); inside.rotation.x = -Math.PI / 2; tent.add(at(inside, 0, 0.03, 0));
   at(tent, FX, 0, -7, Math.PI / 2 + 0.0); scene.add(tent);
@@ -158,7 +158,7 @@ export function buildWorld(scene) {
 
   // =================== ROAD (on tour across America) ===================
   const RX = -150;
-  patch(RX, 0, 220, 4.2, '#5a5a5e');
+  patch(RX, 0, 220, 4.2, '#7a7874', 0, 'road');
   for (let x = RX - 100; x < RX + 100; x += 6) { const d = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 0.14), toon('#f2e2b0', OFF)); d.rotation.x = -Math.PI / 2; d.position.set(x, 0.03, 0); scene.add(d); }
   const cactus = (x, z, h, seed) => { const r2 = rng(seed), g = new THREE.Group(); g.name = 'cactus'; g.add(at(cyl(0.22, 0.25, h, '#5a8a4a', { seg: 10, name: 'cactus' }), 0, h / 2, 0)); for (const s of [-1, 1]) if (r2() > 0.3) { const a = cyl(0.13, 0.15, h * 0.35, '#5a8a4a', { seg: 8, name: 'cactus_arm' }); g.add(at(a, s * 0.45, h * (0.45 + r2() * 0.2), 0)); const e = cyl(0.13, 0.13, 0.45, '#5a8a4a', { seg: 8, name: 'cactus_elbow' }); e.rotation.z = Math.PI / 2; g.add(at(e, s * 0.25, h * 0.3, 0)); } at(g, x, 0, z); scene.add(g); };
   for (let i = 0; i < 26; i++) cactus(RX - 100 + i * 8 + R() * 4, (i % 2 ? 1 : -1) * (5 + R() * 12), 2 + R() * 2.2, 80 + i);
@@ -194,7 +194,7 @@ export function buildWorld(scene) {
 
   // =================== FEST (Fruita today) ===================
   const EX = -150, EZ = 150;
-  patch(EX, EZ, 40, 9, '#6a6a6e');
+  patch(EX, EZ, 40, 9, '#a6a29a', 0, 'road_street');
   const fronts = ['#c8683f', '#2f7fa0', '#e8cf86', '#5a9a4a', '#a33b32', '#efe6d2'];
   for (let i = 0; i < 6; i++) for (const side of [-1, 1]) { const x = EX - 15 + i * 6, z = EZ + side * 7.5; const b = box(5.4, 4 + (i % 3) * 0.8, 4, fronts[(i + (side > 0 ? 3 : 0)) % 6], { name: 'storefront' }); at(b, x, (4 + (i % 3) * 0.8) / 2, z + side * 2); scene.add(b);
     const win = box(3.2, 1.4, 0.08, '#4e6878', { name: 'shop_window', ink: 0.7 }); at(win, x, 1.3, z - side * 0.02); scene.add(win);
@@ -213,9 +213,9 @@ export function buildWorld(scene) {
 }
 
 export const LIGHTS = {
-  day:    { sun: '#fff4e2', sunI: 2.5, sunDir: [-0.45, 0.62, 0.65], hemiSky: '#e6eefc', hemiGround: '#9c835c', hemiI: 1.15, skyTop: '#5d93d6', skyHor: '#cfe2f2', sunCol: '#fff0d0', fog: '#d8e4ee', fogN: 30, fogF: 140, card: '#ffffff', grade: { warm: 0.02, sat: 1.04 } },
-  golden: { sun: '#ffd3a0', sunI: 2.5, sunDir: [-0.55, 0.32, 0.78], hemiSky: '#ffe6c8', hemiGround: '#7f6a4c', hemiI: 1.0, skyTop: '#5f90c8', skyHor: '#fbd6a6', sunCol: '#ffbe70', fog: '#ecd2ae', fogN: 26, fogF: 140, card: '#fff1df', grade: { warm: 0.035, sat: 1.0 } },
-  lab:    { sun: '#fff0d8', sunI: 2.2, sunDir: [0.9, 0.45, 0.2], hemiSky: '#eef4ee', hemiGround: '#6a5a4a', hemiI: 1.3, skyTop: '#5d93d6', skyHor: '#cfe2f2', sunCol: '#fff0d0', fog: '#e8ece4', fogN: 40, fogF: 140, card: '#ffffff', grade: { warm: 0.0, sat: 1.0 } },
+  day:    { sun: '#fff4e2', sunI: 2.5, sunDir: [-0.45, 0.62, 0.65], hemiSky: '#e6eefc', hemiGround: '#9c835c', hemiI: 1.15, skyTop: '#5d93d6', skyHor: '#cfe2f2', sunCol: '#fff0d0', fog: '#d8e4ee', fogN: 30, fogF: 140, card: '#ffffff', grade: { warm: 0.0, sat: 1.1 }, sky: { turbidity: 2.5, rayleigh: 1.0, mie: 0.003 }, exposure: 0.62 },
+  golden: { sun: '#ffd3a0', sunI: 2.5, sunDir: [-0.55, 0.32, 0.78], hemiSky: '#ffe6c8', hemiGround: '#7f6a4c', hemiI: 1.0, skyTop: '#5f90c8', skyHor: '#fbd6a6', sunCol: '#ffbe70', fog: '#ecd2ae', fogN: 26, fogF: 140, card: '#fff1df', grade: { warm: 0.01, sat: 1.1 }, sky: { turbidity: 3.5, rayleigh: 1.6, mie: 0.005 }, exposure: 0.66 },
+  lab:    { sun: '#fff0d8', sunI: 2.2, sunDir: [0.9, 0.45, 0.2], hemiSky: '#eef4ee', hemiGround: '#6a5a4a', hemiI: 1.3, skyTop: '#5d93d6', skyHor: '#cfe2f2', sunCol: '#fff0d0', fog: '#e8ece4', fogN: 40, fogF: 140, card: '#ffffff', grade: { warm: 0.0, sat: 1.0 }, sky: { turbidity: 2.5, rayleigh: 1.0, mie: 0.003 }, exposure: 0.72 },
   dusk:   { sun: '#ff9f6a', sunI: 1.7, sunDir: [-0.8, 0.16, 0.55], hemiSky: '#c9a6b8', hemiGround: '#5a4434', hemiI: 0.95, skyTop: '#3f5f96', skyHor: '#f3a87a', sunCol: '#ff8a50', fog: '#d6a68e', fogN: 24, fogF: 130, card: '#ffe6d2', grade: { warm: 0.04, sat: 1.0 } },
-  night:  { sun: '#8aa4e0', sunI: 0.55, sunDir: [0.7, 0.5, 0.3], hemiSky: '#3a4a7a', hemiGround: '#2a2230', hemiI: 0.75, skyTop: '#0e1630', skyHor: '#2a3a66', sunCol: '#6a80c0', fog: '#1e2640', fogN: 30, fogF: 130, card: '#e6e2f0', grade: { warm: 0.02, sat: 0.95 } },
+  night:  { sun: '#8aa4e0', sunI: 0.55, sunDir: [0.7, 0.5, 0.3], hemiSky: '#3a4a7a', hemiGround: '#2a2230', hemiI: 0.75, skyTop: '#0e1630', skyHor: '#2a3a66', sunCol: '#6a80c0', fog: '#1e2640', fogN: 30, fogF: 130, card: '#e6e2f0', grade: { warm: 0.0, sat: 0.95 }, exposure: 0.95 },
 };
