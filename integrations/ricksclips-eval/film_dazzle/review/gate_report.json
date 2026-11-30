@@ -1,0 +1,565 @@
+{
+ "gates": [
+  {
+   "group": "framing",
+   "name": "first character face, s",
+   "value": 0,
+   "status": "PASS",
+   "target": "<= 1.5 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "frames with a character face, %",
+   "value": 39,
+   "status": "WARN",
+   "target": ">= 45 (RicksClips 45-68)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "head centres inside the caption zone, % of heads",
+   "value": 0,
+   "status": "PASS",
+   "target": "<= 3 (v7: faces above y 1290)",
+   "src": "v7+RC"
+  },
+  {
+   "group": "framing",
+   "name": "heads cut by the frame edge, %",
+   "value": 5,
+   "status": "PASS",
+   "target": "<= 13 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "head width / frame width, median",
+   "value": 0.17,
+   "status": "PASS",
+   "target": "about 0.25 (RicksClips 0.16-0.52)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed median, px/f (720x1280)",
+   "value": 2.17,
+   "status": "PASS",
+   "target": "2-8 (RicksClips 4.1; a fast Short sits high)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed p90, px/f",
+   "value": 6.5,
+   "status": "PASS",
+   "target": "<= 27 (RicksClips 23)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed peak outside whip pans, px/f",
+   "value": 36.3,
+   "status": "PASS",
+   "target": "<= 60 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "dead still frames, %",
+   "value": 12,
+   "status": "PASS",
+   "target": "<= 21 (RicksClips); v7: every shot moves",
+   "src": "RC+v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots under 0.5 s",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (v7 shots.py)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots over 3 s",
+   "value": "s31 3.36",
+   "status": "WARN",
+   "target": "0 (v7: 1-3 s; the last shot may hold)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots not starting on a spoken word",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (v7)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "v7 moves used (15 incl. crane up/down, dolly in/out)",
+   "value": "15/17 missing: dolly out, whip pan",
+   "status": "WARN",
+   "target": "all (v7: use all 15 across a film)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "whip pans inside one place",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (v7: whip pans only at scene changes)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "cuts per 10 s",
+   "value": 5,
+   "status": "PASS",
+   "target": "3-8 (v7 1-3 s shots; RicksClips long-take 0.4 does not apply)",
+   "src": "v7"
+  },
+  {
+   "group": "story",
+   "name": "l01 \"He painted his warship in giant black \": any of painter/hullSide on screen, %",
+   "value": 96,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l02 \"You see it's 1917 and German submarine\": any of gray/tip on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l03 \"Gray paint isn't hiding anyone\": any of gray/tip on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l04 \"So a painter serving in the navy tells\": painter on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l05 \"The admirals stare at his sketches A z\": any of admiral/admiral2 on screen, %",
+   "value": 95,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l06 \"But they're desperate so they give him\": any of sketch/admiral on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l07 \"He carves little wooden ships gets the\": any of turntable/painter on screen, %",
+   "value": 93,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l08 \"Weeks later real ships are leaving por\": harbour on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l09 \"Out at sea a submarine captain raises \": any of captain/target on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l10 \"So he lines up his shot aims ahead of \": any of captain/target on screen, %",
+   "value": 83,
+   "status": "WARN",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l11 \"And the torpedo passes right behind it\": target on screen, %",
+   "value": 90,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l12 \"Wait how do you miss a zebra\": captain on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l13 \"Well it's called dazzle camouflage\": target on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l14 \"Torpedoes are slow so you aim where th\": target on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l15 \"The stripes break up the bow the stern\": any of target/bow/stern on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l16 \"Britain painted thousands of ships thi\": convoy on screen, %",
+   "value": 71,
+   "status": "WARN",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l17 \"You can see them perfectly You just ca\": any of convoy/target on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "acting",
+   "name": "l04: speaker painter on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "l05: speaker admiral on screen while talking, %",
+   "value": 95,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "pose or face changes per 10 s of a character on screen (excl. lip-sync, blinks)",
+   "value": 2.6,
+   "status": "WARN",
+   "target": ">= 4 (RicksClips 4.5)",
+   "src": "RC"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "move": "low-angle tracking",
+   "place": "DOCK",
+   "t0": 0,
+   "t1": 1.92,
+   "dur": 1.92,
+   "whip": false
+  },
+  {
+   "id": "s02",
+   "move": "side tracking",
+   "place": "DOCK",
+   "t0": 1.92,
+   "t1": 2.84,
+   "dur": 0.92,
+   "whip": false
+  },
+  {
+   "id": "s03",
+   "move": "crane up",
+   "place": "DOCK",
+   "t0": 2.84,
+   "t1": 4.591,
+   "dur": 1.751,
+   "whip": false
+  },
+  {
+   "id": "s04",
+   "move": "aerial drone tracking",
+   "place": "SEA",
+   "t0": 4.591,
+   "t1": 7.111,
+   "dur": 2.52,
+   "whip": false
+  },
+  {
+   "id": "s05",
+   "move": "low-angle tracking",
+   "place": "SEA",
+   "t0": 7.111,
+   "t1": 9.299,
+   "dur": 2.188,
+   "whip": false
+  },
+  {
+   "id": "s06",
+   "move": "rack focus",
+   "place": "SEA",
+   "t0": 9.299,
+   "t1": 10.872,
+   "dur": 1.573,
+   "whip": false
+  },
+  {
+   "id": "s07",
+   "move": "crane down",
+   "place": "ADMIRALTY",
+   "t0": 10.872,
+   "t1": 13.052,
+   "dur": 2.18,
+   "whip": false
+  },
+  {
+   "id": "s08",
+   "move": "dolly in",
+   "place": "ADMIRALTY",
+   "t0": 13.052,
+   "t1": 15.55,
+   "dur": 2.498,
+   "whip": false
+  },
+  {
+   "id": "s09",
+   "move": "over-the-shoulder tracking",
+   "place": "ADMIRALTY",
+   "t0": 15.55,
+   "t1": 17.21,
+   "dur": 1.66,
+   "whip": false
+  },
+  {
+   "id": "s10",
+   "move": "dolly zoom",
+   "place": "ADMIRALTY",
+   "t0": 17.21,
+   "t1": 19.636,
+   "dur": 2.426,
+   "whip": false
+  },
+  {
+   "id": "s11",
+   "move": "rack focus",
+   "place": "ADMIRALTY",
+   "t0": 19.636,
+   "t1": 21.96,
+   "dur": 2.324,
+   "whip": false
+  },
+  {
+   "id": "s12",
+   "move": "side tracking",
+   "place": "STUDIO",
+   "t0": 21.96,
+   "t1": 24.88,
+   "dur": 2.92,
+   "whip": false
+  },
+  {
+   "id": "s13",
+   "move": "360° orbit",
+   "place": "STUDIO",
+   "t0": 24.88,
+   "t1": 26.4,
+   "dur": 1.52,
+   "whip": false
+  },
+  {
+   "id": "s14",
+   "move": "over-the-shoulder tracking",
+   "place": "STUDIO",
+   "t0": 26.4,
+   "t1": 27.428,
+   "dur": 1.028,
+   "whip": false
+  },
+  {
+   "id": "s15",
+   "move": "aerial drone tracking",
+   "place": "DOCK",
+   "t0": 27.428,
+   "t1": 29.988,
+   "dur": 2.56,
+   "whip": false
+  },
+  {
+   "id": "s16",
+   "move": "side tracking",
+   "place": "DOCK",
+   "t0": 29.988,
+   "t1": 31.188,
+   "dur": 1.2,
+   "whip": false
+  },
+  {
+   "id": "s17",
+   "move": "dolly in",
+   "place": "SUB",
+   "t0": 31.188,
+   "t1": 33.868,
+   "dur": 2.68,
+   "whip": false
+  },
+  {
+   "id": "s18",
+   "move": "front tracking",
+   "place": "SEA",
+   "t0": 33.868,
+   "t1": 36.128,
+   "dur": 2.26,
+   "whip": false
+  },
+  {
+   "id": "s19",
+   "move": "dolly in",
+   "place": "SUB",
+   "t0": 36.128,
+   "t1": 37.248,
+   "dur": 1.12,
+   "whip": false
+  },
+  {
+   "id": "s20",
+   "move": "side tracking",
+   "place": "SEA",
+   "t0": 37.248,
+   "t1": 38.668,
+   "dur": 1.42,
+   "whip": false
+  },
+  {
+   "id": "s21",
+   "move": "handheld",
+   "place": "SUB",
+   "t0": 38.668,
+   "t1": 39.586,
+   "dur": 0.918,
+   "whip": false
+  },
+  {
+   "id": "s22",
+   "move": "low-angle tracking",
+   "place": "SEA",
+   "t0": 39.586,
+   "t1": 41.49,
+   "dur": 1.904,
+   "whip": false
+  },
+  {
+   "id": "s23",
+   "move": "dolly zoom",
+   "place": "SUB",
+   "t0": 41.49,
+   "t1": 43.078,
+   "dur": 1.588,
+   "whip": false
+  },
+  {
+   "id": "s24",
+   "move": "crane up",
+   "place": "SEA",
+   "t0": 43.078,
+   "t1": 45.381,
+   "dur": 2.303,
+   "whip": false
+  },
+  {
+   "id": "s25",
+   "move": "front tracking",
+   "place": "SEA",
+   "t0": 45.381,
+   "t1": 47.821,
+   "dur": 2.44,
+   "whip": false
+  },
+  {
+   "id": "s26",
+   "move": "dolly in",
+   "place": "SEA",
+   "t0": 47.821,
+   "t1": 50.502,
+   "dur": 2.681,
+   "whip": false
+  },
+  {
+   "id": "s27",
+   "move": "macro product tracking",
+   "place": "SEA",
+   "t0": 50.502,
+   "t1": 51.982,
+   "dur": 1.48,
+   "whip": false
+  },
+  {
+   "id": "s28",
+   "move": "rear tracking",
+   "place": "SEA",
+   "t0": 51.982,
+   "t1": 53.882,
+   "dur": 1.9,
+   "whip": false
+  },
+  {
+   "id": "s29",
+   "move": "handheld",
+   "place": "SEA",
+   "t0": 53.882,
+   "t1": 55.085,
+   "dur": 1.203,
+   "whip": false
+  },
+  {
+   "id": "s30",
+   "move": "fly-through",
+   "place": "SEA",
+   "t0": 55.085,
+   "t1": 57.169,
+   "dur": 2.084,
+   "whip": false
+  },
+  {
+   "id": "s31",
+   "move": "dolly in",
+   "place": "SEA",
+   "t0": 57.169,
+   "t1": 60.529,
+   "dur": 3.36,
+   "whip": false
+  }
+ ]
+}

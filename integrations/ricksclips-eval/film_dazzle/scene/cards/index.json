@@ -1,0 +1,281 @@
+{
+ "CARD": {
+  "W": 800,
+  "H": 1500,
+  "CX": 400,
+  "GY": 1440
+ },
+ "metrics": {
+  "painter": {
+   "px": 1072.3434377710357,
+   "headPx": 264,
+   "hy": 487.03999999999996
+  },
+  "admiral": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "admiral2": {
+   "px": 812.8883108280194,
+   "headPx": 284,
+   "hy": 759.24
+  },
+  "sailor": {
+   "px": 929.6629974670859,
+   "headPx": 300,
+   "hy": 646
+  },
+  "sailor2": {
+   "px": 908.761558007441,
+   "headPx": 236,
+   "hy": 637.96
+  },
+  "captain": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "crew": {
+   "px": 1072.3434377710357,
+   "headPx": 264,
+   "hy": 487.03999999999996
+  }
+ },
+ "states": {
+  "pa_paint": {
+   "who": "painter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "blink": true
+  },
+  "pa_paint@blink": {
+   "who": "painter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "pa_proud": {
+   "who": "painter",
+   "pose": "hands_hips",
+   "face": "proud"
+  },
+  "pa_talk": {
+   "who": "painter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true
+  },
+  "pa_talk@rest": {
+   "who": "painter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "pa_talk@AI": {
+   "who": "painter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "pa_talk@E": {
+   "who": "painter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "E"
+  },
+  "pa_talk@O": {
+   "who": "painter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "O"
+  },
+  "pa_talk@MBP": {
+   "who": "painter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "pa_talk@FV": {
+   "who": "painter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "pa_back": {
+   "who": "painter",
+   "view": "back",
+   "pose": "stand"
+  },
+  "pa_squint": {
+   "who": "painter",
+   "pose": "hold_up",
+   "face": "sus"
+  },
+  "pa_show": {
+   "who": "painter",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "pa_show@blink": {
+   "who": "painter",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "ad_stare": {
+   "who": "admiral",
+   "pose": "hands_hips",
+   "face": "jawdrop"
+  },
+  "ad_talk": {
+   "who": "admiral",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true
+  },
+  "ad_talk@rest": {
+   "who": "admiral",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "ad_talk@AI": {
+   "who": "admiral",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "ad_talk@E": {
+   "who": "admiral",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "E"
+  },
+  "ad_talk@O": {
+   "who": "admiral",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "O"
+  },
+  "ad_talk@MBP": {
+   "who": "admiral",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "ad_talk@FV": {
+   "who": "admiral",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "ad_sigh": {
+   "who": "admiral",
+   "pose": "shrug",
+   "face": "k:sad",
+   "blink": true
+  },
+  "ad_sigh@blink": {
+   "who": "admiral",
+   "pose": "shrug",
+   "face": "k:sad",
+   "blink": "closed"
+  },
+  "a2_sus": {
+   "who": "admiral2",
+   "pose": "hands_hips",
+   "face": "sus"
+  },
+  "a2_bruh": {
+   "who": "admiral2",
+   "pose": "shrug",
+   "face": "bruh"
+  },
+  "sa_look": {
+   "who": "sailor",
+   "pose": "hand_mouth",
+   "face": "confused"
+  },
+  "sa_cheer": {
+   "who": "sailor",
+   "pose": "cheer",
+   "face": "k:happy"
+  },
+  "s2_look": {
+   "who": "sailor2",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "s2_look@blink": {
+   "who": "sailor2",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "ca_scope": {
+   "who": "captain",
+   "pose": "hold_up",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "ca_scope@blink": {
+   "who": "captain",
+   "pose": "hold_up",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "ca_grin": {
+   "who": "captain",
+   "pose": "point_out",
+   "face": "evil"
+  },
+  "ca_shock": {
+   "who": "captain",
+   "pose": "flinch",
+   "face": "jawdrop"
+  },
+  "ca_confused": {
+   "who": "captain",
+   "pose": "shrug",
+   "face": "confused"
+  },
+  "cr_work": {
+   "who": "crew",
+   "pose": "push",
+   "face": "strain"
+  },
+  "cr_sus": {
+   "who": "crew",
+   "pose": "hands_hips",
+   "face": "sus"
+  },
+  "cr_shock": {
+   "who": "crew",
+   "pose": "flinch",
+   "face": "terrified"
+  }
+ },
+ "visemes": [
+  "rest",
+  "AI",
+  "E",
+  "O",
+  "MBP",
+  "FV"
+ ]
+}

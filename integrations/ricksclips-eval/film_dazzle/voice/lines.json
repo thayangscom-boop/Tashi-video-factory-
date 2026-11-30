@@ -1,0 +1,102 @@
+[
+ {
+  "id": "l01",
+  "who": "N",
+  "text": "He painted his warship in giant black and white zigzags, so the enemy could spot it from miles away."
+ },
+ {
+  "id": "l02",
+  "who": "N",
+  "text": "You see, it's 1917, and German submarines are sinking British ships faster than they can build them.",
+  "say": "You see, it's nineteen seventeen, and German submarines are sinking British ships faster than they can build them."
+ },
+ {
+  "id": "l03",
+  "who": "N",
+  "text": "Gray paint isn't hiding anyone."
+ },
+ {
+  "id": "l04",
+  "who": "N",
+  "text": "So a painter serving in the navy tells the Admiralty, stop hiding them. Make them impossible to miss.",
+  "speaker": "painter",
+  "quote": [
+   10,
+   17
+  ]
+ },
+ {
+  "id": "l05",
+  "who": "N",
+  "text": "The admirals stare at his sketches. A zebra? On a warship?",
+  "speaker": "admiral",
+  "quote": [
+   6,
+   11
+  ],
+  "seed": 13,
+  "say": "The admirals stare at his sketches. A zebra?! On a warship?"
+ },
+ {
+  "id": "l06",
+  "who": "N",
+  "text": "But they're desperate, so they give him a studio."
+ },
+ {
+  "id": "l07",
+  "who": "N",
+  "text": "He carves little wooden ships, gets them painted in stripes and checkers, and spins them on a turntable, right in front of a periscope.",
+  "seed": 29,
+  "say": "He carves little wooden ships, gets them painted in stripes and checkers, and spins them on a turntable, right in front of a periscope."
+ },
+ {
+  "id": "l08",
+  "who": "N",
+  "text": "Weeks later, real ships are leaving port looking like floating optical illusions."
+ },
+ {
+  "id": "l09",
+  "who": "N",
+  "text": "Out at sea, a submarine captain raises his periscope, and there it is. Impossible to miss."
+ },
+ {
+  "id": "l10",
+  "who": "N",
+  "text": "So he lines up his shot, aims ahead of where the ship is going, and fires."
+ },
+ {
+  "id": "l11",
+  "who": "N",
+  "text": "And the torpedo passes right behind it."
+ },
+ {
+  "id": "l12",
+  "who": "N",
+  "text": "Wait, how do you miss a zebra?"
+ },
+ {
+  "id": "l13",
+  "who": "N",
+  "text": "Well, it's called dazzle camouflage."
+ },
+ {
+  "id": "l14",
+  "who": "N",
+  "text": "Torpedoes are slow, so you aim where the ship will be, guessing its speed and heading from a few seconds in a periscope."
+ },
+ {
+  "id": "l15",
+  "who": "N",
+  "text": "The stripes break up the bow, the stern and every line of the hull, so the captain guesses wrong."
+ },
+ {
+  "id": "l16",
+  "who": "N",
+  "text": "Britain painted thousands of ships this way."
+ },
+ {
+  "id": "l17",
+  "who": "N",
+  "text": "You can see them perfectly. You just can't tell where they're going."
+ }
+]
