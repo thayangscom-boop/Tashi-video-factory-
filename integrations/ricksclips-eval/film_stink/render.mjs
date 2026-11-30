@@ -51,9 +51,12 @@ try {
   }
   if (arg('--full')) {
     const nW = Number(arg('--workers', 2)), out = `${ROOT}/out/frames`; fs.mkdirSync(out, { recursive: true });
-    const { info } = await page(browser); const todo = [...Array(info.frames).keys()].filter(f => !fs.existsSync(`${out}/f_${pad(f)}.png`)); let next = 0, done = 0; const t0 = Date.now();
-    await Promise.all([...Array(nW)].map(async () => { const b = await launch(); const { p } = await page(b);
-      while (next < todo.length) { const f = todo[next++]; save(`${out}/f_${pad(f)}.png`, await p.evaluate(f => window.renderFrame(f), f)); if (++done % 20 === 0) console.log(`${done}/${todo.length} frames, ${((Date.now() - t0) / done / 1000).toFixed(2)} s/frame`); }
+    const first = await page(browser); const info = first.info; await first.p.close(); const todo = [...Array(info.frames).keys()].filter(f => !fs.existsSync(`${out}/f_${pad(f)}.png`)); let next = 0, done = 0; const t0 = Date.now();
+    const retry = [];   // a crashed browser (out of memory) is replaced and its frame is rendered again
+    await Promise.all([...Array(nW)].map(async () => { let b = await launch(), { p } = await page(b);
+      while (next < todo.length || retry.length) { const f = retry.length ? retry.pop() : todo[next++];
+        try { save(`${out}/f_${pad(f)}.png`, await p.evaluate(f => window.renderFrame(f), f)); if (++done % 20 === 0) console.log(`${done}/${todo.length} frames, ${((Date.now() - t0) / done / 1000).toFixed(2)} s/frame`); }
+        catch (e) { console.log('worker restart at frame', f, String(e.message).slice(0, 60)); retry.push(f); try { await b.close(); } catch {} b = await launch(); ({ p } = await page(b)); } }
       await b.close(); }));
     console.log('left', info.frames - fs.readdirSync(out).length);
   }
