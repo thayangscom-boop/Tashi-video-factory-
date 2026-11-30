@@ -1,4 +1,4 @@
-# The Great Stink v1: publish package (16:9, about 3 minutes)
+# The Great Stink v1: publish package (16:9, 2 min 50 s)
 
 ## Titles (pick one)
 1. The Smell That Forced London to Fix Itself
@@ -18,14 +18,14 @@ What should your city fix before the smell arrives? Tell me below.
 
 Chapters
 0:00 The government runs out of its own building
-0:20 London's problem
-0:45 Cholera and the "bad air" theory
-1:05 The heatwave of 1858
-1:30 Parliament and the 18 day law
-1:50 The engineer's plan
-2:20 "We're only going to do this once"
-2:40 Cholera returns, 1866
-3:00 Why it still matters
+0:09 London's problem
+0:39 Cholera and the "bad air" theory
+0:48 The heatwave of 1858
+1:05 Parliament and the 18 day law
+1:28 The engineer's plan
+1:53 "We're only going to do this once"
+2:11 Cholera returns, 1866
+2:23 Why it still matters
 
 Notes on accuracy: the line "we're only going to do this once" is widely attributed to the engineer but has no confirmed primary source, so the video says "he's said to have told his team". The curtains soaked in chloride of lime are a frequently repeated account from the period. Scenes and dialogue are dramatised, and the characters are generic designs, not likenesses.
 
