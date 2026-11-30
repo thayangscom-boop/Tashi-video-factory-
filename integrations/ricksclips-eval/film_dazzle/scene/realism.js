@@ -27,13 +27,23 @@ function makeNoise(seed) {
 const N = makeNoise(1945);
 
 // ---------- texture generation: height -> albedo (detail, ~0.7..1.0 so the material colour tints it), normal, roughness ----------
-const SIZE = 256;
+const SIZE = 512;
 function bake(kind) {
   const W = SIZE, H = SIZE, h = new Float32Array(W * H), alb = new Float32Array(W * H), rough = new Float32Array(W * H);
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
     const u = x / W * 8, v = y / H * 8, i = y * W + x; let hh = 0, a = 0.85, r = 0.85;
     const f = N.fbm(u, v, 5, 8), g = N.fbm(u * 2 + 3, v * 2 + 7, 3, 16);
     switch (kind) {
+      case 'plating': {   // riveted steel plates: one plate per tile along u, four strakes per tile along v
+        const py = v * 0.5, row = Math.floor(py), px = u * 0.125 + (row % 2) * 0.5, fx = px - Math.floor(px), fy = py - row;
+        const seam = (fx < 0.012 || fy < 0.05) ? 1 : 0;
+        const riv = ((Math.abs(fy - 0.12) < 0.028 && Math.abs(((px * 26) % 1) - 0.5) < 0.16) || (Math.abs(fx - 0.03) < 0.007 && Math.abs(((py * 7) % 1) - 0.5) < 0.2)) ? 1 : 0;
+        const rust = Math.max(0, g - 0.6);
+        hh = -seam * 0.7 + riv * 0.7 + f * 0.1; a = 0.93 + (f - 0.5) * 0.12 - seam * 0.2 - rust * 0.55; r = 0.48 + f * 0.2 + rust * 1.2; break; }
+      case 'brick': { const by = v * 4, row = Math.floor(by), bx = u * 1 + (row % 2) * 0.5, fx = bx - Math.floor(bx), fy = by - row, mortar = (fx < 0.07 || fy < 0.13) ? 1 : 0, tone = N.n2(Math.floor(bx) * 3.7 + 1.3, row * 5.1);
+        hh = -mortar * 0.8 + f * 0.2; a = mortar ? 1.02 : 0.74 + tone * 0.3 + (f - 0.5) * 0.1; r = 0.9; break; }
+      case 'stone': { const by = v * 0.5, row = Math.floor(by), bx = u * 0.25 + (row % 2) * 0.5, fx = bx - Math.floor(bx), fy = by - row, mortar = (fx < 0.02 || fy < 0.04) ? 1 : 0, tone = N.n2(Math.floor(bx) * 3.7, row * 5.1);
+        hh = -mortar * 0.9 + f * 0.6 + g * 0.2; a = 0.72 + tone * 0.22 + (f - 0.5) * 0.25 - mortar * 0.3; r = 0.92; break; }
       case 'dirt': { const grain = N.n2(u * 32, v * 32), peb = Math.max(0, N.n2(u * 18 + 5, v * 18) - 0.78) * 5; hh = f * 0.25 + grain * 0.35 + peb; a = 0.8 + (f - 0.5) * 0.22 + (grain - 0.5) * 0.12 - peb * 0.12; r = 0.95; break; }
       case 'wood': { const plank = Math.floor(v * 0.75) , gr = Math.sin((u * 5 + N.fbm(u * 0.6, v * 3 + plank * 3, 3, 8) * 6) * 3.1) * 0.5 + 0.5; const seam = (v * 0.75) % 1 < 0.04 ? 1 : 0;
         hh = gr * 0.25 - seam * 0.8 + f * 0.15; a = 0.72 + gr * 0.18 + (N.n2(plank * 7.3, 0.5) - 0.5) * 0.16 - seam * 0.35; r = 0.75 + f * 0.15; break; }
@@ -66,14 +76,15 @@ const repeated = (k, rx, ry) => { const key = `${k}:${rx.toFixed(2)}:${ry.toFixe
 
 // ---------- surface kind by mesh name (names come from world.js) ----------
 const KIND = [
+  [/hull|superstructure|funnel|turret|gun_|bridge_wing|cowl|davit|bulkhead|hatch_door|torpedo/, 'plating', 2.4], [/warehouse|chimney/, 'brick', 2.0], [/quay|bollard_base/, 'stone', 3.0], [/deck|wood|plank|chair|panel|beam|bench|stool|barrel/, 'wood', 1.2],
   [/road/, 'asphalt', 2.5], [/ground|floor_dirt/, 'dirt', 3.0], [/mesa|rock|boulder|ruin|castle|stone|plinth/, 'rock', 4], [/roof|porch_roof|coop_roof/, 'tin', 1.2], [/walls$|^walls|right_wall|left_wall|back_wall|storefront/, 'plaster', 2.5],
   [/coop|crate|ramp|bench_base|bed_frame|headboard|nightstand|shelf|booth|desk|table|stump|feed|block|drawers|chair|porch_post|pen_post|post|banner_pole|sign_post|light_pole|book/, 'wood', 1.0],
   [/trunk|cactus/, 'bark', 1.5], [/tent|awning|blanket|mattress|pillow|suitcase|canvas|sack/, 'fabric', 1.2], [/bench_top/, 'asphalt', 2.0], [/floor/, 'wood', 1.2],
   [/car_|fender|hood|cab|trailer|lamp|scope|axe_head|tyre|whitewall|hub|wheel|spoke|rim|cabin|dish|tripod|leg|lattice|blade|vane/, 'metal', 1.0], [/tile/, 'tile', 1.0],
 ];
 function kindOf(name) { for (const [re, k, s] of KIND) if (re.test(name)) return [k, s]; return ['plain', 1.5]; }
-const ROUGH = { dirt: 1.0, rock: 0.95, tin: 0.55, plaster: 0.9, wood: 0.8, bark: 0.95, fabric: 0.95, asphalt: 0.9, metal: 0.45, tile: 0.35, plain: 0.75 };
-const METAL = { tin: 0.55, metal: 0.35 };
+const ROUGH = { plating: 0.55, brick: 0.92, stone: 0.92, dirt: 1.0, rock: 0.95, tin: 0.55, plaster: 0.9, wood: 0.8, bark: 0.95, fabric: 0.95, asphalt: 0.9, metal: 0.45, tile: 0.35, plain: 0.75 };
+const METAL = { tin: 0.55, metal: 0.35, plating: 0.3 };
 
 export function realify(scene, { skip = () => false } = {}) {
   const box = new THREE.Box3(), size = new THREE.Vector3();
@@ -87,7 +98,7 @@ export function realify(scene, { skip = () => false } = {}) {
       if (!m || m.isShaderMaterial || m.isMeshBasicMaterial || m.isMeshDepthMaterial) return m;   // sky, emissive bulbs, neon, decals stay
       const [kind, metres] = kindOf(o.name || (o.parent && o.parent.name) || '');
       box.setFromObject(o); box.getSize(size); const ext = Math.max(size.x, size.z, size.y, 0.05);
-      const reps = Math.max(1, ext / metres), t = repeated(kind, reps, reps);
+      const reps = Math.max(1, ext / metres), rpt = o.userData.rep, t = rpt ? repeated(kind, rpt[0], rpt[1]) : repeated(kind, reps, reps);
       const p = { color: m.color ? m.color.clone() : new THREE.Color('#fff'), roughness: ROUGH[kind] ?? 0.8, metalness: METAL[kind] ?? 0.0,
         normalMap: t.normalMap, normalScale: new THREE.Vector2(0.9, 0.9), roughnessMap: t.roughnessMap,
         transparent: m.transparent, opacity: m.opacity, side: m.side, alphaTest: m.alphaTest, depthWrite: m.depthWrite,

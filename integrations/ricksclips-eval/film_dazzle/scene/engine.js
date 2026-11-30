@@ -128,7 +128,7 @@ function drawLabel(g, t, shot) {
 // ---------- light ----------
 function applyLight(name, focus) {
   const L = LIGHTS[name]; S.sun.color.set(L.sun); S.sun.intensity = L.sunI; S.hemi.color.set(L.hemiSky); S.hemi.groundColor.set(L.hemiGround); S.hemi.intensity = L.hemiI;
-  S.world.sky.uTop.value.set(L.skyTop); S.world.sky.uHor.value.set(L.skyHor); S.world.sky.uSunCol.value.set(L.sunCol); S.world.sky.uSun.value.set(...L.sunDir);
+  S.world.sky.uTop.value.set(L.skyTop); S.world.sky.uHor.value.set(L.skyHor); S.world.sky.uSunCol.value.set(L.sunCol); S.world.sky.uSun.value.set(...L.sunDir); if (S.world.sky.uCov) S.world.sky.uCov.value = L.cloud ?? 0.5;
   S.scene.fog.color.set(L.fog); S.scene.fog.near = L.fogN; S.scene.fog.far = L.fogF; S.cardTint.set(L.card); S.grade.uniforms.uWarm.value = L.grade.warm; S.grade.uniforms.uSat.value = L.grade.sat;
   S.world.lampLight.intensity = 0.0;
   for (const l of S.world.lamps || []) l.intensity = L.lamps || 0; for (const l of S.world.subLights || []) l.intensity = L.red || 0;
