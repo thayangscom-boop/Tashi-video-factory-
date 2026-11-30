@@ -1,0 +1,242 @@
+[
+ {
+  "id": "l01",
+  "who": "N",
+  "text": "In the summer of 1858, the most powerful government on Earth ran out of its own building, holding its nose.",
+  "say": "In the summer of eighteen fifty-eight, the most powerful government on Earth ran out of its own building, holding its nose."
+ },
+ {
+  "id": "l01b",
+  "who": "N",
+  "text": "And it wasn't a war or a fire that chased them out. It was a smell."
+ },
+ {
+  "id": "l02",
+  "who": "N",
+  "text": "You see, London has a problem. And the problem is poop."
+ },
+ {
+  "id": "l03",
+  "who": "N",
+  "text": "Two and a half million people live here, and everything they flush ends up in the same place. The River Thames.",
+  "say": "Two and a half million people live here, and everything they flush ends up in the same place. The River Tems."
+ },
+ {
+  "id": "l04",
+  "who": "N",
+  "text": "For centuries, the city got by on cesspits. Basically, a hole under your house."
+ },
+ {
+  "id": "l05",
+  "who": "N",
+  "text": "Then a fancy new invention shows up. The flush toilet."
+ },
+ {
+  "id": "l06",
+  "who": "N",
+  "text": "Everybody wants one. And every flush sends more water, and more of everything else, pouring into old sewers built for rain."
+ },
+ {
+  "id": "l07",
+  "who": "N",
+  "text": "Those sewers empty straight into the river."
+ },
+ {
+  "id": "l08",
+  "who": "N",
+  "text": "The same river the city drinks from."
+ },
+ {
+  "id": "l09",
+  "who": "N",
+  "text": "A famous scientist rows out to take a look, and writes to the newspaper that the whole river is an opaque, pale brown fluid."
+ },
+ {
+  "id": "l10",
+  "who": "N",
+  "text": "Meanwhile, cholera is killing people by the thousands."
+ },
+ {
+  "id": "l11",
+  "who": "N",
+  "text": "Doctors are sure the cause is bad air. They call it miasma."
+ },
+ {
+  "id": "l12",
+  "who": "N",
+  "text": "One doctor says, no, it's the water! Nobody listens.",
+  "quote": [
+   3,
+   7
+  ]
+ },
+ {
+  "id": "l13",
+  "who": "N",
+  "text": "Then comes the summer of 1858, and a heatwave.",
+  "say": "Then comes the summer of eighteen fifty-eight, and a heatwave."
+ },
+ {
+  "id": "l13b",
+  "who": "N",
+  "text": "In the shade, it's over ninety degrees."
+ },
+ {
+  "id": "l14",
+  "who": "N",
+  "text": "The river drops, and the sun starts cooking everything left on its banks."
+ },
+ {
+  "id": "l15",
+  "who": "N",
+  "text": "The smell is so bad that the newspapers give it a name. The Great Stink."
+ },
+ {
+  "id": "l15b",
+  "who": "N",
+  "text": "Even the Queen tries a pleasure cruise on the river. She's back on shore within minutes."
+ },
+ {
+  "id": "l16",
+  "who": "N",
+  "text": "And right on the riverbank sits the brand new Houses of Parliament."
+ },
+ {
+  "id": "l17",
+  "who": "N",
+  "text": "Inside, the politicians try everything. They soak the curtains in chemicals. It doesn't help."
+ },
+ {
+  "id": "l18",
+  "who": "N",
+  "text": "They talk about moving the whole government out of London."
+ },
+ {
+  "id": "l19",
+  "who": "N",
+  "text": "One minister calls the river a pool, reeking with ineffable and intolerable horrors."
+ },
+ {
+  "id": "l20",
+  "who": "N",
+  "text": "So what happens when the smell finally reaches the people in charge?"
+ },
+ {
+  "id": "l21",
+  "who": "N",
+  "text": "Well, for years, plans to fix the sewers had been stuck in arguments about money."
+ },
+ {
+  "id": "l22",
+  "who": "N",
+  "text": "Now, a bill to fix them becomes law in eighteen days."
+ },
+ {
+  "id": "l23",
+  "who": "N",
+  "text": "The job goes to an engineer named Joseph Bazalgette.",
+  "say": "The job goes to an engineer named Joseph Bazzle-jet."
+ },
+ {
+  "id": "l24",
+  "who": "N",
+  "text": "His plan is simple, and enormous. Catch all the sewage before it reaches the river, and carry it miles downstream, away from the city."
+ },
+ {
+  "id": "l25",
+  "who": "N",
+  "text": "That means more than eighty miles of giant brick tunnels running alongside the Thames, fed by over a thousand miles of street sewers.",
+  "say": "That means more than eighty miles of giant brick tunnels running alongside the Tems, fed by over a thousand miles of street sewers."
+ },
+ {
+  "id": "l25b",
+  "who": "N",
+  "text": "And where the land is too low for it to flow, giant steam engines lift it back up."
+ },
+ {
+  "id": "l26",
+  "who": "N",
+  "text": "To hide the biggest ones, he builds new riverbanks right on top of them. Londoners still walk on them today. They're called the Embankments."
+ },
+ {
+  "id": "l27",
+  "who": "N",
+  "text": "And here's the part engineers still talk about."
+ },
+ {
+  "id": "l28",
+  "who": "N",
+  "text": "He works out how wide the pipes need to be for the most crowded part of the city."
+ },
+ {
+  "id": "l29",
+  "who": "N",
+  "text": "Then he's said to have told his team, we're only going to do this once. And he doubles it.",
+  "quote": [
+   8,
+   15
+  ]
+ },
+ {
+  "id": "l31",
+  "who": "N",
+  "text": "The work takes years. Thousands of workers, digging under streets, under railways, under houses."
+ },
+ {
+  "id": "l31b",
+  "who": "N",
+  "text": "They lay more than three hundred million bricks."
+ },
+ {
+  "id": "l32",
+  "who": "N",
+  "text": "Then, in 1866, cholera comes back to London.",
+  "say": "Then, in eighteen sixty-six, cholera comes back to London."
+ },
+ {
+  "id": "l33",
+  "who": "N",
+  "text": "But this time, it mostly strikes one part of the city. The part still waiting to be connected to the new sewers."
+ },
+ {
+  "id": "l34",
+  "who": "N",
+  "text": "Everywhere the new system is running, the disease barely appears."
+ },
+ {
+  "id": "l35",
+  "who": "N",
+  "text": "The engineers had set out to get rid of a smell."
+ },
+ {
+  "id": "l36",
+  "who": "N",
+  "text": "By accident, they cleaned up the water, and proved that one doctor right."
+ },
+ {
+  "id": "l37",
+  "who": "N",
+  "text": "He never saw it. He died in the summer of 1858, just as the Great Stink began.",
+  "say": "He never saw it. He died in the summer of eighteen fifty-eight, just as the Great Stink began."
+ },
+ {
+  "id": "l38",
+  "who": "N",
+  "text": "And those doubled pipes? London kept growing, far past anything he could have imagined."
+ },
+ {
+  "id": "l39",
+  "who": "N",
+  "text": "His sewers carried the load for more than a hundred and fifty years, and they're still working under the city today."
+ },
+ {
+  "id": "l40",
+  "who": "N",
+  "text": "So the next time someone says politicians never fix anything, remember. They do."
+ },
+ {
+  "id": "l41",
+  "who": "N",
+  "text": "You just have to make sure the smell reaches them first."
+ }
+]

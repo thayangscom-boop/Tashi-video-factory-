@@ -1,0 +1,1623 @@
+{
+ "CARD": {
+  "W": 800,
+  "H": 1500,
+  "CX": 400,
+  "GY": 1440
+ },
+ "metrics": {
+  "mp1": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "mp2": {
+   "px": 812.8883108280194,
+   "headPx": 284,
+   "hy": 759.24
+  },
+  "mp3": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "mp4": {
+   "px": 1072.3434377710357,
+   "headPx": 264,
+   "hy": 487.03999999999996
+  },
+  "minister": {
+   "px": 908.761558007441,
+   "headPx": 236,
+   "hy": 637.96
+  },
+  "engineer": {
+   "px": 929.6629974670859,
+   "headPx": 300,
+   "hy": 646
+  },
+  "doctor": {
+   "px": 1072.3434377710357,
+   "headPx": 264,
+   "hy": 487.03999999999996
+  },
+  "scientist": {
+   "px": 812.8883108280194,
+   "headPx": 284,
+   "hy": 759.24
+  },
+  "queen": {
+   "px": 943.4321845646459,
+   "headPx": 300,
+   "hy": 653
+  },
+  "lady": {
+   "px": 943.4321845646459,
+   "headPx": 300,
+   "hy": 653
+  },
+  "gent": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "newsboy": {
+   "px": 612.6629974670859,
+   "headPx": 300,
+   "hy": 963
+  },
+  "worker": {
+   "px": 908.761558007441,
+   "headPx": 236,
+   "hy": 637.96
+  },
+  "worker2": {
+   "px": 929.6629974670859,
+   "headPx": 300,
+   "hy": 646
+  },
+  "worker3": {
+   "px": 868.4419983113906,
+   "headPx": 200,
+   "hy": 662
+  },
+  "poor": {
+   "px": 889.0811177034913,
+   "headPx": 272,
+   "hy": 673.9200000000001
+  },
+  "mother": {
+   "px": 943.4321845646459,
+   "headPx": 300,
+   "hy": 653
+  }
+ },
+ "states": {
+  "mp1_flinch_disgust": {
+   "who": "mp1",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": true
+  },
+  "mp1_flinch_disgust@blink": {
+   "who": "mp1",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "mp2_flinch_sick": {
+   "who": "mp2",
+   "pose": "flinch",
+   "face": "sick",
+   "blink": true
+  },
+  "mp2_flinch_sick@blink": {
+   "who": "mp2",
+   "pose": "flinch",
+   "face": "sick",
+   "blink": "closed"
+  },
+  "mp3_flinch_disgust": {
+   "who": "mp3",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": true
+  },
+  "mp3_flinch_disgust@blink": {
+   "who": "mp3",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "mp4_flinch_terrified": {
+   "who": "mp4",
+   "pose": "flinch",
+   "face": "terrified",
+   "blink": true
+  },
+  "mp4_flinch_terrified@blink": {
+   "who": "mp4",
+   "pose": "flinch",
+   "face": "terrified",
+   "blink": "closed"
+  },
+  "minister_hand_mouth_disgust": {
+   "who": "minister",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": true
+  },
+  "minister_hand_mouth_disgust@blink": {
+   "who": "minister",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "mp1_walk0_disgust": {
+   "who": "mp1",
+   "pose": "walk0",
+   "face": "disgust",
+   "blink": false
+  },
+  "mp1_walk1_disgust": {
+   "who": "mp1",
+   "pose": "walk1",
+   "face": "disgust",
+   "blink": false
+  },
+  "mp3_walk0_terrified": {
+   "who": "mp3",
+   "pose": "walk0",
+   "face": "terrified",
+   "blink": false
+  },
+  "mp3_walk1_terrified": {
+   "who": "mp3",
+   "pose": "walk1",
+   "face": "terrified",
+   "blink": false
+  },
+  "mp4_walk0_sick": {
+   "who": "mp4",
+   "pose": "walk0",
+   "face": "sick",
+   "blink": false
+  },
+  "mp4_walk1_sick": {
+   "who": "mp4",
+   "pose": "walk1",
+   "face": "sick",
+   "blink": false
+  },
+  "mp2_walk0_disgust": {
+   "who": "mp2",
+   "pose": "walk0",
+   "face": "disgust",
+   "blink": false
+  },
+  "mp2_walk1_disgust": {
+   "who": "mp2",
+   "pose": "walk1",
+   "face": "disgust",
+   "blink": false
+  },
+  "minister_walk0_disgust": {
+   "who": "minister",
+   "pose": "walk0",
+   "face": "disgust",
+   "blink": false
+  },
+  "minister_walk1_disgust": {
+   "who": "minister",
+   "pose": "walk1",
+   "face": "disgust",
+   "blink": false
+  },
+  "mp2_hand_mouth_disgust": {
+   "who": "mp2",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": true
+  },
+  "mp2_hand_mouth_disgust@blink": {
+   "who": "mp2",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "mp4_flinch_sick": {
+   "who": "mp4",
+   "pose": "flinch",
+   "face": "sick",
+   "blink": true
+  },
+  "mp4_flinch_sick@blink": {
+   "who": "mp4",
+   "pose": "flinch",
+   "face": "sick",
+   "blink": "closed"
+  },
+  "lady_hand_mouth_disgust": {
+   "who": "lady",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": true
+  },
+  "lady_hand_mouth_disgust@blink": {
+   "who": "lady",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "gent_flinch_disgust": {
+   "who": "gent",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": true
+  },
+  "gent_flinch_disgust@blink": {
+   "who": "gent",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "lady_stand_happy": {
+   "who": "lady",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": true
+  },
+  "lady_stand_happy@blink": {
+   "who": "lady",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "gent_hands_hips_smirk": {
+   "who": "gent",
+   "pose": "hands_hips",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "gent_hands_hips_smirk@blink": {
+   "who": "gent",
+   "pose": "hands_hips",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "newsboy_walk0_happy": {
+   "who": "newsboy",
+   "pose": "walk0",
+   "face": "k:happy",
+   "blink": false
+  },
+  "newsboy_walk1_happy": {
+   "who": "newsboy",
+   "pose": "walk1",
+   "face": "k:happy",
+   "blink": false
+  },
+  "mother_stand_happy": {
+   "who": "mother",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": true
+  },
+  "mother_stand_happy@blink": {
+   "who": "mother",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "poor_stand_happy": {
+   "who": "poor",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": true
+  },
+  "poor_stand_happy@blink": {
+   "who": "poor",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "worker_walk0_happy": {
+   "who": "worker",
+   "pose": "walk0",
+   "face": "k:happy",
+   "blink": false
+  },
+  "worker_walk1_happy": {
+   "who": "worker",
+   "pose": "walk1",
+   "face": "k:happy",
+   "blink": false
+  },
+  "worker2_hands_hips_happy": {
+   "who": "worker2",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": true
+  },
+  "worker2_hands_hips_happy@blink": {
+   "who": "worker2",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "mp4_stand_smirk": {
+   "who": "mp4",
+   "pose": "stand",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "mp4_stand_smirk@blink": {
+   "who": "mp4",
+   "pose": "stand",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "gent_hands_hips_proud": {
+   "who": "gent",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": true
+  },
+  "gent_hands_hips_proud@blink": {
+   "who": "gent",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "gent_point_out_proud": {
+   "who": "gent",
+   "pose": "point_out",
+   "face": "proud",
+   "blink": true
+  },
+  "gent_point_out_proud@blink": {
+   "who": "gent",
+   "pose": "point_out",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "poor_stand_curious": {
+   "who": "poor",
+   "pose": "stand",
+   "face": "curious",
+   "blink": true
+  },
+  "poor_stand_curious@blink": {
+   "who": "poor",
+   "pose": "stand",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "gent_cheer_delight": {
+   "who": "gent",
+   "pose": "cheer",
+   "face": "delight",
+   "blink": true
+  },
+  "gent_cheer_delight@blink": {
+   "who": "gent",
+   "pose": "cheer",
+   "face": "delight",
+   "blink": "closed"
+  },
+  "lady_cheer_delight": {
+   "who": "lady",
+   "pose": "cheer",
+   "face": "delight",
+   "blink": true
+  },
+  "lady_cheer_delight@blink": {
+   "who": "lady",
+   "pose": "cheer",
+   "face": "delight",
+   "blink": "closed"
+  },
+  "gent_reach_up_money": {
+   "who": "gent",
+   "pose": "reach_up",
+   "face": "money",
+   "blink": true
+  },
+  "gent_reach_up_money@blink": {
+   "who": "gent",
+   "pose": "reach_up",
+   "face": "money",
+   "blink": "closed"
+  },
+  "mother_cheer_happy": {
+   "who": "mother",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": true
+  },
+  "mother_cheer_happy@blink": {
+   "who": "mother",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "mp4_reach_up_starstruck": {
+   "who": "mp4",
+   "pose": "reach_up",
+   "face": "starstruck",
+   "blink": true
+  },
+  "mp4_reach_up_starstruck@blink": {
+   "who": "mp4",
+   "pose": "reach_up",
+   "face": "starstruck",
+   "blink": "closed"
+  },
+  "worker2_cheer_happy": {
+   "who": "worker2",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": true
+  },
+  "worker2_cheer_happy@blink": {
+   "who": "worker2",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "newsboy_cheer_delight": {
+   "who": "newsboy",
+   "pose": "cheer",
+   "face": "delight",
+   "blink": true
+  },
+  "newsboy_cheer_delight@blink": {
+   "who": "newsboy",
+   "pose": "cheer",
+   "face": "delight",
+   "blink": "closed"
+  },
+  "poor_hold_up_happy": {
+   "who": "poor",
+   "pose": "hold_up",
+   "face": "k:happy",
+   "blink": true
+  },
+  "poor_hold_up_happy@blink": {
+   "who": "poor",
+   "pose": "hold_up",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "poor_hand_mouth_sick": {
+   "who": "poor",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": true
+  },
+  "poor_hand_mouth_sick@blink": {
+   "who": "poor",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": "closed"
+  },
+  "mother_flinch_terrified": {
+   "who": "mother",
+   "pose": "flinch",
+   "face": "terrified",
+   "blink": true
+  },
+  "mother_flinch_terrified@blink": {
+   "who": "mother",
+   "pose": "flinch",
+   "face": "terrified",
+   "blink": "closed"
+  },
+  "scientist_push_curious": {
+   "who": "scientist",
+   "pose": "push",
+   "face": "curious",
+   "blink": true
+  },
+  "scientist_push_curious@blink": {
+   "who": "scientist",
+   "pose": "push",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "scientist_hand_mouth_disgust": {
+   "who": "scientist",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": true
+  },
+  "scientist_hand_mouth_disgust@blink": {
+   "who": "scientist",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "scientist_write_sus": {
+   "who": "scientist",
+   "pose": "write",
+   "face": "sus",
+   "blink": true
+  },
+  "scientist_write_sus@blink": {
+   "who": "scientist",
+   "pose": "write",
+   "face": "sus",
+   "blink": "closed"
+  },
+  "poor_lie_back_sick": {
+   "who": "poor",
+   "pose": "lie_back",
+   "face": "sick",
+   "blink": true
+  },
+  "poor_lie_back_sick@blink": {
+   "who": "poor",
+   "pose": "lie_back",
+   "face": "sick",
+   "blink": "closed"
+  },
+  "mother_kneel_wail": {
+   "who": "mother",
+   "pose": "kneel",
+   "face": "wail",
+   "blink": true
+  },
+  "mother_kneel_wail@blink": {
+   "who": "mother",
+   "pose": "kneel",
+   "face": "wail",
+   "blink": "closed"
+  },
+  "worker2_hand_mouth_sad": {
+   "who": "worker2",
+   "pose": "hand_mouth",
+   "face": "k:sad",
+   "blink": true
+  },
+  "worker2_hand_mouth_sad@blink": {
+   "who": "worker2",
+   "pose": "hand_mouth",
+   "face": "k:sad",
+   "blink": "closed"
+  },
+  "lady_hand_mouth_terrified": {
+   "who": "lady",
+   "pose": "hand_mouth",
+   "face": "terrified",
+   "blink": true
+  },
+  "lady_hand_mouth_terrified@blink": {
+   "who": "lady",
+   "pose": "hand_mouth",
+   "face": "terrified",
+   "blink": "closed"
+  },
+  "gent_point_up_proud": {
+   "who": "gent",
+   "pose": "point_up",
+   "face": "proud",
+   "blink": true
+  },
+  "gent_point_up_proud@blink": {
+   "who": "gent",
+   "pose": "point_up",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "lady_stand_curious": {
+   "who": "lady",
+   "pose": "stand",
+   "face": "curious",
+   "blink": true
+  },
+  "lady_stand_curious@blink": {
+   "who": "lady",
+   "pose": "stand",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "mp2_hands_hips_proud": {
+   "who": "mp2",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": true
+  },
+  "mp2_hands_hips_proud@blink": {
+   "who": "mp2",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "gent_hand_mouth_disgust": {
+   "who": "gent",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": true
+  },
+  "gent_hand_mouth_disgust@blink": {
+   "who": "gent",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "lady_hand_mouth_sick": {
+   "who": "lady",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": true
+  },
+  "lady_hand_mouth_sick@blink": {
+   "who": "lady",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": "closed"
+  },
+  "mp2_flinch_disgust": {
+   "who": "mp2",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": true
+  },
+  "mp2_flinch_disgust@blink": {
+   "who": "mp2",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "doctor_point_out_surprised_t": {
+   "who": "doctor",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true
+  },
+  "doctor_point_out_surprised_t@rest": {
+   "who": "doctor",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "rest"
+  },
+  "doctor_point_out_surprised_t@AI": {
+   "who": "doctor",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "AI"
+  },
+  "doctor_point_out_surprised_t@E": {
+   "who": "doctor",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "E"
+  },
+  "doctor_point_out_surprised_t@O": {
+   "who": "doctor",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "O"
+  },
+  "doctor_point_out_surprised_t@MBP": {
+   "who": "doctor",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "doctor_point_out_surprised_t@FV": {
+   "who": "doctor",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "FV"
+  },
+  "doctor_stand_sad_back": {
+   "who": "doctor",
+   "pose": "stand",
+   "face": "k:sad",
+   "blink": false,
+   "view": "back"
+  },
+  "gent_shrug_bruh": {
+   "who": "gent",
+   "pose": "shrug",
+   "face": "bruh",
+   "blink": true
+  },
+  "gent_shrug_bruh@blink": {
+   "who": "gent",
+   "pose": "shrug",
+   "face": "bruh",
+   "blink": "closed"
+  },
+  "lady_shrug_eyeRoll": {
+   "who": "lady",
+   "pose": "shrug",
+   "face": "eyeRoll",
+   "blink": true
+  },
+  "lady_shrug_eyeRoll@blink": {
+   "who": "lady",
+   "pose": "shrug",
+   "face": "eyeRoll",
+   "blink": "closed"
+  },
+  "mp2_hands_hips_judging": {
+   "who": "mp2",
+   "pose": "hands_hips",
+   "face": "judging",
+   "blink": true
+  },
+  "mp2_hands_hips_judging@blink": {
+   "who": "mp2",
+   "pose": "hands_hips",
+   "face": "judging",
+   "blink": "closed"
+  },
+  "gent_shrug_tired": {
+   "who": "gent",
+   "pose": "shrug",
+   "face": "tired",
+   "blink": true
+  },
+  "gent_shrug_tired@blink": {
+   "who": "gent",
+   "pose": "shrug",
+   "face": "tired",
+   "blink": "closed"
+  },
+  "newsboy_reach_up_scream": {
+   "who": "newsboy",
+   "pose": "reach_up",
+   "face": "scream",
+   "blink": true
+  },
+  "newsboy_reach_up_scream@blink": {
+   "who": "newsboy",
+   "pose": "reach_up",
+   "face": "scream",
+   "blink": "closed"
+  },
+  "newsboy_point_out_scream": {
+   "who": "newsboy",
+   "pose": "point_out",
+   "face": "scream",
+   "blink": true
+  },
+  "newsboy_point_out_scream@blink": {
+   "who": "newsboy",
+   "pose": "point_out",
+   "face": "scream",
+   "blink": "closed"
+  },
+  "queen_hands_hips_proud": {
+   "who": "queen",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": true
+  },
+  "queen_hands_hips_proud@blink": {
+   "who": "queen",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "queen_flinch_omg": {
+   "who": "queen",
+   "pose": "flinch",
+   "face": "omg",
+   "blink": true
+  },
+  "queen_flinch_omg@blink": {
+   "who": "queen",
+   "pose": "flinch",
+   "face": "omg",
+   "blink": "closed"
+  },
+  "queen_hand_mouth_disgust": {
+   "who": "queen",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": true
+  },
+  "queen_hand_mouth_disgust@blink": {
+   "who": "queen",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "mp1_hand_mouth_disgust": {
+   "who": "mp1",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": true
+  },
+  "mp1_hand_mouth_disgust@blink": {
+   "who": "mp1",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "mp2_hand_mouth_sick": {
+   "who": "mp2",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": true
+  },
+  "mp2_hand_mouth_sick@blink": {
+   "who": "mp2",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": "closed"
+  },
+  "mp3_hand_mouth_disgust": {
+   "who": "mp3",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": true
+  },
+  "mp3_hand_mouth_disgust@blink": {
+   "who": "mp3",
+   "pose": "hand_mouth",
+   "face": "disgust",
+   "blink": "closed"
+  },
+  "mp4_hand_mouth_terrified": {
+   "who": "mp4",
+   "pose": "hand_mouth",
+   "face": "terrified",
+   "blink": true
+  },
+  "mp4_hand_mouth_terrified@blink": {
+   "who": "mp4",
+   "pose": "hand_mouth",
+   "face": "terrified",
+   "blink": "closed"
+  },
+  "minister_stand_sus": {
+   "who": "minister",
+   "pose": "stand",
+   "face": "sus",
+   "blink": true
+  },
+  "minister_stand_sus@blink": {
+   "who": "minister",
+   "pose": "stand",
+   "face": "sus",
+   "blink": "closed"
+  },
+  "worker2_reach_up_strain": {
+   "who": "worker2",
+   "pose": "reach_up",
+   "face": "strain",
+   "blink": true
+  },
+  "worker2_reach_up_strain@blink": {
+   "who": "worker2",
+   "pose": "reach_up",
+   "face": "strain",
+   "blink": "closed"
+  },
+  "mp1_hand_mouth_sus": {
+   "who": "mp1",
+   "pose": "hand_mouth",
+   "face": "sus",
+   "blink": true
+  },
+  "mp1_hand_mouth_sus@blink": {
+   "who": "mp1",
+   "pose": "hand_mouth",
+   "face": "sus",
+   "blink": "closed"
+  },
+  "mp1_flinch_wail": {
+   "who": "mp1",
+   "pose": "flinch",
+   "face": "wail",
+   "blink": true
+  },
+  "mp1_flinch_wail@blink": {
+   "who": "mp1",
+   "pose": "flinch",
+   "face": "wail",
+   "blink": "closed"
+  },
+  "mp3_point_out_surprised": {
+   "who": "mp3",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": true
+  },
+  "mp3_point_out_surprised@blink": {
+   "who": "mp3",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "blink": "closed"
+  },
+  "mp4_stand_confused_back": {
+   "who": "mp4",
+   "pose": "stand",
+   "face": "confused",
+   "blink": false,
+   "view": "back"
+  },
+  "mp2_shrug_confused": {
+   "who": "mp2",
+   "pose": "shrug",
+   "face": "confused",
+   "blink": true
+  },
+  "mp2_shrug_confused@blink": {
+   "who": "mp2",
+   "pose": "shrug",
+   "face": "confused",
+   "blink": "closed"
+  },
+  "minister_finger_up_surprised_t": {
+   "who": "minister",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true
+  },
+  "minister_finger_up_surprised_t@rest": {
+   "who": "minister",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "rest"
+  },
+  "minister_finger_up_surprised_t@AI": {
+   "who": "minister",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "AI"
+  },
+  "minister_finger_up_surprised_t@E": {
+   "who": "minister",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "E"
+  },
+  "minister_finger_up_surprised_t@O": {
+   "who": "minister",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "O"
+  },
+  "minister_finger_up_surprised_t@MBP": {
+   "who": "minister",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "minister_finger_up_surprised_t@FV": {
+   "who": "minister",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "FV"
+  },
+  "mp3_hand_mouth_sick": {
+   "who": "mp3",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": true
+  },
+  "mp3_hand_mouth_sick@blink": {
+   "who": "mp3",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": "closed"
+  },
+  "mp2_clap_proud": {
+   "who": "mp2",
+   "pose": "clap",
+   "face": "proud",
+   "blink": true
+  },
+  "mp2_clap_proud@blink": {
+   "who": "mp2",
+   "pose": "clap",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "mp1_hands_hips_rage": {
+   "who": "mp1",
+   "pose": "hands_hips",
+   "face": "rage",
+   "blink": true
+  },
+  "mp1_hands_hips_rage@blink": {
+   "who": "mp1",
+   "pose": "hands_hips",
+   "face": "rage",
+   "blink": "closed"
+  },
+  "engineer_shrug_tired": {
+   "who": "engineer",
+   "pose": "shrug",
+   "face": "tired",
+   "blink": true
+  },
+  "engineer_shrug_tired@blink": {
+   "who": "engineer",
+   "pose": "shrug",
+   "face": "tired",
+   "blink": "closed"
+  },
+  "mp2_point_out_rage": {
+   "who": "mp2",
+   "pose": "point_out",
+   "face": "rage",
+   "blink": true
+  },
+  "mp2_point_out_rage@blink": {
+   "who": "mp2",
+   "pose": "point_out",
+   "face": "rage",
+   "blink": "closed"
+  },
+  "mp3_finger_up_rage": {
+   "who": "mp3",
+   "pose": "finger_up",
+   "face": "rage",
+   "blink": true
+  },
+  "mp3_finger_up_rage@blink": {
+   "who": "mp3",
+   "pose": "finger_up",
+   "face": "rage",
+   "blink": "closed"
+  },
+  "mp4_shrug_bruh": {
+   "who": "mp4",
+   "pose": "shrug",
+   "face": "bruh",
+   "blink": true
+  },
+  "mp4_shrug_bruh@blink": {
+   "who": "mp4",
+   "pose": "shrug",
+   "face": "bruh",
+   "blink": "closed"
+  },
+  "mp1_reach_up_happy": {
+   "who": "mp1",
+   "pose": "reach_up",
+   "face": "k:happy",
+   "blink": true
+  },
+  "mp1_reach_up_happy@blink": {
+   "who": "mp1",
+   "pose": "reach_up",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "mp2_reach_up_delight": {
+   "who": "mp2",
+   "pose": "reach_up",
+   "face": "delight",
+   "blink": true
+  },
+  "mp2_reach_up_delight@blink": {
+   "who": "mp2",
+   "pose": "reach_up",
+   "face": "delight",
+   "blink": "closed"
+  },
+  "mp3_reach_up_happy": {
+   "who": "mp3",
+   "pose": "reach_up",
+   "face": "k:happy",
+   "blink": true
+  },
+  "mp3_reach_up_happy@blink": {
+   "who": "mp3",
+   "pose": "reach_up",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "mp4_reach_up_delight": {
+   "who": "mp4",
+   "pose": "reach_up",
+   "face": "delight",
+   "blink": true
+  },
+  "mp4_reach_up_delight@blink": {
+   "who": "mp4",
+   "pose": "reach_up",
+   "face": "delight",
+   "blink": "closed"
+  },
+  "minister_cheer_proud": {
+   "who": "minister",
+   "pose": "cheer",
+   "face": "proud",
+   "blink": true
+  },
+  "minister_cheer_proud@blink": {
+   "who": "minister",
+   "pose": "cheer",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "engineer_hands_hips_proud": {
+   "who": "engineer",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": true
+  },
+  "engineer_hands_hips_proud@blink": {
+   "who": "engineer",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "engineer_finger_up_smirk": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "engineer_finger_up_smirk@blink": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "engineer_point_up_happy_back": {
+   "who": "engineer",
+   "pose": "point_up",
+   "face": "k:happy",
+   "blink": false,
+   "view": "back"
+  },
+  "engineer_point_out_proud": {
+   "who": "engineer",
+   "pose": "point_out",
+   "face": "proud",
+   "blink": true
+  },
+  "engineer_point_out_proud@blink": {
+   "who": "engineer",
+   "pose": "point_out",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "worker_kneel_hammer_strain": {
+   "who": "worker",
+   "pose": "kneel_hammer",
+   "face": "strain",
+   "blink": false
+  },
+  "worker_kneel_hammer_hit_strain": {
+   "who": "worker",
+   "pose": "kneel_hammer_hit",
+   "face": "strain",
+   "blink": false
+  },
+  "worker2_push_strain": {
+   "who": "worker2",
+   "pose": "push",
+   "face": "strain",
+   "blink": true
+  },
+  "worker2_push_strain@blink": {
+   "who": "worker2",
+   "pose": "push",
+   "face": "strain",
+   "blink": "closed"
+  },
+  "worker3_reach_up_strain": {
+   "who": "worker3",
+   "pose": "reach_up",
+   "face": "strain",
+   "blink": true
+  },
+  "worker3_reach_up_strain@blink": {
+   "who": "worker3",
+   "pose": "reach_up",
+   "face": "strain",
+   "blink": "closed"
+  },
+  "worker_cheer_happy": {
+   "who": "worker",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": true
+  },
+  "worker_cheer_happy@blink": {
+   "who": "worker",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "worker2_point_up_amazed": {
+   "who": "worker2",
+   "pose": "point_up",
+   "face": "amazed",
+   "blink": true
+  },
+  "worker2_point_up_amazed@blink": {
+   "who": "worker2",
+   "pose": "point_up",
+   "face": "amazed",
+   "blink": "closed"
+  },
+  "gent_hands_hips_happy": {
+   "who": "gent",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": true
+  },
+  "gent_hands_hips_happy@blink": {
+   "who": "gent",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "lady_walk0_happy": {
+   "who": "lady",
+   "pose": "walk0",
+   "face": "k:happy",
+   "blink": false
+  },
+  "lady_walk1_happy": {
+   "who": "lady",
+   "pose": "walk1",
+   "face": "k:happy",
+   "blink": false
+  },
+  "gent_walk0_smirk": {
+   "who": "gent",
+   "pose": "walk0",
+   "face": "k:smirk",
+   "blink": false
+  },
+  "gent_walk1_smirk": {
+   "who": "gent",
+   "pose": "walk1",
+   "face": "k:smirk",
+   "blink": false
+  },
+  "newsboy_cheer_happy": {
+   "who": "newsboy",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": true
+  },
+  "newsboy_cheer_happy@blink": {
+   "who": "newsboy",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "gent_stand_smirk": {
+   "who": "gent",
+   "pose": "stand",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "gent_stand_smirk@blink": {
+   "who": "gent",
+   "pose": "stand",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "engineer_write_sus": {
+   "who": "engineer",
+   "pose": "write",
+   "face": "sus",
+   "blink": true
+  },
+  "engineer_write_sus@blink": {
+   "who": "engineer",
+   "pose": "write",
+   "face": "sus",
+   "blink": "closed"
+  },
+  "engineer_finger_up_surprised_t": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true
+  },
+  "engineer_finger_up_surprised_t@rest": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "rest"
+  },
+  "engineer_finger_up_surprised_t@AI": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "AI"
+  },
+  "engineer_finger_up_surprised_t@E": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "E"
+  },
+  "engineer_finger_up_surprised_t@O": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "O"
+  },
+  "engineer_finger_up_surprised_t@MBP": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "engineer_finger_up_surprised_t@FV": {
+   "who": "engineer",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "blink": false,
+   "talk": true,
+   "mouth": "FV"
+  },
+  "worker_hands_hips_sus": {
+   "who": "worker",
+   "pose": "hands_hips",
+   "face": "sus",
+   "blink": true
+  },
+  "worker_hands_hips_sus@blink": {
+   "who": "worker",
+   "pose": "hands_hips",
+   "face": "sus",
+   "blink": "closed"
+  },
+  "worker_flinch_jawdrop": {
+   "who": "worker",
+   "pose": "flinch",
+   "face": "jawdrop",
+   "blink": true
+  },
+  "worker_flinch_jawdrop@blink": {
+   "who": "worker",
+   "pose": "flinch",
+   "face": "jawdrop",
+   "blink": "closed"
+  },
+  "worker3_walk0_strain": {
+   "who": "worker3",
+   "pose": "walk0",
+   "face": "strain",
+   "blink": false
+  },
+  "worker3_walk1_strain": {
+   "who": "worker3",
+   "pose": "walk1",
+   "face": "strain",
+   "blink": false
+  },
+  "worker2_kneel_work_happy": {
+   "who": "worker2",
+   "pose": "kneel_work",
+   "face": "k:happy",
+   "blink": true
+  },
+  "worker2_kneel_work_happy@blink": {
+   "who": "worker2",
+   "pose": "kneel_work",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "gent_hand_mouth_terrified": {
+   "who": "gent",
+   "pose": "hand_mouth",
+   "face": "terrified",
+   "blink": true
+  },
+  "gent_hand_mouth_terrified@blink": {
+   "who": "gent",
+   "pose": "hand_mouth",
+   "face": "terrified",
+   "blink": "closed"
+  },
+  "lady_flinch_omg": {
+   "who": "lady",
+   "pose": "flinch",
+   "face": "omg",
+   "blink": true
+  },
+  "lady_flinch_omg@blink": {
+   "who": "lady",
+   "pose": "flinch",
+   "face": "omg",
+   "blink": "closed"
+  },
+  "lady_cheer_happy": {
+   "who": "lady",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": true
+  },
+  "lady_cheer_happy@blink": {
+   "who": "lady",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "poor_hold_up_delight": {
+   "who": "poor",
+   "pose": "hold_up",
+   "face": "delight",
+   "blink": true
+  },
+  "poor_hold_up_delight@blink": {
+   "who": "poor",
+   "pose": "hold_up",
+   "face": "delight",
+   "blink": "closed"
+  },
+  "mother_clap_happy": {
+   "who": "mother",
+   "pose": "clap",
+   "face": "k:happy",
+   "blink": true
+  },
+  "mother_clap_happy@blink": {
+   "who": "mother",
+   "pose": "clap",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "worker_stand_happy": {
+   "who": "worker",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": true
+  },
+  "worker_stand_happy@blink": {
+   "who": "worker",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "doctor_hands_hips_happy": {
+   "who": "doctor",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": true
+  },
+  "doctor_hands_hips_happy@blink": {
+   "who": "doctor",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "mp1_hands_hips_proud": {
+   "who": "mp1",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": true
+  },
+  "mp1_hands_hips_proud@blink": {
+   "who": "mp1",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "mp2_hands_hips_smug": {
+   "who": "mp2",
+   "pose": "hands_hips",
+   "face": "smug",
+   "blink": true
+  },
+  "mp2_hands_hips_smug@blink": {
+   "who": "mp2",
+   "pose": "hands_hips",
+   "face": "smug",
+   "blink": "closed"
+  },
+  "mp3_hands_hips_smirk": {
+   "who": "mp3",
+   "pose": "hands_hips",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "mp3_hands_hips_smirk@blink": {
+   "who": "mp3",
+   "pose": "hands_hips",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "mp4_hands_hips_proud": {
+   "who": "mp4",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": true
+  },
+  "mp4_hands_hips_proud@blink": {
+   "who": "mp4",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "minister_hands_hips_smug": {
+   "who": "minister",
+   "pose": "hands_hips",
+   "face": "smug",
+   "blink": true
+  },
+  "minister_hands_hips_smug@blink": {
+   "who": "minister",
+   "pose": "hands_hips",
+   "face": "smug",
+   "blink": "closed"
+  },
+  "mp1_point_up_smug": {
+   "who": "mp1",
+   "pose": "point_up",
+   "face": "smug",
+   "blink": true
+  },
+  "mp1_point_up_smug@blink": {
+   "who": "mp1",
+   "pose": "point_up",
+   "face": "smug",
+   "blink": "closed"
+  },
+  "mp1_flinch_jawdrop": {
+   "who": "mp1",
+   "pose": "flinch",
+   "face": "jawdrop",
+   "blink": true
+  },
+  "mp1_flinch_jawdrop@blink": {
+   "who": "mp1",
+   "pose": "flinch",
+   "face": "jawdrop",
+   "blink": "closed"
+  }
+ },
+ "visemes": [
+  "rest",
+  "AI",
+  "E",
+  "O",
+  "MBP",
+  "FV"
+ ]
+}
