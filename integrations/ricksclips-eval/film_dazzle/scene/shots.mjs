@@ -63,7 +63,7 @@ export const SHOTS = [
   // l08 the dazzled fleet leaves port
   { id: 's15', move: 'aerial drone tracking', from: ['Weeks', 0, 'l08'], light: 'golden', place: 'DOCK', cam: [{ t: 0, pos: P(-8, 15, 6), aim: P(8, 0, -38), lens: 26 }, { t: 1, pos: P(4, 12.5, 2), aim: P(16, 0, -40), lens: 26 }], focus: 'harbour',
     acts: [], emus: none },
-  { id: 's16', move: 'side tracking', from: ['optical', 0, 'l08'], light: 'golden', place: 'DOCK', cam: [{ t: 0, pos: P(6, 0.6, -15), aim: P(10, 1.6, -27), lens: 28 }, { t: 1, pos: P(13, 0.65, -15), aim: P(17, 1.6, -27), lens: 28 }], focus: 'harbour', acts: [], emus: none },
+  { id: 's16', move: 'side tracking', from: ['optical', 0, 'l08'], light: 'golden', place: 'DOCK', cam: [{ t: 0, pos: P(6, 1.6, -14), aim: P(10, 1.8, -27), lens: 28 }, { t: 1, pos: P(13, 1.65, -14), aim: P(17, 1.8, -27), lens: 28 }], focus: 'harbour', acts: [], emus: none },
   // l09-l12 the attack
   { id: 's17', move: 'dolly in', from: ['Out', 0, 'l09'], light: 'sub', place: 'SUB', cam: [{ t: 0, pos: P(UX - 1.7, 1.42, UZ + 1.45), aim: P(UX + 0.3, 1.38, UZ), lens: 28 }, { t: 1, pos: P(UX - 1.0, 1.42, UZ + 1.25), aim: P(UX + 0.35, 1.4, UZ), lens: 28 }], focus: 'captain', acts: sub([{ who: 'crew', state: CR.sus, pos: P(UX - 2.3, 0, UZ - 0.5), at: ['raises', 0, 'l09'] }, { who: 'captain', state: CA.grin, pos: P(UX + 0.45, 0, UZ + 0.45), at: ['periscope', 0, 'l09'] }]), emus: none },
   { id: 's18', move: 'front tracking', from: ['there', 0, 'l09'], ...scopeCam(P(0, 2.2, 0), P(0, 2.3, 0)) },
