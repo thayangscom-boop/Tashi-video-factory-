@@ -1,0 +1,552 @@
+{
+ "CARD": {
+  "W": 800,
+  "H": 1500,
+  "CX": 400,
+  "GY": 1440
+ },
+ "metrics": {
+  "bear": {
+   "px": 1290,
+   "headPx": 260,
+   "hy": 270
+  },
+  "cub": {
+   "px": 900,
+   "headPx": 300,
+   "hy": 690
+  },
+  "soldier": {
+   "px": 929.6629974670859,
+   "headPx": 300,
+   "hy": 646
+  },
+  "soldier2": {
+   "px": 1072.3434377710357,
+   "headPx": 264,
+   "hy": 487.03999999999996
+  },
+  "soldier3": {
+   "px": 908.761558007441,
+   "headPx": 236,
+   "hy": 637.96
+  },
+  "officer": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "boy": {
+   "px": 612.6629974670859,
+   "headPx": 300,
+   "hy": 963
+  },
+  "keeper": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "veteran": {
+   "px": 812.8883108280194,
+   "headPx": 284,
+   "hy": 759.24
+  },
+  "lady": {
+   "px": 943.4321845646459,
+   "headPx": 300,
+   "hy": 653
+  },
+  "kid": {
+   "px": 612.6629974670859,
+   "headPx": 300,
+   "hy": 963
+  },
+  "teen": {
+   "px": 889.0811177034913,
+   "headPx": 272,
+   "hy": 673.9200000000001
+  },
+  "mom": {
+   "px": 943.4321845646459,
+   "headPx": 300,
+   "hy": 653
+  }
+ },
+ "states": {
+  "bear_sit": {
+   "who": "bear",
+   "pose": "sit",
+   "face": "calm"
+  },
+  "bear_happy": {
+   "who": "bear",
+   "pose": "sit",
+   "face": "happy"
+  },
+  "bear_stand": {
+   "who": "bear",
+   "pose": "stand",
+   "face": "happy"
+  },
+  "bear_carry": {
+   "who": "bear",
+   "pose": "carry",
+   "face": "calm"
+  },
+  "bear_wrestle": {
+   "who": "bear",
+   "pose": "wrestle",
+   "face": "wow"
+  },
+  "bear_drink": {
+   "who": "bear",
+   "pose": "drink",
+   "face": "happy"
+  },
+  "bear_wave": {
+   "who": "bear",
+   "pose": "wave",
+   "face": "happy"
+  },
+  "bear_sleep": {
+   "who": "bear",
+   "pose": "sleep"
+  },
+  "bear_walk0": {
+   "who": "bear",
+   "pose": "walk",
+   "run": 0
+  },
+  "bear_walk1": {
+   "who": "bear",
+   "pose": "walk",
+   "run": 1
+  },
+  "bear_walk2": {
+   "who": "bear",
+   "pose": "walk",
+   "run": 2
+  },
+  "bear_walk3": {
+   "who": "bear",
+   "pose": "walk",
+   "run": 3
+  },
+  "bear_blink": {
+   "who": "bear",
+   "pose": "sit",
+   "face": "blink"
+  },
+  "cub_sit": {
+   "who": "cub",
+   "pose": "sit",
+   "cub": true,
+   "face": "wow"
+  },
+  "cub_drink": {
+   "who": "cub",
+   "pose": "drink",
+   "cub": true,
+   "face": "happy"
+  },
+  "cub_happy": {
+   "who": "cub",
+   "pose": "sit",
+   "cub": true,
+   "face": "happy"
+  },
+  "bear_run0": {
+   "who": "bear",
+   "pose": "walk",
+   "run": 0
+  },
+  "bear_run1": {
+   "who": "bear",
+   "pose": "walk",
+   "run": 1
+  },
+  "bear_run2": {
+   "who": "bear",
+   "pose": "walk",
+   "run": 2
+  },
+  "bear_run3": {
+   "who": "bear",
+   "pose": "walk",
+   "run": 3
+  },
+  "so_proud": {
+   "who": "soldier",
+   "pose": "hands_hips",
+   "face": "proud"
+  },
+  "so_kneel": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "blink": true
+  },
+  "so_kneel@blink": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "so_talk": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "talk": true
+  },
+  "so_talk@rest": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "so_talk@AI": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "so_talk@E": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "E"
+  },
+  "so_talk@O": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "O"
+  },
+  "so_talk@MBP": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "so_talk@FV": {
+   "who": "soldier",
+   "pose": "kneel",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "so_point": {
+   "who": "soldier",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "so_point@blink": {
+   "who": "soldier",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "so_carry": {
+   "who": "soldier",
+   "pose": "grip_box",
+   "face": "strain"
+  },
+  "so_salute": {
+   "who": "soldier",
+   "pose": "finger_up",
+   "face": "proud"
+  },
+  "so_walk": {
+   "who": "soldier",
+   "pose": "walk0",
+   "face": "k:standard"
+  },
+  "s2_look": {
+   "who": "soldier2",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true
+  },
+  "s2_look@rest": {
+   "who": "soldier2",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "s2_look@AI": {
+   "who": "soldier2",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "s2_look@E": {
+   "who": "soldier2",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "E"
+  },
+  "s2_look@O": {
+   "who": "soldier2",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "O"
+  },
+  "s2_look@MBP": {
+   "who": "soldier2",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "s2_look@FV": {
+   "who": "soldier2",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "s2_laugh": {
+   "who": "soldier2",
+   "pose": "cheer",
+   "face": "k:happy"
+  },
+  "s2_carry": {
+   "who": "soldier2",
+   "pose": "grip_box",
+   "face": "strain"
+  },
+  "s3_cheer": {
+   "who": "soldier3",
+   "pose": "cheer",
+   "face": "k:happy"
+  },
+  "s3_wrestle": {
+   "who": "soldier3",
+   "pose": "push",
+   "face": "strain"
+  },
+  "s3_smirk": {
+   "who": "soldier3",
+   "pose": "hands_hips",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "s3_smirk@blink": {
+   "who": "soldier3",
+   "pose": "hands_hips",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "of_worried": {
+   "who": "officer",
+   "pose": "hand_mouth",
+   "face": "k:surprised"
+  },
+  "of_talk": {
+   "who": "officer",
+   "pose": "write",
+   "face": "k:standard",
+   "talk": true
+  },
+  "of_talk@rest": {
+   "who": "officer",
+   "pose": "write",
+   "face": "k:standard",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "of_talk@AI": {
+   "who": "officer",
+   "pose": "write",
+   "face": "k:standard",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "of_talk@E": {
+   "who": "officer",
+   "pose": "write",
+   "face": "k:standard",
+   "talk": true,
+   "mouth": "E"
+  },
+  "of_talk@O": {
+   "who": "officer",
+   "pose": "write",
+   "face": "k:standard",
+   "talk": true,
+   "mouth": "O"
+  },
+  "of_talk@MBP": {
+   "who": "officer",
+   "pose": "write",
+   "face": "k:standard",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "of_talk@FV": {
+   "who": "officer",
+   "pose": "write",
+   "face": "k:standard",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "of_proud": {
+   "who": "officer",
+   "pose": "hold_up",
+   "face": "proud"
+  },
+  "of_think": {
+   "who": "officer",
+   "pose": "hands_hips",
+   "face": "k:sad",
+   "blink": true
+  },
+  "of_think@blink": {
+   "who": "officer",
+   "pose": "hands_hips",
+   "face": "k:sad",
+   "blink": "closed"
+  },
+  "boy_show": {
+   "who": "boy",
+   "pose": "point_out",
+   "face": "k:happy",
+   "blink": true
+  },
+  "boy_show@blink": {
+   "who": "boy",
+   "pose": "point_out",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "ve_call": {
+   "who": "veteran",
+   "pose": "finger_up",
+   "face": "k:happy",
+   "talk": true
+  },
+  "ve_call@rest": {
+   "who": "veteran",
+   "pose": "finger_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "ve_call@AI": {
+   "who": "veteran",
+   "pose": "finger_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "ve_call@E": {
+   "who": "veteran",
+   "pose": "finger_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "E"
+  },
+  "ve_call@O": {
+   "who": "veteran",
+   "pose": "finger_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "O"
+  },
+  "ve_call@MBP": {
+   "who": "veteran",
+   "pose": "finger_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "ve_call@FV": {
+   "who": "veteran",
+   "pose": "finger_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "ve_smile": {
+   "who": "veteran",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": true
+  },
+  "ve_smile@blink": {
+   "who": "veteran",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "keeper_std": {
+   "who": "keeper",
+   "pose": "hands_hips",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "keeper_std@blink": {
+   "who": "keeper",
+   "pose": "hands_hips",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "lady_wow": {
+   "who": "lady",
+   "pose": "hand_mouth",
+   "face": "k:surprised"
+  },
+  "kid_point": {
+   "who": "kid",
+   "pose": "point_up",
+   "face": "k:happy"
+  },
+  "teen_look": {
+   "who": "teen",
+   "pose": "point_out",
+   "face": "k:happy",
+   "blink": true
+  },
+  "teen_look@blink": {
+   "who": "teen",
+   "pose": "point_out",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "mom_smile": {
+   "who": "mom",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": true
+  },
+  "mom_smile@blink": {
+   "who": "mom",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "statue_soldier": {
+   "who": "soldier",
+   "pose": "walk0",
+   "face": "k:standard"
+  }
+ },
+ "visemes": [
+  "rest",
+  "AI",
+  "E",
+  "O",
+  "MBP",
+  "FV"
+ ]
+}
