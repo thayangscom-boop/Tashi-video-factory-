@@ -36,13 +36,13 @@ export const SHOTS = [
     [walk('mp1', 'disgust', P(-1.2, 0, HZ + 1), P(-0.7, 0, HZ + 8.2), 9), walk('mp3', 'terrified', P(0.3, 0, HZ - 1.5), P(0.9, 0, HZ + 6.4), 9), walk('mp4', 'sick', P(1.5, 0, HZ - 3), P(1.9, 0, HZ + 4.2), 9), walk('mp2', 'disgust', P(-1.6, 0, HZ - 4.5), P(-2.2, 0, HZ + 2.6), 8), walk('minister', 'disgust', P(0.2, 0, HZ - 7), P(-0.2, 0, HZ + 0.5), 8)]),
   sh('s03', 'dolly in', ['holding', 0, 'l01'], 'COMMONS', 'commons', C(P(0.1, 1.5, HZ + 10.4), P(0.9, 1.45, HZ + 7), P(0.5, 1.5, HZ + 9.4), P(0.9, 1.45, HZ + 7), 40), 'mp2', [a('mp2', 'hand_mouth', 'disgust', P(0.9, 0, HZ + 7)), a('mp4', 'flinch', 'sick', P(-0.6, 0, HZ + 5.4))]),
   // ---- l01b it was a smell ----
-  sh('s04', 'crane up', ['And', 0, 'l01b'], 'RIVER', 'stink', C(P(-20, 1.2, 30), P(10, 10, -50), P(-28, 15, 46), P(10, 12, -50), 30), 'parliament'),
-  sh('s05', 'low-angle tracking', ['It', 0, 'l01b'], 'RIVER', 'stink', C(P(-9, 0.5, -20), P(-6, 1.0, -39.5), P(-7, 0.6, -28), P(-6, 0.9, -39.5), 32), 'outfall'),
+  sh('s04', 'crane up', ['And', 0, 'l01b'], 'RIVER', 'stink', C(P(-20, 1.2, 30), P(10, 10, -50), P(-28, 15, 46), P(10, 12, -50), 30), 'parliament', [], { nobarge: true }),
+  sh('s05', 'low-angle tracking', ['It', 1, 'l01b'], 'RIVER', 'stink', C(P(-9, 0.5, -20), P(-6, 1.0, -39.5), P(-7, 0.6, -28), P(-6, 0.9, -39.5), 32), 'outfall'),
   // ---- l02 the problem ----
   sh('s06', 'aerial drone tracking', ['You', 0, 'l02'], 'RIVER', 'day', C(P(-70, 42, 70), P(20, 0, -30), P(-36, 34, 56), P(24, 0, -34), 28), 'river'),
   sh('s07', 'macro product tracking', ['And', 0, 'l02'], 'RIVER', 'day', C(P(-10.5, 1.1, 33), P(-14, 0.7, 40), P(-12.4, 0.95, 35), P(-14, 0.6, 40), 40), 'outfall2', [a('lady', 'hand_mouth', 'disgust', P(-15.3, SQ, 41.4)), a('gent', 'flinch', 'disgust', P(-12.9, SQ, 41.6))]),
   // ---- l03 two and a half million people ----
-  sh('s08', 'side tracking', ['Two', 0, 'l03'], 'STREET', 'day', C(P(TX - 7, 1.6, TZ + 2.6), P(TX - 4, 1.4, TZ - 4), P(TX - 1, 1.6, TZ + 2.6), P(TX + 1, 1.4, TZ - 4), 28), 'street', streetFolk()),
+  sh('s08', 'side tracking', ['About', 0, 'l03'], 'STREET', 'day', C(P(TX - 7, 1.6, TZ + 2.6), P(TX - 4, 1.4, TZ - 4), P(TX - 1, 1.6, TZ + 2.6), P(TX + 1, 1.4, TZ - 4), 28), 'street', streetFolk()),
   sh('s09', 'dolly in', ['everything', 0, 'l03'], 'CUT', 'cut', C(P(CX - 3, 0.6, 23), P(CX - 3, -0.6, 0), P(CX - 3.4, -0.6, 17.5), P(CX - 3.4, -1.2, 0), 28), 'cesspit', family(), { pitFull: 0.3 }),
   sh('s10', 'fly-through', ['The', 1, 'l03'], 'RIVER', 'day', C(P(-44, 3.2, 12), P(20, 6, -50), P(-26, 2.2, 3), P(24, 7, -50), 26), 'parliament'),
   // ---- l04 cesspits ----
@@ -73,7 +73,7 @@ export const SHOTS = [
     [a('gent', 'point_up', 'proud', P(TX + 3.7, 0, TZ - 4.5)), a('lady', 'stand', 'curious', P(TX + 5.1, 0, TZ - 4.9)), a('mp2', 'hands_hips', 'proud', P(TX + 2.3, 0, TZ - 5.0))]),
   sh('s27', 'crane up', ['They', 0, 'l11'], 'STREET', 'gloom', C(P(TX + 4, 1.6, TZ - 0.6), P(TX + 4, 1.6, TZ - 5), P(TX + 4, 3.6, TZ + 1.6), P(TX + 4, 2.4, TZ - 5), 28), 'gent',
     [a('gent', 'hand_mouth', 'disgust', P(TX + 3.7, 0, TZ - 4.5)), a('lady', 'hand_mouth', 'sick', P(TX + 5.1, 0, TZ - 4.9)), a('mp2', 'flinch', 'disgust', P(TX + 2.3, 0, TZ - 5.0))]),
-  sh('s28', 'dolly in', ['One', 0, 'l12'], 'STREET', 'gloom', C(P(TX + 1.6, 1.5, TZ - 0.5), P(TX - 0.6, 1.4, TZ - 3.4), P(TX + 0.9, 1.5, TZ - 1.2), P(TX - 0.6, 1.4, TZ - 3.4), 35), 'doctor', [a('doctor', 'point_out', 'k:surprised', P(TX - 1.0, 0, TZ - 3.4), { talk: true })]),
+  sh('s28', 'dolly in', ['One', 0, 'l12'], 'STREET', 'gloom', C(P(TX + 1.6, 1.5, TZ - 0.5), P(TX - 0.6, 1.4, TZ - 3.4), P(TX + 0.9, 1.5, TZ - 1.2), P(TX - 0.6, 1.4, TZ - 3.4), 35), 'doctor', [a('doctor', 'point_out', 'k:surprised', P(TX - 1.5, 0, TZ - 3.2), { talk: true })]),
   sh('s29', 'over-the-shoulder tracking', ['Nobody', 0, 'l12'], 'STREET', 'gloom', C(P(TX - 2.4, 1.75, TZ - 1.5), P(TX + 3.6, 1.3, TZ - 4.7), P(TX - 2.7, 1.75, TZ - 1.2), P(TX + 3.6, 1.3, TZ - 4.7), 30), 'gent',
     [a('doctor', 'stand', 'k:sad', P(TX - 1.0, 0, TZ - 3.4), { view: 'back' }), a('gent', 'shrug', 'bruh', P(TX + 3.7, 0, TZ - 4.5)), a('lady', 'shrug', 'eyeRoll', P(TX + 5.1, 0, TZ - 4.9)), a('mp2', 'hands_hips', 'judging', P(TX + 2.3, 0, TZ - 5.0))]),
   // ---- l13-l15 the heatwave ----
@@ -82,8 +82,8 @@ export const SHOTS = [
   sh('s32', 'low-angle tracking', ['The', 0, 'l14'], 'RIVER', 'stink', C(P(-30, 0.6, -29), P(-10, 0.4, -37.5), P(-24, 0.5, -31), P(-6, 0.4, -37.5), 28), 'outfall'),
   sh('s33', 'crane up', ['cooking', 0, 'l14'], 'RIVER', 'stink', C(P(10, 0.6, -27), P(30, 3, -40), P(8, 6, -20), P(46, 22, -52), 28), 'clock'),
   sh('s34', 'dolly in', ['The', 0, 'l15'], 'STREET', 'stink', C(P(TX + 4.9, 1.2, TZ - 1.0), P(TX + 2.8, 1.0, TZ - 4.7), P(TX + 3.9, 1.2, TZ - 2.2), P(TX + 2.8, 1.0, TZ - 4.7), 35), 'newsboard',
-    [a('newsboy', 'reach_up', 'scream', P(TX + 3.5, 0, TZ - 4.4)), a('gent', 'hand_mouth', 'disgust', P(TX + 0.4, 0, TZ - 5.3))]),
-  sh('s35', 'macro product tracking', ['The', 2, 'l15'], 'STREET', 'stink', C(P(TX + 2.6, 1.0, TZ - 2.9), P(TX + 2.2, 0.85, TZ - 4.9), P(TX + 2.3, 0.95, TZ - 3.5), P(TX + 2.2, 0.85, TZ - 4.9), 40), 'newsboard', [a('newsboy', 'point_out', 'scream', P(TX + 3.3, 0, TZ - 4.7))], { dof: 'macro' }),
+    [a('newsboy', 'reach_up', 'scream', P(TX + 3.5, 0, TZ - 4.4)), a('gent', 'hand_mouth', 'disgust', P(TX + 0.4, 0, TZ - 5.3))], { news: true }),
+  sh('s35', 'macro product tracking', ['The', 2, 'l15'], 'STREET', 'stink', C(P(TX + 2.6, 1.0, TZ - 2.9), P(TX + 2.2, 0.85, TZ - 4.9), P(TX + 2.3, 0.95, TZ - 3.5), P(TX + 2.2, 0.85, TZ - 4.9), 40), 'newsboard', [a('newsboy', 'point_out', 'scream', P(TX + 3.3, 0, TZ - 4.7))], { dof: 'macro', news: true }),
   // ---- l15b the Queen's cruise ----
   sh('s36', 'side tracking', ['Even', 0, 'l15b'], 'RIVER', 'stink', C(P(-3, 2.8, 36), P(-1, 2.5, 24), P(1, 2.5, 34.5), P(-0.6, 2.5, 24), 32), 'queen',
     [a('queen', 'hands_hips', 'proud', P(-1.4, 1.45, 0.2), { attach: 'royal' }), a('queen', 'flinch', 'omg', P(-1.4, 1.45, 0.2), { attach: 'royal', at: ['pleasure', 0, 'l15b'] }), a('lady', 'stand', 'k:happy', P(-2.9, 1.45, -0.3), { attach: 'royal' }), a('lady', 'hand_mouth', 'sick', P(-2.9, 1.45, -0.3), { attach: 'royal', at: ['cruise', 0, 'l15b'] })], { rel: 'royal', royal: true }),
@@ -94,7 +94,7 @@ export const SHOTS = [
   sh('s39', '360° orbit', ['brand', 0, 'l16'], 'RIVER', 'stink', null, 'parliament', [], { orbit: { c: P(0, 12, -54), r: 78, y: [24, 17], a: [1.15, 1.6] }, lens: 28 }),
   // ---- l17-l20 inside the Commons ----
   sh('s40', 'dolly in', ['Inside', 0, 'l17'], 'COMMONS', 'commons', C(P(1.6, 2.3, HZ + 8.2), P(-0.6, 1.5, HZ - 3), P(0.9, 1.9, HZ + 4.8), P(-0.6, 1.45, HZ - 3), 26), 'commons', [...mpsStand(), a('minister', 'stand', 'sus', P(1.25, 0, HZ - 5.2))]),
-  sh('s41', 'crane up', ['They', 0, 'l17'], 'COMMONS', 'commons', C(P(-2.2, 2.4, HZ + 2.2), P(-7.2, 3.0, HZ - 0.9), P(-2.8, 3.6, HZ + 1.2), P(-7.2, 4.4, HZ - 0.9), 30), 'curtain', [a('worker2', 'reach_up', 'strain', P(-5.2, 0.84, HZ - 0.9)), a('mp3', 'hand_mouth', 'disgust', P(-3.4, 0.42, HZ - 3.2))]),
+  sh('s41', 'crane up', ['They', 0, 'l17'], 'COMMONS', 'commons', C(P(-1.2, 2.0, HZ + 3.0), P(-6.4, 2.3, HZ - 0.9), P(-1.9, 2.5, HZ + 1.9), P(-6.6, 3.0, HZ - 0.9), 28), 'curtain', [a('worker2', 'reach_up', 'strain', P(-5.2, 0.84, HZ - 0.9)), a('mp3', 'hand_mouth', 'disgust', P(-3.4, 0.42, HZ - 3.2))]),
   sh('s42', 'dolly in', ['It', 0, 'l17'], 'COMMONS', 'commons', C(P(-0.5, 1.5, HZ + 1.7), P(-1.8, 1.45, HZ - 1), P(-0.9, 1.5, HZ + 0.8), P(-1.8, 1.45, HZ - 1), 40), 'mp1', [a('mp1', 'hand_mouth', 'sus', P(-1.8, 0, HZ - 1)), a('mp1', 'flinch', 'wail', P(-1.8, 0, HZ - 1), { at: ["doesn't", 0, 'l17'] })]),
   sh('s43', 'over-the-shoulder tracking', ['They', 0, 'l18'], 'COMMONS', 'commons', C(P(1.9, 1.75, HZ - 0.9), P(-1.6, 1.4, HZ - 4), P(1.7, 1.75, HZ - 1.3), P(-1.6, 1.4, HZ - 4), 30), 'mp3',
     [a('mp3', 'point_out', 'k:surprised', P(-1.8, 0, HZ - 4)), a('mp4', 'stand', 'confused', P(1.3, 0, HZ - 2.9), { view: 'back' }), a('mp2', 'shrug', 'confused', P(-0.1, 0, HZ - 5.6))]),
@@ -149,12 +149,12 @@ export const SHOTS = [
   // ---- l38-l39 the doubled pipes today ----
   sh('s81', 'low-angle tracking', ['And', 0, 'l38'], 'TUNNEL', 'tunnel', C(P(UX - 7, 1.0, UZ + 0.4), P(UX + 20, 2.2, UZ), P(UX - 3.5, 1.2, UZ + 0.3), P(UX + 20, 2.2, UZ), 22), 'tunnel', [], { service: true }),
   sh('s82', '360° orbit', ['London', 0, 'l38'], 'RIVER', 'golden', null, 'river', [], { orbit: { c: P(0, 6, -20), r: 112, y: [52, 40], a: [1.3, 1.72] }, lens: 28 }),
-  sh('s83', 'fly-through', ['His', 0, 'l39'], 'TUNNEL', 'tunnel', C(P(UX - 22, 1.7, UZ), P(UX + 40, 1.8, UZ), P(UX + 4, 1.7, UZ), P(UX + 40, 1.8, UZ), 24), 'tunnel', [], { service: true }),
+  sh('s83', 'fly-through', ['His', 0, 'l39'], 'TUNNEL', 'tunnel', C(P(UX - 12, 1.7, UZ), P(UX + 40, 1.8, UZ), P(UX - 4, 1.7, UZ), P(UX + 40, 1.8, UZ), 24), 'tunnel', [], { service: true }),
   sh('s84', 'crane up', ["they're", 0, 'l39'], 'EMBANK', 'cut', C(P(EX + 31, 1.9, -31), P(EX + 20, 2.0, -33.2), P(EX + 31, 7.6, -29.6), P(EX + 12, 6.2, -34), 30), 'section', [a('lady', 'stand', 'k:happy', P(EX + 16.6, EQ, -33.0)), a('gent', 'hands_hips', 'k:happy', P(EX + 15.2, EQ, -35.0)), a('newsboy', 'cheer', 'k:happy', P(EX + 13.4, EQ, -33.8))]),
   // ---- l40-l41 the payoff ----
   sh('s85', 'dolly in', ['So', 0, 'l40'], 'COMMONS', 'commons', C(P(0, 1.8, HZ + 6.4), P(0, 1.5, HZ - 2), P(0, 1.6, HZ + 3.4), P(0, 1.45, HZ - 2), 28), 'commons', [...mpsStand('proud', 'smug', 'k:smirk', 'proud', 'hands_hips'), a('minister', 'hands_hips', 'smug', P(1.25, 0, HZ - 5.2))]),
   sh('s86', 'dolly in', ['They', 0, 'l40'], 'COMMONS', 'commons', C(P(-0.8, 1.5, HZ + 1.4), P(-1.8, 1.5, HZ - 1), P(-1.1, 1.5, HZ + 0.6), P(-1.8, 1.5, HZ - 1), 40), 'mp1', [a('mp1', 'point_up', 'smug', P(-1.8, 0, HZ - 1))]),
-  sh('s87', 'fly-through', ['You', 0, 'l41'], 'RIVER', 'stink', C(P(-12, 2, 12), P(8, 9, -50), P(-5, 6, -22), P(8, 10, -50), 26), 'parliament'),
+  sh('s87', 'fly-through', ['You', 0, 'l41'], 'RIVER', 'stink', C(P(-12, 2, 12), P(8, 9, -50), P(-5, 6, -22), P(8, 10, -50), 26), 'parliament', [], { nobarge: true }),
   sh('s88', 'dolly in', ['reaches', 0, 'l41'], 'COMMONS', 'commons', C(P(-1.1, 1.5, HZ + 2.0), P(-1.8, 1.48, HZ - 1), P(-1.5, 1.5, HZ + 0.5), P(-1.8, 1.48, HZ - 1), 35), 'mp1', [a('mp1', 'hand_mouth', 'sus', P(-1.8, 0, HZ - 1)), a('mp1', 'flinch', 'jawdrop', P(-1.8, 0, HZ - 1), { at: ['first', 0, 'l41'] }), a('mp3', 'hand_mouth', 'disgust', P(-1.8, 0, HZ - 4))]),
 ];
 for (const s of SHOTS) if (s.orbit) delete s.cam;

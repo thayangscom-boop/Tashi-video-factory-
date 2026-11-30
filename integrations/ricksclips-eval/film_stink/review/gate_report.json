@@ -1,0 +1,1326 @@
+{
+ "gates": [
+  {
+   "group": "framing",
+   "name": "first character face, s",
+   "value": 0,
+   "status": "PASS",
+   "target": "<= 1.5 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "frames with a character face, %",
+   "value": 65,
+   "status": "PASS",
+   "target": ">= 45 (RicksClips 45-68)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "head centres inside the caption zone, % of heads",
+   "value": 1.6,
+   "status": "PASS",
+   "target": "<= 3 (v7: faces above y 1290)",
+   "src": "v7+RC"
+  },
+  {
+   "group": "framing",
+   "name": "shots with a face in the caption zone",
+   "value": "s53,s58,s59,s65",
+   "status": "FAIL",
+   "target": "none",
+   "src": "v7"
+  },
+  {
+   "group": "framing",
+   "name": "heads cut by the frame edge, %",
+   "value": 2,
+   "status": "PASS",
+   "target": "<= 13 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "head width / frame width, median",
+   "value": 0.05,
+   "status": "WARN",
+   "target": "about 0.25 (RicksClips 0.16-0.52)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed median, px/f (720x1280)",
+   "value": 2.7,
+   "status": "PASS",
+   "target": "2-8 (RicksClips 4.1; a fast Short sits high)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed p90, px/f",
+   "value": 9.2,
+   "status": "PASS",
+   "target": "<= 27 (RicksClips 23)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed peak outside whip pans, px/f",
+   "value": 340.6,
+   "status": "FAIL",
+   "target": "<= 60 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "shots whose peak speed > 60 px/f",
+   "value": "s83 341",
+   "status": "WARN",
+   "target": "none",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "dead still frames, %",
+   "value": 12.5,
+   "status": "PASS",
+   "target": "<= 21 (RicksClips); v7: every shot moves",
+   "src": "RC+v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots under 0.5 s",
+   "value": "s04 0.1",
+   "status": "WARN",
+   "target": "0 (v7 shots.py)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots over 3 s",
+   "value": "s01 3.04, s05 3.758, s56 3.46, s66 3.54, s75 3.883, s82 3.121, s85 3.08",
+   "status": "FAIL",
+   "target": "0 (v7: 1-3 s; the last shot may hold)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots not starting on a spoken word",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (v7)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "v7 moves used (15 incl. crane up/down, dolly in/out)",
+   "value": "15/17 missing: whip pan, rack focus",
+   "status": "WARN",
+   "target": "all (v7: use all 15 across a film)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "whip pans inside one place",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (v7: whip pans only at scene changes)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "cuts per 10 s",
+   "value": 5.1,
+   "status": "PASS",
+   "target": "3-8 (v7 1-3 s shots; RicksClips long-take 0.4 does not apply)",
+   "src": "v7"
+  },
+  {
+   "group": "story",
+   "name": "l01 \"In the summer of 1858 the most powerfu\": any of commons/mp1/mp2 on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l01b \"And it wasn't a war or a fire that cha\": any of parliament/outfall on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l02 \"You see London has a problem And the p\": any of river/outfall2 on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l03 \"About two and a half million people li\": any of street/cesspit/parliament on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l04 \"For centuries the city got by on cessp\": any of house/cesspit on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l05 \"Then a fancy new invention shows up Th\": any of toilet on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l06 \"Everybody wants one And every flush se\": any of street/cesspit/oldsewer on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l07 \"Those sewers empty straight into the r\": any of outfall on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l08 \"The same river the city drinks from\": any of pump on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l09 \"A famous scientist rows out to take a \": any of truck/scientist on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l10 \"Meanwhile cholera is killing people by\": any of street on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l11 \"Doctors are sure the cause is bad air \": any of gent on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l12 \"One doctor says no it's the water Nobo\": any of doctor/gent on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l13 \"Then comes the summer of 1858 and a he\": any of parliament on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l13b \"In the shade it's over ninety degrees\": any of gent on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l14 \"The river drops and the sun starts coo\": any of outfall/clock on screen, %",
+   "value": 57,
+   "status": "FAIL",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l15 \"The smell is so bad that the newspaper\": any of newsboard on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l15b \"Even the Queen tries a pleasure cruise\": any of queen on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l16 \"And right on the riverbank sits the br\": any of clock/parliament on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l17 \"Inside the politicians try everything \": any of commons/curtain/mp1 on screen, %",
+   "value": 74,
+   "status": "WARN",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l18 \"They talk about moving the whole gover\": any of mp3 on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l19 \"One minister calls the river a pool re\": any of minister on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l20 \"So what happens when the smell finally\": any of mp1 on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l21 \"Well for years plans to fix the sewers\": any of desk/mp2 on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l22 \"Now a bill to fix them becomes law in \": any of commons/bill on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l23 \"The job goes to an engineer named Jose\": any of engineer on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l24 \"His plan is simple and enormous Catch \": any of map on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l25 \"That means more than eighty miles of g\": any of tunnel/map on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l25b \"And where the land is too low for it t\": any of engine/flywheel on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l26 \"To hide the biggest ones he builds new\": any of section/embank on screen, %",
+   "value": 86,
+   "status": "WARN",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l27 \"And here's the part engineers still ta\": any of engineer on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l28 \"He works out how wide the pipes need t\": any of drawing/street on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l29 \"Then he's said to have told his team w\": any of engineer/drawing on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l31 \"The work takes years Thousands of work\": any of tunnel/worker on screen, %",
+   "value": 76,
+   "status": "WARN",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l31b \"They lay more than three hundred milli\": any of bricks on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l32 \"Then in 1866 cholera comes back to Lon\": any of street on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l33 \"But this time it mostly strikes one pa\": any of eastend on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l34 \"Everywhere the new system is running t\": any of pump on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l35 \"The engineers had set out to get rid o\": any of engineer on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l36 \"By accident they cleaned up the water \": any of pump/doctor on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l37 \"He never saw it He died in the summer \": any of pump/parliament on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l38 \"And those doubled pipes London kept gr\": any of tunnel/river on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l39 \"His sewers carried the load for more t\": any of tunnel/section on screen, %",
+   "value": 79,
+   "status": "WARN",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l40 \"So the next time someone says politici\": any of commons/mp1 on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l41 \"You just have to make sure the smell r\": any of parliament/mp1 on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "acting",
+   "name": "l12: speaker doctor on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "l19: speaker minister on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "l29: speaker engineer on screen while talking, %",
+   "value": 79,
+   "status": "WARN",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "pose or face changes per 10 s of a character on screen (excl. lip-sync, blinks)",
+   "value": 5.5,
+   "status": "PASS",
+   "target": ">= 4 (RicksClips 4.5)",
+   "src": "RC"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "move": "crane down",
+   "place": "COMMONS",
+   "t0": 0,
+   "t1": 3.04,
+   "dur": 3.04,
+   "whip": false
+  },
+  {
+   "id": "s02",
+   "move": "front tracking",
+   "place": "COMMONS",
+   "t0": 3.04,
+   "t1": 4.1,
+   "dur": 1.06,
+   "whip": false
+  },
+  {
+   "id": "s03",
+   "move": "dolly in",
+   "place": "COMMONS",
+   "t0": 4.1,
+   "t1": 5.214,
+   "dur": 1.114,
+   "whip": false
+  },
+  {
+   "id": "s04",
+   "move": "crane up",
+   "place": "RIVER",
+   "t0": 5.214,
+   "t1": 5.314,
+   "dur": 0.1,
+   "whip": false
+  },
+  {
+   "id": "s05",
+   "move": "low-angle tracking",
+   "place": "RIVER",
+   "t0": 5.314,
+   "t1": 9.072,
+   "dur": 3.758,
+   "whip": false
+  },
+  {
+   "id": "s06",
+   "move": "aerial drone tracking",
+   "place": "RIVER",
+   "t0": 9.072,
+   "t1": 10.872,
+   "dur": 1.8,
+   "whip": false
+  },
+  {
+   "id": "s07",
+   "move": "macro product tracking",
+   "place": "RIVER",
+   "t0": 10.872,
+   "t1": 12.229,
+   "dur": 1.357,
+   "whip": false
+  },
+  {
+   "id": "s08",
+   "move": "side tracking",
+   "place": "STREET",
+   "t0": 12.229,
+   "t1": 14.149,
+   "dur": 1.92,
+   "whip": false
+  },
+  {
+   "id": "s09",
+   "move": "dolly in",
+   "place": "CUT",
+   "t0": 14.149,
+   "t1": 16.329,
+   "dur": 2.18,
+   "whip": false
+  },
+  {
+   "id": "s10",
+   "move": "fly-through",
+   "place": "RIVER",
+   "t0": 16.329,
+   "t1": 17.363,
+   "dur": 1.034,
+   "whip": false
+  },
+  {
+   "id": "s11",
+   "move": "side tracking",
+   "place": "CUT",
+   "t0": 17.363,
+   "t1": 19.743,
+   "dur": 2.38,
+   "whip": false
+  },
+  {
+   "id": "s12",
+   "move": "crane down",
+   "place": "CUT",
+   "t0": 19.743,
+   "t1": 21.751,
+   "dur": 2.008,
+   "whip": false
+  },
+  {
+   "id": "s13",
+   "move": "dolly in",
+   "place": "CUT",
+   "t0": 21.751,
+   "t1": 23.571,
+   "dur": 1.82,
+   "whip": false
+  },
+  {
+   "id": "s14",
+   "move": "macro product tracking",
+   "place": "CUT",
+   "t0": 23.571,
+   "t1": 24.6,
+   "dur": 1.029,
+   "whip": false
+  },
+  {
+   "id": "s15",
+   "move": "dolly out",
+   "place": "STREET",
+   "t0": 24.6,
+   "t1": 25.84,
+   "dur": 1.24,
+   "whip": false
+  },
+  {
+   "id": "s16",
+   "move": "crane down",
+   "place": "CUT",
+   "t0": 25.84,
+   "t1": 26.94,
+   "dur": 1.1,
+   "whip": false
+  },
+  {
+   "id": "s17",
+   "move": "side tracking",
+   "place": "CUT",
+   "t0": 26.94,
+   "t1": 28.3,
+   "dur": 1.36,
+   "whip": false
+  },
+  {
+   "id": "s18",
+   "move": "dolly in",
+   "place": "CUT",
+   "t0": 28.3,
+   "t1": 29.77,
+   "dur": 1.47,
+   "whip": false
+  },
+  {
+   "id": "s19",
+   "move": "dolly in",
+   "place": "RIVER",
+   "t0": 29.77,
+   "t1": 31.732,
+   "dur": 1.962,
+   "whip": false
+  },
+  {
+   "id": "s20",
+   "move": "dolly in",
+   "place": "STREET",
+   "t0": 31.732,
+   "t1": 33.465,
+   "dur": 1.733,
+   "whip": false
+  },
+  {
+   "id": "s21",
+   "move": "side tracking",
+   "place": "RIVER",
+   "t0": 33.465,
+   "t1": 34.725,
+   "dur": 1.26,
+   "whip": false
+  },
+  {
+   "id": "s22",
+   "move": "dolly in",
+   "place": "RIVER",
+   "t0": 34.725,
+   "t1": 35.585,
+   "dur": 0.86,
+   "whip": false
+  },
+  {
+   "id": "s23",
+   "move": "over-the-shoulder tracking",
+   "place": "RIVER",
+   "t0": 35.585,
+   "t1": 37.885,
+   "dur": 2.3,
+   "whip": false
+  },
+  {
+   "id": "s24",
+   "move": "low-angle tracking",
+   "place": "RIVER",
+   "t0": 37.885,
+   "t1": 39.633,
+   "dur": 1.748,
+   "whip": false
+  },
+  {
+   "id": "s25",
+   "move": "dolly in",
+   "place": "STREET",
+   "t0": 39.633,
+   "t1": 42.552,
+   "dur": 2.919,
+   "whip": false
+  },
+  {
+   "id": "s26",
+   "move": "low-angle tracking",
+   "place": "STREET",
+   "t0": 42.552,
+   "t1": 44.712,
+   "dur": 2.16,
+   "whip": false
+  },
+  {
+   "id": "s27",
+   "move": "crane up",
+   "place": "STREET",
+   "t0": 44.712,
+   "t1": 45.978,
+   "dur": 1.266,
+   "whip": false
+  },
+  {
+   "id": "s28",
+   "move": "dolly in",
+   "place": "STREET",
+   "t0": 45.978,
+   "t1": 47.698,
+   "dur": 1.72,
+   "whip": false
+  },
+  {
+   "id": "s29",
+   "move": "over-the-shoulder tracking",
+   "place": "STREET",
+   "t0": 47.698,
+   "t1": 48.921,
+   "dur": 1.223,
+   "whip": false
+  },
+  {
+   "id": "s30",
+   "move": "aerial drone tracking",
+   "place": "RIVER",
+   "t0": 48.921,
+   "t1": 51.865,
+   "dur": 2.944,
+   "whip": false
+  },
+  {
+   "id": "s31",
+   "move": "dolly in",
+   "place": "RIVER",
+   "t0": 51.865,
+   "t1": 53.946,
+   "dur": 2.081,
+   "whip": false
+  },
+  {
+   "id": "s32",
+   "move": "low-angle tracking",
+   "place": "RIVER",
+   "t0": 53.946,
+   "t1": 55.386,
+   "dur": 1.44,
+   "whip": false
+  },
+  {
+   "id": "s33",
+   "move": "crane up",
+   "place": "RIVER",
+   "t0": 55.386,
+   "t1": 57.311,
+   "dur": 1.925,
+   "whip": false
+  },
+  {
+   "id": "s34",
+   "move": "dolly in",
+   "place": "STREET",
+   "t0": 57.311,
+   "t1": 59.891,
+   "dur": 2.58,
+   "whip": false
+  },
+  {
+   "id": "s35",
+   "move": "macro product tracking",
+   "place": "STREET",
+   "t0": 59.891,
+   "t1": 61.431,
+   "dur": 1.54,
+   "whip": false
+  },
+  {
+   "id": "s36",
+   "move": "side tracking",
+   "place": "RIVER",
+   "t0": 61.431,
+   "t1": 63.591,
+   "dur": 2.16,
+   "whip": false
+  },
+  {
+   "id": "s37",
+   "move": "rear tracking",
+   "place": "RIVER",
+   "t0": 63.591,
+   "t1": 65.238,
+   "dur": 1.647,
+   "whip": false
+  },
+  {
+   "id": "s38",
+   "move": "low-angle tracking",
+   "place": "RIVER",
+   "t0": 65.238,
+   "t1": 66.458,
+   "dur": 1.22,
+   "whip": false
+  },
+  {
+   "id": "s39",
+   "move": "360° orbit",
+   "place": "RIVER",
+   "t0": 66.458,
+   "t1": 68.138,
+   "dur": 1.68,
+   "whip": false
+  },
+  {
+   "id": "s40",
+   "move": "dolly in",
+   "place": "COMMONS",
+   "t0": 68.138,
+   "t1": 70.378,
+   "dur": 2.24,
+   "whip": false
+  },
+  {
+   "id": "s41",
+   "move": "crane up",
+   "place": "COMMONS",
+   "t0": 70.378,
+   "t1": 71.878,
+   "dur": 1.5,
+   "whip": false
+  },
+  {
+   "id": "s42",
+   "move": "dolly in",
+   "place": "COMMONS",
+   "t0": 71.878,
+   "t1": 72.614,
+   "dur": 0.736,
+   "whip": false
+  },
+  {
+   "id": "s43",
+   "move": "over-the-shoulder tracking",
+   "place": "COMMONS",
+   "t0": 72.614,
+   "t1": 75.167,
+   "dur": 2.553,
+   "whip": false
+  },
+  {
+   "id": "s44",
+   "move": "low-angle tracking",
+   "place": "COMMONS",
+   "t0": 75.167,
+   "t1": 76.867,
+   "dur": 1.7,
+   "whip": false
+  },
+  {
+   "id": "s45",
+   "move": "dolly out",
+   "place": "COMMONS",
+   "t0": 76.867,
+   "t1": 79.312,
+   "dur": 2.445,
+   "whip": false
+  },
+  {
+   "id": "s46",
+   "move": "dolly zoom",
+   "place": "COMMONS",
+   "t0": 79.312,
+   "t1": 82.267,
+   "dur": 2.955,
+   "whip": false
+  },
+  {
+   "id": "s47",
+   "move": "side tracking",
+   "place": "OFFICE",
+   "t0": 82.267,
+   "t1": 84.547,
+   "dur": 2.28,
+   "whip": false
+  },
+  {
+   "id": "s48",
+   "move": "dolly in",
+   "place": "COMMONS",
+   "t0": 84.547,
+   "t1": 85.969,
+   "dur": 1.422,
+   "whip": false
+  },
+  {
+   "id": "s49",
+   "move": "crane up",
+   "place": "COMMONS",
+   "t0": 85.969,
+   "t1": 87.329,
+   "dur": 1.36,
+   "whip": false
+  },
+  {
+   "id": "s50",
+   "move": "macro product tracking",
+   "place": "COMMONS",
+   "t0": 87.329,
+   "t1": 88.883,
+   "dur": 1.554,
+   "whip": false
+  },
+  {
+   "id": "s51",
+   "move": "dolly in",
+   "place": "OFFICE",
+   "t0": 88.883,
+   "t1": 90.243,
+   "dur": 1.36,
+   "whip": false
+  },
+  {
+   "id": "s52",
+   "move": "low-angle tracking",
+   "place": "OFFICE",
+   "t0": 90.243,
+   "t1": 91.53,
+   "dur": 1.287,
+   "whip": false
+  },
+  {
+   "id": "s53",
+   "move": "over-the-shoulder tracking",
+   "place": "OFFICE",
+   "t0": 91.53,
+   "t1": 93.37,
+   "dur": 1.84,
+   "whip": false
+  },
+  {
+   "id": "s54",
+   "move": "side tracking",
+   "place": "OFFICE",
+   "t0": 93.37,
+   "t1": 95.37,
+   "dur": 2,
+   "whip": false
+  },
+  {
+   "id": "s55",
+   "move": "dolly out",
+   "place": "OFFICE",
+   "t0": 95.37,
+   "t1": 97.718,
+   "dur": 2.348,
+   "whip": false
+  },
+  {
+   "id": "s56",
+   "move": "fly-through",
+   "place": "TUNNEL",
+   "t0": 97.718,
+   "t1": 101.178,
+   "dur": 3.46,
+   "whip": false
+  },
+  {
+   "id": "s57",
+   "move": "macro product tracking",
+   "place": "OFFICE",
+   "t0": 101.178,
+   "t1": 103.538,
+   "dur": 2.36,
+   "whip": false
+  },
+  {
+   "id": "s58",
+   "move": "crane up",
+   "place": "PUMP",
+   "t0": 103.538,
+   "t1": 105.758,
+   "dur": 2.22,
+   "whip": false
+  },
+  {
+   "id": "s59",
+   "move": "low-angle tracking",
+   "place": "PUMP",
+   "t0": 105.758,
+   "t1": 107.621,
+   "dur": 1.863,
+   "whip": false
+  },
+  {
+   "id": "s60",
+   "move": "dolly in",
+   "place": "EMBANK",
+   "t0": 107.621,
+   "t1": 110.621,
+   "dur": 3,
+   "whip": false
+  },
+  {
+   "id": "s61",
+   "move": "side tracking",
+   "place": "EMBANK",
+   "t0": 110.621,
+   "t1": 112.181,
+   "dur": 1.56,
+   "whip": false
+  },
+  {
+   "id": "s62",
+   "move": "crane up",
+   "place": "EMBANK",
+   "t0": 112.181,
+   "t1": 113.97,
+   "dur": 1.789,
+   "whip": false
+  },
+  {
+   "id": "s63",
+   "move": "dolly in",
+   "place": "OFFICE",
+   "t0": 113.97,
+   "t1": 115.623,
+   "dur": 1.653,
+   "whip": false
+  },
+  {
+   "id": "s64",
+   "move": "macro product tracking",
+   "place": "OFFICE",
+   "t0": 115.623,
+   "t1": 117.483,
+   "dur": 1.86,
+   "whip": false
+  },
+  {
+   "id": "s65",
+   "move": "crane up",
+   "place": "STREET",
+   "t0": 117.483,
+   "t1": 118.876,
+   "dur": 1.393,
+   "whip": false
+  },
+  {
+   "id": "s66",
+   "move": "dolly in",
+   "place": "OFFICE",
+   "t0": 118.876,
+   "t1": 122.416,
+   "dur": 3.54,
+   "whip": false
+  },
+  {
+   "id": "s67",
+   "move": "macro product tracking",
+   "place": "OFFICE",
+   "t0": 122.416,
+   "t1": 123.867,
+   "dur": 1.451,
+   "whip": false
+  },
+  {
+   "id": "s68",
+   "move": "rear tracking",
+   "place": "TUNNEL",
+   "t0": 123.867,
+   "t1": 125.207,
+   "dur": 1.34,
+   "whip": false
+  },
+  {
+   "id": "s69",
+   "move": "handheld",
+   "place": "TUNNEL",
+   "t0": 125.207,
+   "t1": 126.967,
+   "dur": 1.76,
+   "whip": false
+  },
+  {
+   "id": "s70",
+   "move": "front tracking",
+   "place": "TUNNEL",
+   "t0": 126.967,
+   "t1": 128.41,
+   "dur": 1.443,
+   "whip": false
+  },
+  {
+   "id": "s71",
+   "move": "macro product tracking",
+   "place": "TUNNEL",
+   "t0": 128.41,
+   "t1": 131.15,
+   "dur": 2.74,
+   "whip": false
+  },
+  {
+   "id": "s72",
+   "move": "dolly in",
+   "place": "STREET",
+   "t0": 131.15,
+   "t1": 133.984,
+   "dur": 2.834,
+   "whip": false
+  },
+  {
+   "id": "s73",
+   "move": "side tracking",
+   "place": "OFFICE",
+   "t0": 133.984,
+   "t1": 136.664,
+   "dur": 2.68,
+   "whip": false
+  },
+  {
+   "id": "s74",
+   "move": "dolly in",
+   "place": "OFFICE",
+   "t0": 136.664,
+   "t1": 139.272,
+   "dur": 2.608,
+   "whip": false
+  },
+  {
+   "id": "s75",
+   "move": "dolly in",
+   "place": "STREET",
+   "t0": 139.272,
+   "t1": 143.155,
+   "dur": 3.883,
+   "whip": false
+  },
+  {
+   "id": "s76",
+   "move": "dolly in",
+   "place": "RIVER",
+   "t0": 143.155,
+   "t1": 145.27,
+   "dur": 2.115,
+   "whip": false
+  },
+  {
+   "id": "s77",
+   "move": "macro product tracking",
+   "place": "STREET",
+   "t0": 145.27,
+   "t1": 147.03,
+   "dur": 1.76,
+   "whip": false
+  },
+  {
+   "id": "s78",
+   "move": "dolly in",
+   "place": "STREET",
+   "t0": 147.03,
+   "t1": 148.441,
+   "dur": 1.411,
+   "whip": false
+  },
+  {
+   "id": "s79",
+   "move": "dolly out",
+   "place": "STREET",
+   "t0": 148.441,
+   "t1": 151.201,
+   "dur": 2.76,
+   "whip": false
+  },
+  {
+   "id": "s80",
+   "move": "low-angle tracking",
+   "place": "RIVER",
+   "t0": 151.201,
+   "t1": 153.328,
+   "dur": 2.127,
+   "whip": false
+  },
+  {
+   "id": "s81",
+   "move": "low-angle tracking",
+   "place": "TUNNEL",
+   "t0": 153.328,
+   "t1": 154.728,
+   "dur": 1.4,
+   "whip": false
+  },
+  {
+   "id": "s82",
+   "move": "360° orbit",
+   "place": "RIVER",
+   "t0": 154.728,
+   "t1": 157.849,
+   "dur": 3.121,
+   "whip": false
+  },
+  {
+   "id": "s83",
+   "move": "fly-through",
+   "place": "TUNNEL",
+   "t0": 157.849,
+   "t1": 160.769,
+   "dur": 2.92,
+   "whip": false
+  },
+  {
+   "id": "s84",
+   "move": "crane up",
+   "place": "EMBANK",
+   "t0": 160.769,
+   "t1": 162.759,
+   "dur": 1.99,
+   "whip": false
+  },
+  {
+   "id": "s85",
+   "move": "dolly in",
+   "place": "COMMONS",
+   "t0": 162.759,
+   "t1": 165.839,
+   "dur": 3.08,
+   "whip": false
+  },
+  {
+   "id": "s86",
+   "move": "dolly in",
+   "place": "COMMONS",
+   "t0": 165.839,
+   "t1": 166.612,
+   "dur": 0.773,
+   "whip": false
+  },
+  {
+   "id": "s87",
+   "move": "fly-through",
+   "place": "RIVER",
+   "t0": 166.612,
+   "t1": 167.892,
+   "dur": 1.28,
+   "whip": false
+  },
+  {
+   "id": "s88",
+   "move": "dolly in",
+   "place": "COMMONS",
+   "t0": 167.892,
+   "t1": 169.732,
+   "dur": 1.84,
+   "whip": false
+  }
+ ]
+}

@@ -76,6 +76,7 @@ const repeated = (k, rx, ry) => { const key = `${k}:${rx.toFixed(2)}:${ry.toFixe
 
 // ---------- surface kind by mesh name (names come from world.js) ----------
 const KIND = [
+  [/_brick|brick_/, 'brick', 1.6], [/_metal/, 'metal', 1.0], [/_fabric/, 'fabric', 1.2], [/_stone/, 'stone', 3.0], [/_wood/, 'wood', 1.2], [/_tile/, 'tile', 1.0], [/_dirt/, 'dirt', 3.0], [/_plaster/, 'plaster', 2.5],
   [/hull|superstructure|funnel|turret|gun_|bridge_wing|cowl|davit|bulkhead|hatch_door|torpedo/, 'plating', 2.4], [/warehouse|chimney/, 'brick', 2.0], [/quay|bollard_base/, 'stone', 3.0], [/deck|wood|plank|chair|panel|beam|bench|stool|barrel/, 'wood', 1.2],
   [/road/, 'asphalt', 2.5], [/ground|floor_dirt/, 'dirt', 3.0], [/mesa|rock|boulder|ruin|castle|stone|plinth/, 'rock', 4], [/roof|porch_roof|coop_roof/, 'tin', 1.2], [/walls$|^walls|right_wall|left_wall|back_wall|storefront/, 'plaster', 2.5],
   [/coop|crate|ramp|bench_base|bed_frame|headboard|nightstand|shelf|booth|desk|table|stump|feed|block|drawers|chair|porch_post|pen_post|post|banner_pole|sign_post|light_pole|book/, 'wood', 1.0],

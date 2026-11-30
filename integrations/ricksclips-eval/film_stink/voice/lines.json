@@ -18,8 +18,9 @@
  {
   "id": "l03",
   "who": "N",
-  "text": "Two and a half million people live here, and everything they flush ends up in the same place. The River Thames.",
-  "say": "Two and a half million people live here, and everything they flush ends up in the same place. The River Tems."
+  "text": "About two and a half million people live here, and everything they flush ends up in the same place. The River Thames.",
+  "say": "About two and a half million people live here, and everything they flush ends up in the same place. The River Tems.",
+  "seed": 7
  },
  {
   "id": "l04",
@@ -49,7 +50,8 @@
  {
   "id": "l09",
   "who": "N",
-  "text": "A famous scientist rows out to take a look, and writes to the newspaper that the whole river is an opaque, pale brown fluid."
+  "text": "A famous scientist rows out to take a look, and he writes to the newspaper, that the whole river is an opaque, pale brown fluid.",
+  "seed": 23
  },
  {
   "id": "l10",
@@ -166,7 +168,8 @@
  {
   "id": "l28",
   "who": "N",
-  "text": "He works out how wide the pipes need to be for the most crowded part of the city."
+  "text": "He works out how wide the pipes need to be for the most crowded part of the city.",
+  "seed": 23
  },
  {
   "id": "l29",
