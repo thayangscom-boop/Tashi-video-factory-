@@ -1,0 +1,142 @@
+[
+ {
+  "id": "l01",
+  "who": "N",
+  "text": "In 1945, a chicken lost his head.",
+  "say": "In nineteen forty-five, a chicken lost his head."
+ },
+ {
+  "id": "l02",
+  "who": "N",
+  "text": "And he lived for eighteen more months.",
+  "seed": 29
+ },
+ {
+  "id": "l03",
+  "who": "N",
+  "text": "Fruita, Colorado. Farmer Lloyd Olsen was butchering chickens."
+ },
+ {
+  "id": "l04",
+  "who": "N",
+  "text": "One young rooster took the axe, got up, and walked away."
+ },
+ {
+  "id": "l05",
+  "who": "farmer",
+  "text": "Hey! Where do you think you're going?"
+ },
+ {
+  "id": "l06",
+  "who": "N",
+  "text": "The blade had missed most of his brain stem."
+ },
+ {
+  "id": "l07",
+  "who": "N",
+  "text": "The part that runs breathing and digestion was still working."
+ },
+ {
+  "id": "l08",
+  "who": "N",
+  "text": "The next morning, the rooster was still alive."
+ },
+ {
+  "id": "l08b",
+  "who": "farmer",
+  "text": "You're still alive?"
+ },
+ {
+  "id": "l09",
+  "who": "N",
+  "text": "Olsen named him Mike, and fed him with a dropper."
+ },
+ {
+  "id": "l10",
+  "who": "N",
+  "text": "Scientists at the University of Utah came to examine him."
+ },
+ {
+  "id": "l11",
+  "who": "scientist",
+  "text": "Remarkable. He doesn't seem to need it."
+ },
+ {
+  "id": "l12",
+  "who": "N",
+  "text": "Then a sideshow promoter came calling."
+ },
+ {
+  "id": "l13",
+  "who": "promoter",
+  "text": "Folks will pay good money to see this!"
+ },
+ {
+  "id": "l14",
+  "who": "N",
+  "text": "Mike went on tour across America."
+ },
+ {
+  "id": "l15",
+  "who": "N",
+  "text": "Twenty-five cents a look."
+ },
+ {
+  "id": "l15b",
+  "who": "promoter",
+  "text": "Step right up, folks! Only a quarter!"
+ },
+ {
+  "id": "l16",
+  "who": "N",
+  "text": "Crowds lined up for the headless wonder."
+ },
+ {
+  "id": "l16b",
+  "who": "kid",
+  "text": "Mom! Where's his head?"
+ },
+ {
+  "id": "l17",
+  "who": "N",
+  "text": "Then, in March 1947, in a motel in Phoenix.",
+  "say": "Then, in March nineteen forty-seven, in a motel in Phoenix.",
+  "seed": 31
+ },
+ {
+  "id": "l18",
+  "who": "N",
+  "text": "Mike started choking."
+ },
+ {
+  "id": "l19",
+  "who": "N",
+  "text": "The syringe they used to clear his throat had been left at the last show.",
+  "seed": 23
+ },
+ {
+  "id": "l20",
+  "who": "N",
+  "text": "Mike didn't make it."
+ },
+ {
+  "id": "l21",
+  "who": "N",
+  "text": "Guinness World Records still lists him as the longest surviving headless chicken."
+ },
+ {
+  "id": "l21b",
+  "who": "N",
+  "text": "Eighteen months, with no head at all."
+ },
+ {
+  "id": "l22",
+  "who": "N",
+  "text": "And his hometown never forgot him."
+ },
+ {
+  "id": "l23",
+  "who": "N",
+  "text": "Every year, Fruita throws a festival for a chicken with no head."
+ }
+]

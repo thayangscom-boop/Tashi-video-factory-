@@ -1,0 +1,583 @@
+{
+ "CARD": {
+  "W": 800,
+  "H": 1500,
+  "CX": 400,
+  "GY": 1440
+ },
+ "metrics": {
+  "farmer": {
+   "px": 929.6629974670859,
+   "headPx": 300,
+   "hy": 646
+  },
+  "scientist": {
+   "px": 1072.3434377710357,
+   "headPx": 264,
+   "hy": 487.03999999999996
+  },
+  "promoter": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "lady": {
+   "px": 943.4321845646459,
+   "headPx": 300,
+   "hy": 653
+  },
+  "gent": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "kid": {
+   "px": 612.6629974670859,
+   "headPx": 300,
+   "hy": 963
+  },
+  "teen": {
+   "px": 889.0811177034913,
+   "headPx": 272,
+   "hy": 673.9200000000001
+  },
+  "mom": {
+   "px": 943.4321845646459,
+   "headPx": 300,
+   "hy": 653
+  },
+  "mike": {
+   "px": 600,
+   "headPx": 50,
+   "hy": 860
+  }
+ },
+ "states": {
+  "mike_walk0": {
+   "who": "mike",
+   "pose": "walk",
+   "run": 0
+  },
+  "mike_walk1": {
+   "who": "mike",
+   "pose": "walk",
+   "run": 1
+  },
+  "mike_walk2": {
+   "who": "mike",
+   "pose": "walk",
+   "run": 2
+  },
+  "mike_walk3": {
+   "who": "mike",
+   "pose": "walk",
+   "run": 3
+  },
+  "mike_choke0": {
+   "who": "mike",
+   "pose": "choke",
+   "run": 0
+  },
+  "mike_choke1": {
+   "who": "mike",
+   "pose": "choke",
+   "run": 1
+  },
+  "mike_choke2": {
+   "who": "mike",
+   "pose": "choke",
+   "run": 2
+  },
+  "mike_choke3": {
+   "who": "mike",
+   "pose": "choke",
+   "run": 3
+  },
+  "mike_proud": {
+   "who": "mike",
+   "pose": "proud"
+  },
+  "mike_preen": {
+   "who": "mike",
+   "pose": "preen"
+  },
+  "mike_show": {
+   "who": "mike",
+   "pose": "show"
+  },
+  "mike_rest": {
+   "who": "mike",
+   "pose": "rest"
+  },
+  "hen_run0": {
+   "who": "hen",
+   "pose": "walk",
+   "run": 0
+  },
+  "hen_peck0": {
+   "who": "hen",
+   "pose": "walk",
+   "run": 0,
+   "peck": true
+  },
+  "hen_run1": {
+   "who": "hen",
+   "pose": "walk",
+   "run": 1
+  },
+  "hen_peck1": {
+   "who": "hen",
+   "pose": "walk",
+   "run": 1,
+   "peck": true
+  },
+  "hen_run2": {
+   "who": "hen",
+   "pose": "walk",
+   "run": 2
+  },
+  "hen_peck2": {
+   "who": "hen",
+   "pose": "walk",
+   "run": 2,
+   "peck": true
+  },
+  "hen_run3": {
+   "who": "hen",
+   "pose": "walk",
+   "run": 3
+  },
+  "hen_peck3": {
+   "who": "hen",
+   "pose": "walk",
+   "run": 3,
+   "peck": true
+  },
+  "farmer_std": {
+   "who": "farmer",
+   "pose": "hands_hips",
+   "face": "k:standard",
+   "blink": true
+  },
+  "farmer_std@blink": {
+   "who": "farmer",
+   "pose": "hands_hips",
+   "face": "k:standard",
+   "blink": "closed"
+  },
+  "farmer_shout": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true
+  },
+  "farmer_shout@rest": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "farmer_shout@AI": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "farmer_shout@E": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "E"
+  },
+  "farmer_shout@O": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "O"
+  },
+  "farmer_shout@MBP": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "farmer_shout@FV": {
+   "who": "farmer",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "farmer_shock": {
+   "who": "farmer",
+   "pose": "flinch",
+   "face": "jawdrop"
+  },
+  "farmer_back": {
+   "who": "farmer",
+   "view": "back",
+   "pose": "stand"
+  },
+  "farmer_amazed": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "starstruck"
+  },
+  "farmer_kneel": {
+   "who": "farmer",
+   "pose": "kneel",
+   "face": "k:happy",
+   "blink": true
+  },
+  "farmer_kneel@blink": {
+   "who": "farmer",
+   "pose": "kneel",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "farmer_proud": {
+   "who": "farmer",
+   "pose": "hands_hips",
+   "face": "proud"
+  },
+  "farmer_ask": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "k:surprised",
+   "talk": true
+  },
+  "farmer_ask@rest": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "farmer_ask@AI": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "farmer_ask@E": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "E"
+  },
+  "farmer_ask@O": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "O"
+  },
+  "farmer_ask@MBP": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "farmer_ask@FV": {
+   "who": "farmer",
+   "pose": "shrug",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "farmer_panic": {
+   "who": "farmer",
+   "pose": "flinch",
+   "face": "terrified"
+  },
+  "farmer_sad": {
+   "who": "farmer",
+   "pose": "kneel",
+   "face": "k:sad",
+   "blink": true
+  },
+  "farmer_sad@blink": {
+   "who": "farmer",
+   "pose": "kneel",
+   "face": "k:sad",
+   "blink": "closed"
+  },
+  "sci_look": {
+   "who": "scientist",
+   "pose": "hold_up",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "sci_look@blink": {
+   "who": "scientist",
+   "pose": "hold_up",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "sci_back": {
+   "who": "scientist",
+   "view": "back",
+   "pose": "stand"
+  },
+  "sci_talk": {
+   "who": "scientist",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "talk": true
+  },
+  "sci_talk@rest": {
+   "who": "scientist",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "sci_talk@AI": {
+   "who": "scientist",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "sci_talk@E": {
+   "who": "scientist",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "E"
+  },
+  "sci_talk@O": {
+   "who": "scientist",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "O"
+  },
+  "sci_talk@MBP": {
+   "who": "scientist",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "sci_talk@FV": {
+   "who": "scientist",
+   "pose": "finger_up",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "pro_shout": {
+   "who": "promoter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true
+  },
+  "pro_shout@rest": {
+   "who": "promoter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "pro_shout@AI": {
+   "who": "promoter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "pro_shout@E": {
+   "who": "promoter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "E"
+  },
+  "pro_shout@O": {
+   "who": "promoter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "O"
+  },
+  "pro_shout@MBP": {
+   "who": "promoter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "pro_shout@FV": {
+   "who": "promoter",
+   "pose": "point_up",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "pro_walk0": {
+   "who": "promoter",
+   "pose": "walk0",
+   "face": "k:happy"
+  },
+  "pro_walk1": {
+   "who": "promoter",
+   "pose": "walk1",
+   "face": "k:happy"
+  },
+  "pro_talk": {
+   "who": "promoter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true
+  },
+  "pro_talk@rest": {
+   "who": "promoter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "pro_talk@AI": {
+   "who": "promoter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "pro_talk@E": {
+   "who": "promoter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "E"
+  },
+  "pro_talk@O": {
+   "who": "promoter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "O"
+  },
+  "pro_talk@MBP": {
+   "who": "promoter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "pro_talk@FV": {
+   "who": "promoter",
+   "pose": "point_out",
+   "face": "k:happy",
+   "talk": true,
+   "mouth": "FV"
+  },
+  "pro_cheer": {
+   "who": "promoter",
+   "pose": "cheer",
+   "face": "money"
+  },
+  "lady_wow": {
+   "who": "lady",
+   "pose": "hand_mouth",
+   "face": "k:surprised"
+  },
+  "gent_point": {
+   "who": "gent",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": true
+  },
+  "gent_point@blink": {
+   "who": "gent",
+   "pose": "point_out",
+   "face": "k:smirk",
+   "blink": "closed"
+  },
+  "kid_cheer": {
+   "who": "kid",
+   "pose": "cheer",
+   "face": "k:happy"
+  },
+  "teen_cheer": {
+   "who": "teen",
+   "pose": "cheer",
+   "face": "k:happy"
+  },
+  "mom_cheer": {
+   "who": "mom",
+   "pose": "cheer",
+   "face": "k:happy"
+  },
+  "kid_point": {
+   "who": "kid",
+   "pose": "point_up",
+   "face": "k:happy"
+  },
+  "kid_talk": {
+   "who": "kid",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true
+  },
+  "kid_talk@rest": {
+   "who": "kid",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "rest"
+  },
+  "kid_talk@AI": {
+   "who": "kid",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "AI"
+  },
+  "kid_talk@E": {
+   "who": "kid",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "E"
+  },
+  "kid_talk@O": {
+   "who": "kid",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "O"
+  },
+  "kid_talk@MBP": {
+   "who": "kid",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "MBP"
+  },
+  "kid_talk@FV": {
+   "who": "kid",
+   "pose": "point_out",
+   "face": "k:surprised",
+   "talk": true,
+   "mouth": "FV"
+  }
+ },
+ "visemes": [
+  "rest",
+  "AI",
+  "E",
+  "O",
+  "MBP",
+  "FV"
+ ]
+}

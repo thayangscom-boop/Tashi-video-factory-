@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Tashi T. Films x RicksClips test</title>
+<style>
+@font-face { font-family: "Inter Display"; font-weight: 700; src: url(fonts/InterDisplay-Bold.otf); }
+@font-face { font-family: "Instrument Serif"; font-style: italic; font-weight: 400; src: url(fonts/instrument-serif-latin-400-italic.woff2); }
+html, body { margin: 0; background: #000; }
+#gl { position: absolute; left: -99999px; }   /* the WebGL canvas is composited into #out with the captions */
+#out { display: block; width: 540px; height: 960px; }
+</style>
+<script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
+</head><body><div id="gl"></div><canvas id="out"></canvas>
+<script type="module">
+import './engine.js';
+window.ENGINE_READY = true;
+// --serve mode: play in real time with ?play
+if (location.search.includes('play')) { const info = await window.setup(); let f = 0; const tick = async () => { await window.renderFrame(f, { png: false }); f = (f + 1) % info.frames; requestAnimationFrame(tick); }; tick(); }
+</script></body></html>

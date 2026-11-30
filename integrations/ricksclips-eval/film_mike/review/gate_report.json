@@ -1,0 +1,756 @@
+{
+ "gates": [
+  {
+   "group": "framing",
+   "name": "first character face, s",
+   "value": 0,
+   "status": "PASS",
+   "target": "<= 1.5 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "frames with a character face, %",
+   "value": 73,
+   "status": "PASS",
+   "target": ">= 45 (RicksClips 45-68)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "head centres inside the caption zone, % of heads",
+   "value": 5.2,
+   "status": "WARN",
+   "target": "<= 3 (v7: faces above y 1290)",
+   "src": "v7+RC"
+  },
+  {
+   "group": "framing",
+   "name": "shots with a face in the caption zone",
+   "value": "s04,s25,s32",
+   "status": "WARN",
+   "target": "none",
+   "src": "v7"
+  },
+  {
+   "group": "framing",
+   "name": "heads cut by the frame edge, %",
+   "value": 8,
+   "status": "PASS",
+   "target": "<= 13 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "framing",
+   "name": "head width / frame width, median",
+   "value": 0.12,
+   "status": "PASS",
+   "target": "about 0.25 (RicksClips 0.16-0.52)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed median, px/f (720x1280)",
+   "value": 4.03,
+   "status": "PASS",
+   "target": "2-8 (RicksClips 4.1; a fast Short sits high)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed p90, px/f",
+   "value": 22.4,
+   "status": "PASS",
+   "target": "<= 27 (RicksClips 23)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "image speed peak outside whip pans, px/f",
+   "value": 61.4,
+   "status": "WARN",
+   "target": "<= 60 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "shots whose peak speed > 60 px/f",
+   "value": "s01 61",
+   "status": "WARN",
+   "target": "none",
+   "src": "RC"
+  },
+  {
+   "group": "camera",
+   "name": "dead still frames, %",
+   "value": 6.4,
+   "status": "PASS",
+   "target": "<= 21 (RicksClips); v7: every shot moves",
+   "src": "RC+v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots under 0.5 s",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (v7 shots.py)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots over 3 s",
+   "value": "s05 3.181, s26 3.339",
+   "status": "WARN",
+   "target": "0 (v7: 1-3 s; the last shot may hold)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "shots not starting on a spoken word",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (v7)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "v7 moves used (15 incl. crane up/down, dolly in/out)",
+   "value": "17/17",
+   "status": "PASS",
+   "target": "all (v7: use all 15 across a film)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "whip pans inside one place",
+   "value": 0,
+   "status": "PASS",
+   "target": "0 (v7: whip pans only at scene changes)",
+   "src": "v7"
+  },
+  {
+   "group": "camera",
+   "name": "cuts per 10 s",
+   "value": 5.8,
+   "status": "PASS",
+   "target": "3-8 (v7 1-3 s shots; RicksClips long-take 0.4 does not apply)",
+   "src": "v7"
+  },
+  {
+   "group": "story",
+   "name": "l01 \"In 1945 a chicken lost his head\": mike on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l02 \"And he lived for eighteen more months\": mike on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l03 \"Fruita Colorado Farmer Lloyd Olsen was\": any of farmer/block on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l04 \"One young rooster took the axe got up \": any of block/mike on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l05 \"Hey Where do you think you're going\": farmer on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l06 \"The blade had missed most of his brain\": board on screen, %",
+   "value": 94,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l07 \"The part that runs breathing and diges\": any of board/boardText on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l08 \"The next morning the rooster was still\": mike on screen, %",
+   "value": 89,
+   "status": "WARN",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l08b \"You're still alive\": farmer on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l09 \"Olsen named him Mike and fed him with \": any of mike/dropper on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l10 \"Scientists at the University of Utah c\": any of scientist/mike on screen, %",
+   "value": 99,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l11 \"Remarkable He doesn't seem to need it\": scientist on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l12 \"Then a sideshow promoter came calling\": promoter on screen, %",
+   "value": 93,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l13 \"Folks will pay good money to see this\": promoter on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l14 \"Mike went on tour across America\": truck on screen, %",
+   "value": 96,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l15 \"Twentyfive cents a look\": price on screen, %",
+   "value": 95,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l15b \"Step right up folks Only a quarter\": promoter on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l16 \"Crowds lined up for the headless wonde\": any of lady/gent/kid/mike on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l16b \"Mom Where's his head\": kid on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l17 \"Then in March 1947 in a motel in Phoen\": any of crate/lamp on screen, %",
+   "value": 99,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l18 \"Mike started choking\": mike on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l19 \"The syringe they used to clear his thr\": syringe on screen, %",
+   "value": 91,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l20 \"Mike didn't make it\": any of crate/farmer on screen, %",
+   "value": 97,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l21 \"Guinness World Records still lists him\": cert on screen, %",
+   "value": 98,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l21b \"Eighteen months with no head at all\": any of festBanner/cert/teen/mom on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l22 \"And his hometown never forgot him\": any of festBanner/teen/mom on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "story",
+   "name": "l23 \"Every year Fruita throws a festival fo\": any of teen/mom/kid/festBanner on screen, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 90 (RicksClips)",
+   "src": "RC"
+  },
+  {
+   "group": "acting",
+   "name": "l05: speaker farmer on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "l08b: speaker farmer on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "l11: speaker scientist on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "l13: speaker promoter on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "l15b: speaker promoter on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "l16b: speaker kid on screen while talking, %",
+   "value": 100,
+   "status": "PASS",
+   "target": ">= 80",
+   "src": "new"
+  },
+  {
+   "group": "acting",
+   "name": "pose or face changes per 10 s of a character on screen (excl. lip-sync, blinks)",
+   "value": 10.2,
+   "status": "PASS",
+   "target": ">= 4 (RicksClips 4.5)",
+   "src": "RC"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "move": "low-angle tracking",
+   "place": "FARM",
+   "t0": 0,
+   "t1": 1.8,
+   "dur": 1.8,
+   "whip": false
+  },
+  {
+   "id": "s02",
+   "move": "dolly in",
+   "place": "FARM",
+   "t0": 1.8,
+   "t1": 3.169,
+   "dur": 1.369,
+   "whip": false
+  },
+  {
+   "id": "s03",
+   "move": "crane up",
+   "place": "FARM",
+   "t0": 3.169,
+   "t1": 4.603,
+   "dur": 1.434,
+   "whip": false
+  },
+  {
+   "id": "s04",
+   "move": "crane down",
+   "place": "FARM",
+   "t0": 4.603,
+   "t1": 5.783,
+   "dur": 1.18,
+   "whip": false
+  },
+  {
+   "id": "s05",
+   "move": "side tracking",
+   "place": "FARM",
+   "t0": 5.783,
+   "t1": 8.964,
+   "dur": 3.181,
+   "whip": false
+  },
+  {
+   "id": "s06",
+   "move": "macro product tracking",
+   "place": "FARM",
+   "t0": 8.964,
+   "t1": 10.064,
+   "dur": 1.1,
+   "whip": false
+  },
+  {
+   "id": "s07",
+   "move": "low-angle tracking",
+   "place": "FARM",
+   "t0": 10.064,
+   "t1": 10.851,
+   "dur": 0.787,
+   "whip": false
+  },
+  {
+   "id": "s08",
+   "move": "dolly zoom",
+   "place": "FARM",
+   "t0": 10.851,
+   "t1": 12.351,
+   "dur": 1.5,
+   "whip": false
+  },
+  {
+   "id": "s09",
+   "move": "over-the-shoulder tracking",
+   "place": "FARM",
+   "t0": 12.351,
+   "t1": 13.273,
+   "dur": 0.922,
+   "whip": false
+  },
+  {
+   "id": "s10",
+   "move": "dolly in",
+   "place": "LAB",
+   "t0": 13.273,
+   "t1": 15.854,
+   "dur": 2.581,
+   "whip": true
+  },
+  {
+   "id": "s11",
+   "move": "macro product tracking",
+   "place": "LAB",
+   "t0": 15.854,
+   "t1": 18.305,
+   "dur": 2.451,
+   "whip": false
+  },
+  {
+   "id": "s12",
+   "move": "crane down",
+   "place": "FARM",
+   "t0": 18.305,
+   "t1": 19.685,
+   "dur": 1.38,
+   "whip": true
+  },
+  {
+   "id": "s13",
+   "move": "dolly in",
+   "place": "FARM",
+   "t0": 19.685,
+   "t1": 21.617,
+   "dur": 1.932,
+   "whip": false
+  },
+  {
+   "id": "s14",
+   "move": "side tracking",
+   "place": "FARM",
+   "t0": 21.617,
+   "t1": 22.837,
+   "dur": 1.22,
+   "whip": false
+  },
+  {
+   "id": "s15",
+   "move": "rack focus",
+   "place": "FARM",
+   "t0": 22.837,
+   "t1": 23.608,
+   "dur": 0.771,
+   "whip": false
+  },
+  {
+   "id": "s16",
+   "move": "dolly in",
+   "place": "LAB",
+   "t0": 23.608,
+   "t1": 25.808,
+   "dur": 2.2,
+   "whip": true
+  },
+  {
+   "id": "s17",
+   "move": "over-the-shoulder tracking",
+   "place": "LAB",
+   "t0": 25.808,
+   "t1": 26.617,
+   "dur": 0.809,
+   "whip": false
+  },
+  {
+   "id": "s18",
+   "move": "handheld",
+   "place": "LAB",
+   "t0": 26.617,
+   "t1": 28.827,
+   "dur": 2.21,
+   "whip": false
+  },
+  {
+   "id": "s19",
+   "move": "front tracking",
+   "place": "FARM",
+   "t0": 28.827,
+   "t1": 30.713,
+   "dur": 1.886,
+   "whip": true
+  },
+  {
+   "id": "s20",
+   "move": "low-angle tracking",
+   "place": "FARM",
+   "t0": 30.713,
+   "t1": 32.457,
+   "dur": 1.744,
+   "whip": false
+  },
+  {
+   "id": "s21",
+   "move": "rear tracking",
+   "place": "ROAD",
+   "t0": 32.457,
+   "t1": 33.337,
+   "dur": 0.88,
+   "whip": true
+  },
+  {
+   "id": "s22",
+   "move": "aerial drone tracking",
+   "place": "ROAD",
+   "t0": 33.337,
+   "t1": 34.748,
+   "dur": 1.411,
+   "whip": false
+  },
+  {
+   "id": "s23",
+   "move": "macro product tracking",
+   "place": "FAIR",
+   "t0": 34.748,
+   "t1": 36.232,
+   "dur": 1.484,
+   "whip": true
+  },
+  {
+   "id": "s23b",
+   "move": "low-angle tracking",
+   "place": "FAIR",
+   "t0": 36.232,
+   "t1": 38.363,
+   "dur": 2.131,
+   "whip": false
+  },
+  {
+   "id": "s24",
+   "move": "side tracking",
+   "place": "FAIR",
+   "t0": 38.363,
+   "t1": 39.383,
+   "dur": 1.02,
+   "whip": false
+  },
+  {
+   "id": "s25",
+   "move": "crane up",
+   "place": "FAIR",
+   "t0": 39.383,
+   "t1": 40.334,
+   "dur": 0.951,
+   "whip": false
+  },
+  {
+   "id": "s25b",
+   "move": "dolly in",
+   "place": "FAIR",
+   "t0": 40.334,
+   "t1": 42.373,
+   "dur": 2.039,
+   "whip": false
+  },
+  {
+   "id": "s26",
+   "move": "fly-through",
+   "place": "MOTEL",
+   "t0": 42.373,
+   "t1": 45.712,
+   "dur": 3.339,
+   "whip": true
+  },
+  {
+   "id": "s27",
+   "move": "handheld",
+   "place": "MOTEL",
+   "t0": 45.712,
+   "t1": 47.42,
+   "dur": 1.708,
+   "whip": false
+  },
+  {
+   "id": "s28",
+   "move": "macro product tracking",
+   "place": "FAIR",
+   "t0": 47.42,
+   "t1": 49,
+   "dur": 1.58,
+   "whip": true
+  },
+  {
+   "id": "s29",
+   "move": "dolly out",
+   "place": "FAIR",
+   "t0": 49,
+   "t1": 50.58,
+   "dur": 1.58,
+   "whip": false
+  },
+  {
+   "id": "s30",
+   "move": "crane up",
+   "place": "MOTEL",
+   "t0": 50.58,
+   "t1": 52.237,
+   "dur": 1.657,
+   "whip": true
+  },
+  {
+   "id": "s31",
+   "move": "macro product tracking",
+   "place": "FEST",
+   "t0": 52.237,
+   "t1": 54.937,
+   "dur": 2.7,
+   "whip": true
+  },
+  {
+   "id": "s31c",
+   "move": "dolly out",
+   "place": "FEST",
+   "t0": 54.937,
+   "t1": 55.927,
+   "dur": 0.99,
+   "whip": false
+  },
+  {
+   "id": "s31b",
+   "move": "low-angle tracking",
+   "place": "FEST",
+   "t0": 55.927,
+   "t1": 58.157,
+   "dur": 2.23,
+   "whip": false
+  },
+  {
+   "id": "s32",
+   "move": "crane down",
+   "place": "FEST",
+   "t0": 58.157,
+   "t1": 59.676,
+   "dur": 1.519,
+   "whip": false
+  },
+  {
+   "id": "s33",
+   "move": "side tracking",
+   "place": "FEST",
+   "t0": 59.676,
+   "t1": 61.016,
+   "dur": 1.34,
+   "whip": false
+  },
+  {
+   "id": "s34",
+   "move": "360° orbit",
+   "place": "FEST",
+   "t0": 61.016,
+   "t1": 63.956,
+   "dur": 2.94,
+   "whip": false
+  }
+ ]
+}
