@@ -131,7 +131,7 @@ function applyLight(name, focus) {
   S.world.sky.uTop.value.set(L.skyTop); S.world.sky.uHor.value.set(L.skyHor); S.world.sky.uSunCol.value.set(L.sunCol); S.world.sky.uSun.value.set(...L.sunDir); if (S.world.sky.uCov) S.world.sky.uCov.value = L.cloud ?? 0.5;
   S.scene.fog.color.set(L.fog); S.scene.fog.near = L.fogN; S.scene.fog.far = L.fogF; S.cardTint.set(L.card); S.grade.uniforms.uWarm.value = L.grade.warm; S.grade.uniforms.uSat.value = L.grade.sat;
   S.world.lampLight.intensity = 0.0;
-  for (const l of S.world.lamps || []) l.intensity = L.lamps || 0; for (const l of S.world.subLights || []) l.intensity = L.red || 0;
+  for (const l of S.world.lamps || []) l.intensity = (L.lamps || 0) * (l.userData.k || 1); for (const l of S.world.subLights || []) l.intensity = L.red || 0;
   if (S.world.water) { S.world.water.material.uniforms.sunDirection.value.set(...L.sunDir).normalize(); S.world.water.material.uniforms.sunColor.value.set(L.sunCol); S.world.water.visible = !['ADMIRALTY', 'STUDIO', 'SUB'].includes(S.curPlace); }
   if (S.phys) { const night = name === 'night', interior = ['ADMIRALTY', 'STUDIO', 'SUB'].includes(S.curPlace);
     S.phys.sky.visible = !night && !interior && !L.dome; if (S.world.skyMesh) S.world.skyMesh.visible = night || !!L.dome;   /* dome: reference-style saturated sky; lighting still comes from the physical sky */
