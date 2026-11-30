@@ -197,7 +197,10 @@ window.setup = async function () {
   for (const k of Object.keys(idx.states)) await loadCard(k);
   const C = S.composer = new EffectComposer(R); C.setPixelRatio(1); C.setSize(W, H);
   C.addPass(new RenderPass(scene, S.cam));
-  if (REAL && !location.search.includes('noao')) { const ao = new GTAOPass(scene, S.cam, W, H); ao.output = GTAOPass.OUTPUT.Default; ao.blendIntensity = 0.85; ao.updateGtaoMaterial({ radius: 0.6, distanceExponent: 1.2, thickness: 1.0, scale: 1.0 }); C.addPass(ao); S.ao = ao; }
+  if (REAL && !location.search.includes('noao')) { const ao = new GTAOPass(scene, S.cam, W, H); ao.output = GTAOPass.OUTPUT.Default; ao.blendIntensity = 0.85; ao.updateGtaoMaterial({ radius: 0.6, distanceExponent: 1.2, thickness: 1.0, scale: 1.0 }); C.addPass(ao); S.ao = ao;
+    // the occlusion pass must not see the character cards: it ignores their transparency, so it would darken a box around each one.
+    // Cards stay in the picture and keep their own contact shadow; environment AO and sun shadows are unchanged.
+    const aoRender = ao.render.bind(ao); ao.render = (...args) => { const cards = [...Object.values(S.chars), ...S.emus].map(c => [c.grp, c.grp.visible]); cards.forEach(([g]) => (g.visible = false)); try { aoRender(...args); } finally { cards.forEach(([g, v]) => (g.visible = v)); } }; }
   S.bokeh = new BokehPass(scene, S.cam, { focus: 5, aperture: 0.004, maxblur: 0.012 }); C.addPass(S.bokeh);
   C.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.32, 0.55, 0.92));
   C.addPass(new OutputPass());
@@ -235,7 +238,7 @@ window.renderFrame = async function (f, { png = true, dry = false, caps = true }
   // camera
   const cm = camAt(shot, t); S.cam.position.set(...cm.pos); S.cam.up.set(0, 1, 0); S.cam.lookAt(...cm.aim); if (cm.yawOff) S.cam.rotateY(cm.yawOff); if (cm.roll) S.cam.rotateZ(cm.roll); S.cam.fov = lensFov(cm.lens); S.cam.updateProjectionMatrix(); S.cam.updateMatrixWorld();
   const right = new THREE.Vector3().setFromMatrixColumn(S.cam.matrixWorld, 0);
-  for (const c of [...Object.values(S.chars), ...S.emus]) { if (!c.grp.visible) continue; c.mesh.rotation.set(0, yawTo(c.grp.position, S.cam.position), 0); c.mesh.material.color.copy(S.cardTint); }
+  for (const c of [...Object.values(S.chars), ...S.emus]) { if (!c.grp.visible) continue; c.mesh.rotation.set(0, yawTo(c.grp.position, S.cam.position), 0); c.mesh.material.color.copy(S.cardTint); if (REAL) c.mesh.material.color.multiplyScalar(0.88); }   // REAL: keep card whites just under the bloom threshold (no glow halo on faces)
   for (const c of Object.values(S.chars)) if (c.grp.visible && c.move && c.move.dot(right) < 0) c.mesh.scale.x *= -1;   // walkers face the way they go (the card art faces screen-right)
   for (const c of S.emus) { if (!c.grp.visible) continue; const e = c.lay; const sx = e.toCam || e.still ? 1 : (new THREE.Vector3(e.dirx ?? 1, 0, 0).dot(right) >= 0 ? 1 : -1); c.mesh.scale.set(sx, 1, 1); c.mesh.rotation.z = e.lie ? e.lie * 1.45 : 0; }
   S.curPlace = shot.place; const fp = focusPoint(shot) || new THREE.Vector3(...ZONES[shot.place]); applyLight(shot.light, fp.clone().setY(0));
