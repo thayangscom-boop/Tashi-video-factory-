@@ -1,0 +1,94 @@
+[
+ {
+  "id": "l01",
+  "who": "N",
+  "text": "He sold the Eiffel Tower to a scrap dealer. And he didn't own a single bolt of it."
+ },
+ {
+  "id": "l02",
+  "who": "N",
+  "text": "You see, it's 1925, and a con man in Paris reads in the newspaper that the tower costs a fortune to repair and paint.",
+  "say": "You see, it's nineteen twenty-five, and a con man in Paris reads in the newspaper that the tower costs a fortune to repair and paint."
+ },
+ {
+  "id": "l03",
+  "who": "N",
+  "text": "Most people turn the page. He sees a business."
+ },
+ {
+  "id": "l04",
+  "who": "N",
+  "text": "So he prints fake government letterhead, and invites the city's top scrap metal dealers to a fancy hotel.",
+  "seed": 23
+ },
+ {
+  "id": "l05",
+  "who": "N",
+  "text": "He tells them the government is tearing the tower down, and seven thousand tons of iron go to the highest bidder.",
+  "speaker": "conman",
+  "quote": [
+   3,
+   19
+  ]
+ },
+ {
+  "id": "l06",
+  "who": "N",
+  "text": "And it has to stay secret, or the public will riot."
+ },
+ {
+  "id": "l07",
+  "who": "N",
+  "text": "He even drives them to the tower in a limousine for an inspection."
+ },
+ {
+  "id": "l08",
+  "who": "N",
+  "text": "One dealer, desperate to make his name, wins the deal."
+ },
+ {
+  "id": "l09",
+  "who": "N",
+  "text": "Then the con man sighs that officials like him are so badly paid. So the dealer slips him a bribe on top."
+ },
+ {
+  "id": "l10",
+  "who": "N",
+  "text": "He takes the money, the bribe, and the first train to Vienna."
+ },
+ {
+  "id": "l11",
+  "who": "N",
+  "text": "The dealer waits for his tower. Nothing happens."
+ },
+ {
+  "id": "l12",
+  "who": "N",
+  "text": "And he's so embarrassed, he never tells the police."
+ },
+ {
+  "id": "l13",
+  "who": "N",
+  "text": "So the con man comes back to Paris, and tries to sell the tower again."
+ },
+ {
+  "id": "l14",
+  "who": "N",
+  "text": "This time the buyer goes straight to the police, and he has to run for it."
+ },
+ {
+  "id": "l15",
+  "who": "N",
+  "text": "The tower is still standing, by the way. It was never for sale."
+ },
+ {
+  "id": "l15b",
+  "who": "N",
+  "text": "He was finally caught ten years later, in America, for printing fake money."
+ },
+ {
+  "id": "l16",
+  "who": "N",
+  "text": "Turns out, the bigger the lie, the fewer questions people ask."
+ }
+]

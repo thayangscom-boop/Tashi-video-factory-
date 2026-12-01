@@ -1,0 +1,6 @@
+out/
+review/stills/
+review/sheet_cells/
+review/*.log
+review/sheet_v1.png
+voice/l04_take1.wav

@@ -1,0 +1,858 @@
+{
+ "CARD": {
+  "W": 800,
+  "H": 1500,
+  "CX": 400,
+  "GY": 1440
+ },
+ "metrics": {
+  "conman": {
+   "px": 1072.3434377710357,
+   "headPx": 264,
+   "hy": 487.03999999999996
+  },
+  "dealer": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "dealer2": {
+   "px": 812.8883108280194,
+   "headPx": 284,
+   "hy": 759.24
+  },
+  "dealer3": {
+   "px": 932.6629974670859,
+   "headPx": 300,
+   "hy": 643
+  },
+  "dealer4": {
+   "px": 908.761558007441,
+   "headPx": 236,
+   "hy": 637.96
+  },
+  "buyer2": {
+   "px": 868.4419983113906,
+   "headPx": 200,
+   "hy": 662
+  },
+  "police": {
+   "px": 929.6629974670859,
+   "headPx": 300,
+   "hy": 646
+  },
+  "waiter": {
+   "px": 889.0811177034913,
+   "headPx": 272,
+   "hy": 673.9200000000001
+  }
+ },
+ "states": {
+  "conman_point_up_smug": {
+   "who": "conman",
+   "pose": "point_up",
+   "face": "smug",
+   "blink": true
+  },
+  "conman_point_up_smug@blink": {
+   "who": "conman",
+   "pose": "point_up",
+   "face": "smug",
+   "blink": "closed"
+  },
+  "dealer_stand_amazed": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "amazed",
+   "blink": true
+  },
+  "dealer_stand_amazed@blink": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "amazed",
+   "blink": "closed"
+  },
+  "conman_hold_out_smug": {
+   "who": "conman",
+   "pose": "hold_out",
+   "face": "smug",
+   "blink": true
+  },
+  "conman_hold_out_smug@blink": {
+   "who": "conman",
+   "pose": "hold_out",
+   "face": "smug",
+   "blink": "closed"
+  },
+  "dealer_hold_out_money_L": {
+   "who": "dealer",
+   "pose": "hold_out",
+   "face": "money",
+   "blink": true,
+   "dir": -1
+  },
+  "dealer_hold_out_money_L@blink": {
+   "who": "dealer",
+   "pose": "hold_out",
+   "face": "money",
+   "blink": "closed",
+   "dir": -1
+  },
+  "conman_sit_chair_happy": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "k:happy",
+   "blink": true
+  },
+  "conman_sit_chair_happy@blink": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "waiter_walk0_happy": {
+   "who": "waiter",
+   "pose": "walk0",
+   "face": "k:happy",
+   "blink": false
+  },
+  "waiter_walk1_happy": {
+   "who": "waiter",
+   "pose": "walk1",
+   "face": "k:happy",
+   "blink": false
+  },
+  "police_walk0_happy": {
+   "who": "police",
+   "pose": "walk0",
+   "face": "k:happy",
+   "blink": false
+  },
+  "police_walk1_happy": {
+   "who": "police",
+   "pose": "walk1",
+   "face": "k:happy",
+   "blink": false
+  },
+  "dealer4_walk0_happy": {
+   "who": "dealer4",
+   "pose": "walk0",
+   "face": "k:happy",
+   "blink": false
+  },
+  "dealer4_walk1_happy": {
+   "who": "dealer4",
+   "pose": "walk1",
+   "face": "k:happy",
+   "blink": false
+  },
+  "conman_sit_chair_curious": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "curious",
+   "blink": true
+  },
+  "conman_sit_chair_curious@blink": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "waiter_stand_happy": {
+   "who": "waiter",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": true
+  },
+  "waiter_stand_happy@blink": {
+   "who": "waiter",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "conman_sit_chair_curious_back": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "curious",
+   "blink": false,
+   "view": "back"
+  },
+  "conman_sit_chair_sneaky": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "sneaky",
+   "blink": true
+  },
+  "conman_sit_chair_sneaky@blink": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "sneaky",
+   "blink": "closed"
+  },
+  "conman_sit_chair_money": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "money",
+   "blink": true
+  },
+  "conman_sit_chair_money@blink": {
+   "who": "conman",
+   "pose": "sit_chair",
+   "face": "money",
+   "blink": "closed"
+  },
+  "conman_write_sneaky": {
+   "who": "conman",
+   "pose": "write",
+   "face": "sneaky",
+   "blink": true
+  },
+  "conman_write_sneaky@blink": {
+   "who": "conman",
+   "pose": "write",
+   "face": "sneaky",
+   "blink": "closed"
+  },
+  "conman_hands_hips_smug": {
+   "who": "conman",
+   "pose": "hands_hips",
+   "face": "smug",
+   "blink": true
+  },
+  "conman_hands_hips_smug@blink": {
+   "who": "conman",
+   "pose": "hands_hips",
+   "face": "smug",
+   "blink": "closed"
+  },
+  "dealer_stand_curious": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "curious",
+   "blink": true
+  },
+  "dealer_stand_curious@blink": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "dealer2_stand_sus": {
+   "who": "dealer2",
+   "pose": "stand",
+   "face": "sus",
+   "blink": true
+  },
+  "dealer2_stand_sus@blink": {
+   "who": "dealer2",
+   "pose": "stand",
+   "face": "sus",
+   "blink": "closed"
+  },
+  "dealer3_hands_hips_curious": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "curious",
+   "blink": true
+  },
+  "dealer3_hands_hips_curious@blink": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "dealer4_stand_happy": {
+   "who": "dealer4",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": true
+  },
+  "dealer4_stand_happy@blink": {
+   "who": "dealer4",
+   "pose": "stand",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "dealer3_hands_hips_sus": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "sus",
+   "blink": true
+  },
+  "dealer3_hands_hips_sus@blink": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "sus",
+   "blink": "closed"
+  },
+  "conman_point_out_smug_t_L": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": false,
+   "talk": true,
+   "dir": -1
+  },
+  "conman_point_out_smug_t_L@rest": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": false,
+   "talk": true,
+   "dir": -1,
+   "mouth": "rest"
+  },
+  "conman_point_out_smug_t_L@AI": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": false,
+   "talk": true,
+   "dir": -1,
+   "mouth": "AI"
+  },
+  "conman_point_out_smug_t_L@E": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": false,
+   "talk": true,
+   "dir": -1,
+   "mouth": "E"
+  },
+  "conman_point_out_smug_t_L@O": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": false,
+   "talk": true,
+   "dir": -1,
+   "mouth": "O"
+  },
+  "conman_point_out_smug_t_L@MBP": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": false,
+   "talk": true,
+   "dir": -1,
+   "mouth": "MBP"
+  },
+  "conman_point_out_smug_t_L@FV": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": false,
+   "talk": true,
+   "dir": -1,
+   "mouth": "FV"
+  },
+  "conman_point_up_smug_back": {
+   "who": "conman",
+   "pose": "point_up",
+   "face": "smug",
+   "blink": false,
+   "view": "back"
+  },
+  "dealer_stand_jawdrop": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "jawdrop",
+   "blink": true
+  },
+  "dealer_stand_jawdrop@blink": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "jawdrop",
+   "blink": "closed"
+  },
+  "dealer2_stand_amazed": {
+   "who": "dealer2",
+   "pose": "stand",
+   "face": "amazed",
+   "blink": true
+  },
+  "dealer2_stand_amazed@blink": {
+   "who": "dealer2",
+   "pose": "stand",
+   "face": "amazed",
+   "blink": "closed"
+  },
+  "dealer3_hands_hips_starstruck": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "starstruck",
+   "blink": true
+  },
+  "dealer3_hands_hips_starstruck@blink": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "starstruck",
+   "blink": "closed"
+  },
+  "dealer4_stand_omg": {
+   "who": "dealer4",
+   "pose": "stand",
+   "face": "omg",
+   "blink": true
+  },
+  "dealer4_stand_omg@blink": {
+   "who": "dealer4",
+   "pose": "stand",
+   "face": "omg",
+   "blink": "closed"
+  },
+  "dealer_stand_money": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "money",
+   "blink": true
+  },
+  "dealer_stand_money@blink": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "money",
+   "blink": "closed"
+  },
+  "conman_finger_up_sneaky": {
+   "who": "conman",
+   "pose": "finger_up",
+   "face": "sneaky",
+   "blink": true
+  },
+  "conman_finger_up_sneaky@blink": {
+   "who": "conman",
+   "pose": "finger_up",
+   "face": "sneaky",
+   "blink": "closed"
+  },
+  "dealer_hand_mouth_eek": {
+   "who": "dealer",
+   "pose": "hand_mouth",
+   "face": "eek",
+   "blink": true
+  },
+  "dealer_hand_mouth_eek@blink": {
+   "who": "dealer",
+   "pose": "hand_mouth",
+   "face": "eek",
+   "blink": "closed"
+  },
+  "dealer2_stand_awkward": {
+   "who": "dealer2",
+   "pose": "stand",
+   "face": "awkward",
+   "blink": true
+  },
+  "dealer2_stand_awkward@blink": {
+   "who": "dealer2",
+   "pose": "stand",
+   "face": "awkward",
+   "blink": "closed"
+  },
+  "dealer3_hands_hips_eek": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "eek",
+   "blink": true
+  },
+  "dealer3_hands_hips_eek@blink": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "eek",
+   "blink": "closed"
+  },
+  "dealer4_stand_awkward": {
+   "who": "dealer4",
+   "pose": "stand",
+   "face": "awkward",
+   "blink": true
+  },
+  "dealer4_stand_awkward@blink": {
+   "who": "dealer4",
+   "pose": "stand",
+   "face": "awkward",
+   "blink": "closed"
+  },
+  "dealer2_stand_starstruck": {
+   "who": "dealer2",
+   "pose": "stand",
+   "face": "starstruck",
+   "blink": true
+  },
+  "dealer2_stand_starstruck@blink": {
+   "who": "dealer2",
+   "pose": "stand",
+   "face": "starstruck",
+   "blink": "closed"
+  },
+  "dealer3_hands_hips_amazed": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "amazed",
+   "blink": true
+  },
+  "dealer3_hands_hips_amazed@blink": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "amazed",
+   "blink": "closed"
+  },
+  "dealer_stand_puppy": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "puppy",
+   "blink": true
+  },
+  "dealer_stand_puppy@blink": {
+   "who": "dealer",
+   "pose": "stand",
+   "face": "puppy",
+   "blink": "closed"
+  },
+  "dealer_cheer_delight": {
+   "who": "dealer",
+   "pose": "cheer",
+   "face": "delight",
+   "blink": true
+  },
+  "dealer_cheer_delight@blink": {
+   "who": "dealer",
+   "pose": "cheer",
+   "face": "delight",
+   "blink": "closed"
+  },
+  "dealer3_hands_hips_grumpy": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "grumpy",
+   "blink": true
+  },
+  "dealer3_hands_hips_grumpy@blink": {
+   "who": "dealer3",
+   "pose": "hands_hips",
+   "face": "grumpy",
+   "blink": "closed"
+  },
+  "conman_shrug_puppy": {
+   "who": "conman",
+   "pose": "shrug",
+   "face": "puppy",
+   "blink": true
+  },
+  "conman_shrug_puppy@blink": {
+   "who": "conman",
+   "pose": "shrug",
+   "face": "puppy",
+   "blink": "closed"
+  },
+  "conman_shrug_puppy_back": {
+   "who": "conman",
+   "pose": "shrug",
+   "face": "puppy",
+   "blink": false,
+   "view": "back"
+  },
+  "dealer_hand_mouth_curious": {
+   "who": "dealer",
+   "pose": "hand_mouth",
+   "face": "curious",
+   "blink": true
+  },
+  "dealer_hand_mouth_curious@blink": {
+   "who": "dealer",
+   "pose": "hand_mouth",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "dealer_hold_out_sneaky_L": {
+   "who": "dealer",
+   "pose": "hold_out",
+   "face": "sneaky",
+   "blink": true,
+   "dir": -1
+  },
+  "dealer_hold_out_sneaky_L@blink": {
+   "who": "dealer",
+   "pose": "hold_out",
+   "face": "sneaky",
+   "blink": "closed",
+   "dir": -1
+  },
+  "conman_stand_money": {
+   "who": "conman",
+   "pose": "stand",
+   "face": "money",
+   "blink": true
+  },
+  "conman_stand_money@blink": {
+   "who": "conman",
+   "pose": "stand",
+   "face": "money",
+   "blink": "closed"
+  },
+  "conman_walk0_smug": {
+   "who": "conman",
+   "pose": "walk0",
+   "face": "smug",
+   "blink": false
+  },
+  "conman_walk1_smug": {
+   "who": "conman",
+   "pose": "walk1",
+   "face": "smug",
+   "blink": false
+  },
+  "conman_cheer_smug": {
+   "who": "conman",
+   "pose": "cheer",
+   "face": "smug",
+   "blink": true
+  },
+  "conman_cheer_smug@blink": {
+   "who": "conman",
+   "pose": "cheer",
+   "face": "smug",
+   "blink": "closed"
+  },
+  "dealer_hold_watch_curious": {
+   "who": "dealer",
+   "pose": "hold_watch",
+   "face": "curious",
+   "blink": true
+  },
+  "dealer_hold_watch_curious@blink": {
+   "who": "dealer",
+   "pose": "hold_watch",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "dealer_shrug_confused": {
+   "who": "dealer",
+   "pose": "shrug",
+   "face": "confused",
+   "blink": true
+  },
+  "dealer_shrug_confused@blink": {
+   "who": "dealer",
+   "pose": "shrug",
+   "face": "confused",
+   "blink": "closed"
+  },
+  "dealer_walk0_shy": {
+   "who": "dealer",
+   "pose": "walk0",
+   "face": "shy",
+   "blink": false
+  },
+  "dealer_walk1_shy": {
+   "who": "dealer",
+   "pose": "walk1",
+   "face": "shy",
+   "blink": false
+  },
+  "police_hands_hips_happy": {
+   "who": "police",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": true
+  },
+  "police_hands_hips_happy@blink": {
+   "who": "police",
+   "pose": "hands_hips",
+   "face": "k:happy",
+   "blink": "closed"
+  },
+  "dealer_hand_mouth_awkward": {
+   "who": "dealer",
+   "pose": "hand_mouth",
+   "face": "awkward",
+   "blink": true
+  },
+  "dealer_hand_mouth_awkward@blink": {
+   "who": "dealer",
+   "pose": "hand_mouth",
+   "face": "awkward",
+   "blink": "closed"
+  },
+  "police_hands_hips_curious": {
+   "who": "police",
+   "pose": "hands_hips",
+   "face": "curious",
+   "blink": true
+  },
+  "police_hands_hips_curious@blink": {
+   "who": "police",
+   "pose": "hands_hips",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "conman_point_out_smug_L": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": true,
+   "dir": -1
+  },
+  "conman_point_out_smug_L@blink": {
+   "who": "conman",
+   "pose": "point_out",
+   "face": "smug",
+   "blink": "closed",
+   "dir": -1
+  },
+  "buyer2_hands_hips_sus_back": {
+   "who": "buyer2",
+   "pose": "hands_hips",
+   "face": "sus",
+   "blink": false,
+   "view": "back"
+  },
+  "dealer4_stand_curious": {
+   "who": "dealer4",
+   "pose": "stand",
+   "face": "curious",
+   "blink": true
+  },
+  "dealer4_stand_curious@blink": {
+   "who": "dealer4",
+   "pose": "stand",
+   "face": "curious",
+   "blink": "closed"
+  },
+  "buyer2_walk0_rage": {
+   "who": "buyer2",
+   "pose": "walk0",
+   "face": "rage",
+   "blink": false
+  },
+  "buyer2_walk1_rage": {
+   "who": "buyer2",
+   "pose": "walk1",
+   "face": "rage",
+   "blink": false
+  },
+  "police_flinch_surprised": {
+   "who": "police",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "blink": true
+  },
+  "police_flinch_surprised@blink": {
+   "who": "police",
+   "pose": "flinch",
+   "face": "k:surprised",
+   "blink": "closed"
+  },
+  "conman_walk0_terrified_L": {
+   "who": "conman",
+   "pose": "walk0",
+   "face": "terrified",
+   "blink": false,
+   "dir": -1
+  },
+  "conman_walk1_terrified_L": {
+   "who": "conman",
+   "pose": "walk1",
+   "face": "terrified",
+   "blink": false,
+   "dir": -1
+  },
+  "police_walk0_rage_L": {
+   "who": "police",
+   "pose": "walk0",
+   "face": "rage",
+   "blink": false,
+   "dir": -1
+  },
+  "police_walk1_rage_L": {
+   "who": "police",
+   "pose": "walk1",
+   "face": "rage",
+   "blink": false,
+   "dir": -1
+  },
+  "dealer4_walk0_happy_L": {
+   "who": "dealer4",
+   "pose": "walk0",
+   "face": "k:happy",
+   "blink": false,
+   "dir": -1
+  },
+  "dealer4_walk1_happy_L": {
+   "who": "dealer4",
+   "pose": "walk1",
+   "face": "k:happy",
+   "blink": false,
+   "dir": -1
+  },
+  "conman_shrug_awkward": {
+   "who": "conman",
+   "pose": "shrug",
+   "face": "awkward",
+   "blink": true
+  },
+  "conman_shrug_awkward@blink": {
+   "who": "conman",
+   "pose": "shrug",
+   "face": "awkward",
+   "blink": "closed"
+  },
+  "police_hands_hips_proud": {
+   "who": "police",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": true
+  },
+  "police_hands_hips_proud@blink": {
+   "who": "police",
+   "pose": "hands_hips",
+   "face": "proud",
+   "blink": "closed"
+  },
+  "conman_stand_pout": {
+   "who": "conman",
+   "pose": "stand",
+   "face": "pout",
+   "blink": true
+  },
+  "conman_stand_pout@blink": {
+   "who": "conman",
+   "pose": "stand",
+   "face": "pout",
+   "blink": "closed"
+  },
+  "conman_cool_smug": {
+   "who": "conman",
+   "pose": "cool",
+   "face": "smug",
+   "blink": true
+  },
+  "conman_cool_smug@blink": {
+   "who": "conman",
+   "pose": "cool",
+   "face": "smug",
+   "blink": "closed"
+  },
+  "conman_cool_troll": {
+   "who": "conman",
+   "pose": "cool",
+   "face": "troll",
+   "blink": true
+  },
+  "conman_cool_troll@blink": {
+   "who": "conman",
+   "pose": "cool",
+   "face": "troll",
+   "blink": "closed"
+  }
+ },
+ "visemes": [
+  "rest",
+  "AI",
+  "E",
+  "O",
+  "MBP",
+  "FV"
+ ]
+}
