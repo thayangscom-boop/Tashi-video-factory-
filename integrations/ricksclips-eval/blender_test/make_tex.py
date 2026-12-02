@@ -42,3 +42,33 @@ def calendar():
     for i in range(31): d.text((50 + (i % 7) * 50, 170 + (i // 7) * 66), str(i + 1), font=F(30), fill='#2a2018', anchor='mm')
     im.save('tex/calendar.png')
 rug(); letter(); engraving(); notes(); calendar(); print('tex ok')
+def facade():
+    """Haussmann-style facade across the street at dusk: stone, iron balconies, mansard roof; separate mask for lit windows."""
+    W, H = 2048, 1536; im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); em = Image.new('RGB', (W, H), 'black'); d = ImageDraw.Draw(im); e = ImageDraw.Draw(em); random.seed(11)
+    roof = 330; d.polygon([(0, roof), (60, 120), (W - 60, 120), (W, roof)], fill='#3a4450')
+    for x in range(140, W - 100, 260):
+        d.rectangle([x, 170, x + 110, 300], fill='#c9bc9e'); d.rectangle([x + 22, 196, x + 88, 296], fill='#1a2028')
+        if random.random() < 0.5: e.rectangle([x + 22, 196, x + 88, 296], fill='#ffb060'); d.rectangle([x + 22, 196, x + 88, 296], fill='#e8a050')
+    for x in range(200, W, 520): d.rectangle([x, 40, x + 90, 160], fill='#8a6a52'); [d.rectangle([x + 8 + k * 22, 18, x + 22 + k * 22, 40], fill='#b06a3a') for k in range(4)]
+    d.rectangle([0, roof, W, H], fill='#d6c9ab')
+    for i in range(6000): x, y = random.randrange(W), random.randrange(roof, H); d.point((x, y), fill=(150, 130, 100, 255))
+    rows = 5; rh = (H - roof - 260) / rows
+    for r in range(rows + 1): d.rectangle([0, roof + r * rh - 6, W, roof + r * rh + 4], fill='#b8aa8a')
+    for r in range(rows):
+        for c in range(8):
+            x = 70 + c * 250; y = roof + r * rh + rh * 0.16; ww, hh = 120, rh * 0.68
+            d.rectangle([x - 14, y - 16, x + ww + 14, y + hh + 6], fill='#c4b696'); lit = random.random() < 0.38
+            col = '#f0a858' if lit else '#1c242c'; d.rectangle([x, y, x + ww, y + hh], fill=col)
+            if lit: e.rectangle([x, y, x + ww, y + hh], fill='#ffa850'); d.rectangle([x + 6, y + 6, x + ww - 6, y + hh * 0.5], fill='#f6c070')
+            d.rectangle([x + ww / 2 - 3, y, x + ww / 2 + 3, y + hh], fill='#e8e0cc'); d.rectangle([x, y + hh * 0.45, x + ww, y + hh * 0.45 + 5], fill='#e8e0cc')
+            for sx in (x - 46, x + ww + 6): d.rectangle([sx, y, sx + 40, y + hh], fill=['#5e6e66', '#6a6458'][c % 2])
+            if r in (1, 4) or random.random() < 0.3:
+                by = y + hh; d.rectangle([x - 20, by - 34, x + ww + 20, by], outline='#141816', width=4)
+                for k in range(10): bx = x - 20 + k * (ww + 40) / 9; d.line([(bx, by - 34), (bx, by)], fill='#141816', width=3)
+    y0 = H - 260; d.rectangle([0, y0, W, H], fill='#b2a486')
+    for c in range(0, 8, 2):
+        x = 60 + c * 250; kind = c // 2
+        if kind in (0, 2): d.rectangle([x, y0 + 40, x + 360, H - 10], fill=['#5a1e22', '#1e3a34'][kind // 2]); d.rectangle([x + 20, y0 + 90, x + 340, H - 40], fill='#f0b060'); e.rectangle([x + 20, y0 + 90, x + 340, H - 40], fill='#ff9a40'); d.text((x + 180, y0 + 64), ['CAFÉ', 'TABAC'][kind // 2], font=F(40), fill='#f2e2b0', anchor='mm')
+        else: d.rectangle([x + 120, y0 + 50, x + 240, H], fill='#22303e')
+    im.save('tex/facade.png'); em.save('tex/facade_emit.png')
+facade(); print('facade ok')
