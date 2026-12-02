@@ -5,10 +5,10 @@ import json, sys, numpy as np, soundfile as sf, pyloudnorm as pyln
 from scipy.signal import butter, sosfilt, sosfiltfilt, lfilter, resample_poly
 from scipy.ndimage import minimum_filter1d
 SR = 48000
-rng = np.random.default_rng(1925)
+rng = np.random.default_rng(897)
 info = json.load(open(sys.argv[1])); shots = info['shots']
 wj = json.load(open('voice/words.json')); words = wj['words']
-DUR = words[-1]['e'] + 1.3; N = int(SR * DUR)
+DUR = words[-1]['e'] + 2.25; N = int(SR * DUR)
 def cue(w, n=0, line=None, off=0.0):
     hits = [x for x in words if x['w'].lower() == w.lower() and (line is None or x['line'] == line)]; return hits[n]['s'] + off
 def sos(kind, f, order=2): return butter(order, f, kind, fs=SR, output='sos')
@@ -115,7 +115,7 @@ def pl(m, dur=0.45):
 # five sections so three minutes never loop the same four bars: sneaky (A minor), crisis (D minor, lower), building (C major, brighter),
 # cholera returns (sparse), resolved (C major, fuller)
 def lstart(line): return next(w['s'] for w in words if w['line'] == line)
-SECT = [(0, 'A'), (lstart('l07'), 'C'), (lstart('l11'), 'B'), (lstart('l13'), 'A'), (lstart('l15'), 'E')]
+SECT = [(0, 'A'), (lstart('l06'), 'B'), (lstart('l11'), 'D'), (lstart('l14'), 'C'), (lstart('l17'), 'E')]
 PROG = {'A': [(57, [57, 60, 64]), (53, [53, 57, 60]), (55, [55, 59, 62]), (52, [52, 56, 59])], 'B': [(50, [50, 53, 57]), (46, [46, 50, 53]), (48, [48, 52, 55]), (45, [45, 49, 52])],
         'C': [(48, [48, 52, 55]), (55, [55, 59, 62]), (57, [57, 60, 64]), (53, [53, 57, 60])], 'D': [(57, [57, 60, 64]), (57, [57, 60, 64]), (53, [53, 57, 60]), (52, [52, 56, 59])], 'E': [(48, [48, 52, 55]), (53, [53, 57, 60]), (55, [55, 59, 62]), (48, [48, 52, 55])]}
 MEL = {'A': [0, 2, 1, 2, 0, 1, 2, 1], 'B': [0, 1, 2, 1, 0, 0, 2, 1], 'C': [0, 1, 2, 1, 2, 1, 0, 2], 'D': [0, None, 2, None, 1, None, 2, None], 'E': [0, 2, 1, 2, 2, 1, 0, 1]}
@@ -162,33 +162,27 @@ fx = np.zeros(N)
 for s in shots[1:]: place(fx, whoosh(0.4), s["t0"] - 0.2, 0.09)
 for s in shots:
     d = s['t1'] - s['t0'] + 0.3; p = s['place']
-    if p == 'TOWER': place(fx, murmur(d), s['t0'] - 0.15, 0.03)
-    if p == 'SALON':
-        for k in range(int(d / 0.9)): place(fx, tick(), s['t0'] + 0.2 + k * 0.9, 0.05)
-    if p == 'STATION':
-        place(fx, hiss(min(d, 2.5)), s['t0'], 0.07)
-        for k in range(int(d / 0.55)): place(fx, chuff(), s['t0'] + 0.2 + k * 0.55, 0.14)
-for k in range(5): place(fx, chirp(), 4.6 + k * 0.9, 0.035)
-place(fx, clink(), cue('scrap', 0, 'l01') + 0.1, 0.12); place(fx, ping(), cue('scrap', 0, 'l01') + 0.3, 0.1)
-place(fx, impact(1.0, 50), cue('And', 0, 'l01'), 0.26)
-place(fx, scratch(0.5), cue('newspaper', 0, 'l02'), 0.1); place(fx, scratch(0.4), cue('page', 0, 'l03'), 0.12)
-place(fx, ping(), cue('business', 0, 'l03'), 0.16)
-for k in range(7): place(fx, key(), cue('prints', 0, 'l04') + k * 0.11, 0.14)
-place(fx, stamp(), cue('letterhead', 0, 'l04') + 0.35, 0.34)
-place(fx, murmur(1.6), cue('seven', 0, 'l05'), 0.07); place(fx, ping(), cue('highest', 0, 'l05') + 0.2, 0.14)
-place(fx, engine(3.6), cue('He', 0, 'l07') - 0.4, 0.1); place(fx, horn(0.5), cue('tower', 0, 'l07') - 0.3, 0.08)
-place(fx, impact(1.0, 48), cue('inspection', 0, 'l07'), 0.2)
-place(fx, cheer(1.2), cue('wins', 0, 'l08'), 0.06); place(fx, ping(), cue('wins', 0, 'l08') + 0.1, 0.1)
-place(fx, clink(), cue('slips', 0, 'l09'), 0.14); place(fx, ping(), cue('bribe', 0, 'l09') + 0.1, 0.16)
-for k in range(6): place(fx, footfall(), cue('He', 0, 'l10') + k * 0.2, 0.16)
-place(fx, whistle(1.2), cue('Vienna', 0, 'l10') - 0.5, 0.12)
-for k in range(4): place(fx, tick(), cue('waits', 0, 'l11') + k * 0.5, 0.16)
-place(fx, crickets(1.4), cue('Nothing', 0, 'l11'), 0.05)
-for k in range(8): place(fx, footfall(), cue('goes', 0, 'l14') + k * 0.17, 0.16)
-place(fx, whistle(0.7), cue('police', 0, 'l14') + 0.3, 0.14)
-for k in range(10): place(fx, footfall(), cue('run', 0, 'l14') - 0.5 + k * 0.13, 0.2)
-place(fx, bell(98, 3.0), cue('The', 0, 'l15'), 0.12)
-place(fx, ping(), cue('ask', 0, 'l16') + 0.2, 0.14)
+    if p == 'BASILICA': place(fx, murmur(d), s['t0'] - 0.15, 0.018)
+    if p in ('CRYPT', 'CELL'):
+        for k in range(int(d / 0.9)): place(fx, drip(), s['t0'] + 0.3 + k * 0.9, 0.07)
+    if p == 'RIVER': place(fx, waves(d), s['t0'] - 0.15, 0.07); place(fx, hiss(min(d, 2.0)), s['t0'], 0.02)
+place(fx, scratch(1.2), 0.1, 0.16); place(fx, thud(), cue('trial', 0, 'l01') + 0.1, 0.25)
+place(fx, impact(1.0, 50), cue('dead', 0, 'l03'), 0.22)
+place(fx, scratch(1.4), cue('So', 0, 'l04'), 0.16); place(fx, thud(), cue('throne', 0, 'l04'), 0.25)
+for k in range(5): place(fx, chirp(), cue("He's", 0, 'l04b') + k * 0.18, 0.02)
+place(fx, ping(), cue('next', 0, 'l05'), 0.1)
+place(fx, impact(0.8, 55), cue('shouts', 0, 'l06'), 0.22); place(fx, stamp(), cue('You', 0, 'l07'), 0.2)
+place(fx, crickets(1.6), cue('answer', 0, 'l08'), 0.06)
+place(fx, stamp(), cue('Guilty', 0, 'l10'), 0.45); place(fx, bell(73, 3.0), cue('Guilty', 0, 'l10') + 0.05, 0.18)
+place(fx, crack(), cue('three', 0, 'l11') + 0.3, 0.16)
+place(fx, splash(), cue('river', 0, 'l12') + 0.1, 0.35)
+place(fx, scratch(0.8), cue('Cancelled', 0, 'l13'), 0.14); place(fx, stamp(), cue('Cancelled', 0, 'l13') + 0.4, 0.3)
+place(fx, murmur(2.2), cue('Rome', 0, 'l14'), 0.08); place(fx, splash(), cue('pulled', 0, 'l15'), 0.18)
+place(fx, bell(147, 2.5), cue('miracles', 0, 'l15'), 0.12)
+for k in range(10): place(fx, footfall(), cue('Within', 0, 'l16') + k * 0.16, 0.2)
+place(fx, murmur(2.0), cue('Within', 0, 'l16'), 0.1); place(fx, clank(), cue('prison', 0, 'l16') + 0.1, 0.3); place(fx, thud(), cue('strangled', 0, 'l16') + 0.2, 0.2)
+place(fx, bell(98, 3.5), cue('burial', 0, 'l17'), 0.16); place(fx, impact(1.2, 45), cue('Forever', 0, 'l17'), 0.3)
+place(fx, scratch(1.0), cue('write', 0, 'l18'), 0.14); place(fx, ping(), cue('down', 0, 'l18') + 0.2, 0.14)
 air = sosfilt(sos('bandpass', [120, 900]), noise(N)) * 0.012 * (1 + 0.3 * np.sin(np.arange(N) / SR * 0.7))
 
 venv = np.convolve(np.abs(vbus), np.ones(4800) / 4800, 'same'); duck = 1 - 0.5 * np.clip(venv / (venv.max() * 0.25), 0, 1)

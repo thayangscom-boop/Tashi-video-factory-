@@ -4,7 +4,7 @@ a deacon answered for him; guilty; the three blessing fingers cut off; body thro
 was imprisoned and strangled the same year; later synods annulled it, reburied the body and banned trials of the dead."""
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-FPS, W, H, TAIL = 30, 720, 1280, 1.0
+FPS, W, H, TAIL = 30, 720, 1280, 2.2
 CAST = {'pope': 1.82, 'dead': 1.66, 'deadplain': 1.66, 'deacon': 1.6, 'bishop1': 1.76, 'bishop2': 1.8, 'bishop3': 1.84, 'digger1': 1.86, 'digger2': 1.74,
         'crowd1': 1.78, 'crowd2': 1.62, 'crowd3': 1.25, 'fisher': 1.76}
 SPEAKERS = {'l07': 'pope'}
