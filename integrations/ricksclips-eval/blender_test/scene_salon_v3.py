@@ -76,7 +76,7 @@ M = dict(floor=pbr('floor', 'herringbone_parquet', 1.4, bright=0.75), oak=pbr('o
     iron=plain('iron', '#1a1a1e', 0.4, 0.8, 0.05, 80), paper=plain('paper', '#e9e0c8', 0.85), leather=pbr('leather', 'brown_leather', 0.5), velvet=pbr('velvet', 'velour_velvet', 0.4, '#a01c2a', 1.0, 0.8), white=plain('white', '#ece8dc', 0.5),
     green=plain('greenglass', '#1f6a40', 0.15), ivory=plain('ivory', '#e8e2d0', 0.3), black=plain('black', '#101014', 0.3), ink=plain('ink', '#141a3a', 0.1), blue=plain('globe', '#3a6a8a', 0.35, 0, 0.3, 8), cloth=plain('cloth', '#6a7a5a', 0.9, 0, 0.3, 120),
     rug=image('rug', HERE + '/tex/rug.png', 0.95), letter=image('letter', HERE + '/tex/letter.png', 0.8), engr=image('engr', HERE + '/tex/engraving.png', 0.7), note=image('note', HERE + '/tex/note.png', 0.7), cal=image('cal', HERE + '/tex/calendar.png', 0.8),
-    shade=glow('shade', '#2f9a5a', 2.2), redglass=glow('redglass', '#b01a14', 1.6), redlamp=glow('redlamp', '#a8160f', 1.3), bulb=glow('bulb', '#ffcf8a', 30), night=glow('night', '#27407a', 0.9), ember=glow('ember', '#ff7a2a', 6))
+    shade=glow('shade', '#2f9a5a', 2.2), redglass=glow('redglass', '#ff6a24', 0.9), redlamp=glow('redlamp', '#ff6420', 0.8), bulb=glow('bulb', '#ffa050', 30), night=glow('night', '#27407a', 0.9), ember=glow('ember', '#ff7a2a', 6))
 BOOK = [plain('book%d' % i, c, 0.6) for i, c in enumerate(['#6a1e22', '#1e3a5a', '#2e4a2a', '#7a5a22', '#3a2a4a', '#5a3a22', '#8a7a5a', '#22404a'])]
 # ---------- geometry helpers ----------
 def add(o, m=None, smooth=False):
@@ -149,7 +149,7 @@ box('desk_modesty', (0.95, 0.03, 0.5), (DX, DY + 0.38, 0.5), M['walnut'], 0.008)
 LX, LY = DX - 0.62, DY + 0.05
 cyl('lamp_base', 0.11, 0.025, (LX, LY, 0.82), M['brass'], bevel=0.006); cyl('lamp_stem', 0.012, 0.3, (LX, LY, 0.97), M['brass']); sh = cyl('lamp_shade', 0.07, 0.26, (LX + 0.02, LY, 1.14), M['shade'], (R(90), 0, R(90))); sh.scale = (1, 0.75, 1)
 sph('lamp_bulb', 0.025, (LX + 0.02, LY, 1.09), M['bulb'])
-bpy.ops.object.light_add(type='POINT', location=(LX + 0.05, LY - 0.05, 1.05)); L = bpy.context.object; L.data.energy = 200; L.data.color = (1.0, 0.72, 0.42); L.data.shadow_soft_size = 0.05
+bpy.ops.object.light_add(type='POINT', location=(LX + 0.05, LY - 0.05, 1.05)); L = bpy.context.object; L.data.energy = 200; L.data.color = (1.0, 0.45, 0.2); L.data.shadow_soft_size = 0.05
 # typewriter
 TX, TY = DX + 0.52, DY + 0.05
 box('tw_body', (0.36, 0.34, 0.09), (TX, TY, 0.855), M['black'], 0.02); box('tw_back', (0.34, 0.14, 0.11), (TX, TY + 0.12, 0.93), M['black'], 0.02); cyl('tw_platen', 0.028, 0.44, (TX, TY + 0.12, 1.0), M['iron'], (0, R(90), 0)); 
@@ -194,7 +194,7 @@ imp('ornate_mirror_01', (X0 + 0.04, 0.0, 1.9), R(90))
 # brass wall sconces with warm bulbs: pools of light on the wall
 for x in (-0.6, 0.78):
     box('sconce_plate', (0.1, 0.03, 0.18), (x, Y1 - 0.02, 2.05), M['brass'], 0.01); cyl('sconce_arm', 0.012, 0.16, (x, Y1 - 0.1, 2.0), M['brass'], (R(90), 0, 0)); cyl('sconce_shade', 0.07, 0.12, (x, Y1 - 0.18, 2.06), M['redglass'], r2=0.04)
-    sph('sconce_bulb', 0.025, (x, Y1 - 0.18, 2.03), M['bulb']); bpy.ops.object.light_add(type='POINT', location=(x, Y1 - 0.2, 2.0)); l = bpy.context.object; l.data.energy = 110; l.data.color = (1.0, 0.26, 0.14); l.data.shadow_soft_size = 0.04
+    sph('sconce_bulb', 0.025, (x, Y1 - 0.18, 2.03), M['bulb']); bpy.ops.object.light_add(type='POINT', location=(x, Y1 - 0.2, 2.0)); l = bpy.context.object; l.data.energy = 110; l.data.color = (1.0, 0.4, 0.18); l.data.shadow_soft_size = 0.04
 # ---------- the character: a flat card lit by the scene ----------
 def card(key, x, y, height_m, px=1072.34, face=None):
     mpp = height_m / px; w, h = 800 * mpp, 1500 * mpp; m = image('card_' + key, f'{HERE}/cards/{key}.png', 1.0, 0.1, True)
@@ -204,7 +204,7 @@ ch = card('conman_write_sneaky', DX - 0.02, DY + 0.62, 1.8)
 bpy.ops.object.light_add(type='SUN', location=(5, 0, 5)); sun = bpy.context.object; sun.data.energy = 6; sun.data.color = (0.55, 0.68, 1.0); sun.data.angle = R(2.0); sun.rotation_euler = Euler((R(-58), 0, R(28)), 'XYZ')
 bpy.ops.object.light_add(type='AREA', location=((WX0 + WX1) / 2, Y1 + 0.6, 1.9), rotation=(R(-90), 0, 0)); ar = bpy.context.object; ar.data.shape = 'RECTANGLE'; ar.data.size = 1.6; ar.data.size_y = 2.1; ar.data.energy = 140; ar.data.color = (0.5, 0.65, 1.0)
 bpy.ops.object.light_add(type='AREA', location=(-0.5, -3.0, 2.4), rotation=(R(62), 0, 0)); fa = bpy.context.object; fa.data.size = 3; fa.data.energy = 8; fa.data.color = (1.0, 0.8, 0.6)
-bpy.ops.object.light_add(type='POINT', location=(-0.2, 0.2, 2.6)); pl = bpy.context.object; pl.data.energy = 8; pl.data.color = (1.0, 0.75, 0.5); pl.data.shadow_soft_size = 0.2
+bpy.ops.object.light_add(type='POINT', location=(-0.2, 0.2, 2.6)); pl = bpy.context.object; pl.data.energy = 8; pl.data.color = (1.0, 0.5, 0.25); pl.data.shadow_soft_size = 0.2
 # haze so the window light reads as a shaft
 bpy.ops.mesh.primitive_cube_add(size=1, location=(0, -0.4, H / 2)); vol = bpy.context.object; vol.scale = (5.9, 5.9, H - 0.05); vol.name = 'haze'
 vm = bpy.data.materials.new('haze'); 
@@ -217,13 +217,13 @@ except Exception: pass
 bg = w.node_tree.nodes.get('Background'); env = w.node_tree.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(HERE + '/assets/hdr/evening_road_01_puresky.hdr'); bg.inputs[1].default_value = 0.35
 mixc = w.node_tree.nodes.new('ShaderNodeMixRGB'); mixc.blend_type = 'MULTIPLY'; mixc.inputs['Fac'].default_value = 1.0; mixc.inputs['Color2'].default_value = (0.35, 0.5, 1.0, 1); w.node_tree.links.new(env.outputs['Color'], mixc.inputs['Color1']); w.node_tree.links.new(mixc.outputs[0], bg.inputs[0])
 # warm red accent lights
-bpy.ops.object.light_add(type='AREA', location=(-1.6, -0.3, 1.7)); k = bpy.context.object; k.data.size = 0.9; k.data.energy = 50; k.data.color = (1.0, 0.28, 0.15)
+bpy.ops.object.light_add(type='AREA', location=(-1.6, -0.3, 1.7)); k = bpy.context.object; k.data.size = 0.9; k.data.energy = 50; k.data.color = (1.0, 0.42, 0.2)
 d_ = Vector((DX, DY + 0.6, 1.4)) - k.location; k.rotation_euler = d_.to_track_quat('-Z', 'Y').to_euler()
-bpy.ops.object.light_add(type='POINT', location=(DX + 0.1, DY + 1.25, 1.55)); g_ = bpy.context.object; g_.data.energy = 40; g_.data.color = (1.0, 0.3, 0.16); g_.data.shadow_soft_size = 0.3
+bpy.ops.object.light_add(type='POINT', location=(DX + 0.1, DY + 1.25, 1.55)); g_ = bpy.context.object; g_.data.energy = 40; g_.data.color = (1.0, 0.4, 0.18); g_.data.shadow_soft_size = 0.3
 # a red-shaded table lamp beside the grandfather clock
 box('side_table', (0.45, 0.45, 0.04), (2.0, Y1 - 0.4, 0.68), M['walnut'], 0.01); cyl('side_leg', 0.03, 0.66, (2.0, Y1 - 0.4, 0.33), M['walnut'])
 cyl('rlamp_base', 0.07, 0.03, (2.0, Y1 - 0.4, 0.715), M['brass']); cyl('rlamp_stem', 0.012, 0.32, (2.0, Y1 - 0.4, 0.88), M['brass']); cyl('rlamp_shade', 0.17, 0.2, (2.0, Y1 - 0.4, 1.1), M['redlamp'], r2=0.09)
-bpy.ops.object.light_add(type='POINT', location=(2.0, Y1 - 0.4, 1.05)); rl = bpy.context.object; rl.data.energy = 110; rl.data.color = (1.0, 0.22, 0.12); rl.data.shadow_soft_size = 0.1
+bpy.ops.object.light_add(type='POINT', location=(2.0, Y1 - 0.4, 1.05)); rl = bpy.context.object; rl.data.energy = 120; rl.data.color = (1.0, 0.38, 0.16); rl.data.shadow_soft_size = 0.1
 # ---------- camera ----------
 bpy.ops.object.camera_add(location=(-1.75, -0.95, 1.5)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 24; cam.data.sensor_fit = 'VERTICAL'; cam.data.sensor_height = 36
 tgt = Vector((0.55, 2.0, 1.45)); d = tgt - cam.location; cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
