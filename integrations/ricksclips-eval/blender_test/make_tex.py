@@ -1,5 +1,5 @@
 """Original prop artwork for the Blender test scene (PIL)."""
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math, random
 F = lambda px, f='/usr/share/fonts/opentype/inter/Inter-Bold.otf': ImageFont.truetype(f, px)
 def rug():
@@ -72,3 +72,18 @@ def facade():
         else: d.rectangle([x + 120, y0 + 50, x + 240, H], fill='#22303e')
     im.save('tex/facade.png'); em.save('tex/facade_emit.png')
 facade(); print('facade ok')
+def ceiling_panel():
+    """Coffer panel: warm cream plaster, gilt border, raised rosette and corner leaves (with a matching height map for bump)."""
+    W = 1024; im = Image.new('RGB', (W, W), '#e9dcc0'); hm = Image.new('L', (W, W), 90); d = ImageDraw.Draw(im); h = ImageDraw.Draw(hm); random.seed(5)
+    for i in range(9000): x, y = random.randrange(W), random.randrange(W); d.point((x, y), fill=(214, 200, 172))
+    for m, c, hv in [(18, '#b88a3a', 200), (40, '#e9dcc0', 120), (64, '#c99a48', 190), (78, '#efe4cc', 70)]: d.rectangle([m, m, W - m, W - m], outline=c, width=14); h.rectangle([m, m, W - m, W - m], outline=hv, width=14)
+    cx = W // 2
+    for r, c, hv in [(230, '#c99a48', 170), (210, '#efe4cc', 140), (150, '#d4b070', 200), (120, '#efe4cc', 160), (60, '#c99a48', 230)]: d.ellipse([cx - r, cx - r, cx + r, cx + r], fill=c); h.ellipse([cx - r, cx - r, cx + r, cx + r], fill=hv)
+    for k in range(16):
+        t = k * math.pi / 8; x, y = cx + math.cos(t) * 180, cx + math.sin(t) * 180
+        d.ellipse([x - 26, y - 26, x + 26, y + 26], fill='#c99a48'); h.ellipse([x - 26, y - 26, x + 26, y + 26], fill=220)
+    for (x, y) in [(150, 150), (W - 150, 150), (150, W - 150), (W - 150, W - 150)]:
+        for k in range(4):
+            t = k * math.pi / 2 + math.pi / 4; d.ellipse([x + math.cos(t) * 30 - 22, y + math.sin(t) * 30 - 22, x + math.cos(t) * 30 + 22, y + math.sin(t) * 30 + 22], fill='#c99a48'); h.ellipse([x + math.cos(t) * 30 - 22, y + math.sin(t) * 30 - 22, x + math.cos(t) * 30 + 22, y + math.sin(t) * 30 + 22], fill=210)
+    im.save('tex/ceiling_panel.png'); hm.filter(ImageFilter.GaussianBlur(4)).save('tex/ceiling_panel_h.png')
+ceiling_panel(); print('ceiling ok')
