@@ -78,12 +78,16 @@ def panelmat():
     m, nt, b = mat('cpanel'); t = nt.nodes.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(HERE + '/tex/ceiling_panel.png'); nt.links.new(t.outputs['Color'], b.inputs['Base Color'])
     hh = nt.nodes.new('ShaderNodeTexImage'); hh.image = bpy.data.images.load(HERE + '/tex/ceiling_panel_h.png'); hh.image.colorspace_settings.name = 'Non-Color'; bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.6; bp.inputs['Distance'].default_value = 0.02
     nt.links.new(hh.outputs['Color'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], b.inputs['Normal']); b.inputs['Roughness'].default_value = 0.55; b.inputs['Metallic'].default_value = 0.15; return m
-M = dict(cpanel=panelmat(), floor=pbr('floor', 'herringbone_parquet', 1.4, bright=0.75), oak=pbr('oak', 'black_walnut_veneer_01', 0.8, '#8a5430', 0.7), walnut=pbr('walnut', 'black_walnut_veneer_01', 0.8, '#4e2c16', 0.45), pine=wood('pine', '#7a5630', '#a87a48', 0.55),
+def paintmat():
+    m, nt, b = mat('paint'); t = nt.nodes.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(HERE + '/tex/painting.png'); nt.links.new(t.outputs['Color'], b.inputs['Base Color'])
+    hh = nt.nodes.new('ShaderNodeTexImage'); hh.image = bpy.data.images.load(HERE + '/tex/painting_h.png'); hh.image.colorspace_settings.name = 'Non-Color'; bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.35; bp.inputs['Distance'].default_value = 0.004
+    nt.links.new(hh.outputs['Color'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], b.inputs['Normal']); b.inputs['Roughness'].default_value = 0.55; b.inputs['Coat Weight'].default_value = 0.12; b.inputs['Coat Roughness'].default_value = 0.2; return m
+M = dict(paint=paintmat(), cpanel=panelmat(), floor=pbr('floor', 'herringbone_parquet', 1.4, bright=0.75), oak=pbr('oak', 'black_walnut_veneer_01', 0.8, '#8a5430', 0.7), walnut=pbr('walnut', 'black_walnut_veneer_01', 0.8, '#4e2c16', 0.45), pine=wood('pine', '#7a5630', '#a87a48', 0.55),
     wall=pbr('wall', 'quatrefoil_jacquard_fabric', 0.5, '#7fd6c2', 1.0, 1.4), panel=pbr('panel', 'dark_paneled_wood', 0.9, bright=0.8), plaster=pbr('plaster', 'white_plaster_02', 3.0, '#fff4dc', 1.0, 0.5), brass=plain('brass', '#c9a040', 0.25, 1.0),
     iron=plain('iron', '#1a1a1e', 0.4, 0.8, 0.05, 80), paper=plain('paper', '#e9e0c8', 0.85), leather=pbr('leather', 'brown_leather', 0.5), velvet=pbr('velvet', 'velour_velvet', 0.4, '#a01c2a', 1.0, 0.8), white=plain('white', '#ece8dc', 0.5),
     green=plain('greenglass', '#1f6a40', 0.15), ivory=plain('ivory', '#e8e2d0', 0.3), black=plain('black', '#101014', 0.3), ink=plain('ink', '#141a3a', 0.1), blue=plain('globe', '#3a6a8a', 0.35, 0, 0.3, 8), cloth=plain('cloth', '#6a7a5a', 0.9, 0, 0.3, 120),
     rug=image('rug', HERE + '/tex/rug.png', 0.95), letter=image('letter', HERE + '/tex/letter.png', 0.8), engr=image('engr', HERE + '/tex/engraving.png', 0.7), note=image('note', HERE + '/tex/note.png', 0.7), cal=image('cal', HERE + '/tex/calendar.png', 0.8),
-    shade=glow('shade', '#2f9a5a', 2.2), redglass=glow('redglass', '#ff6a24', 0.9), redlamp=glow('redlamp', '#ff6420', 0.8), bulb=glow('bulb', '#ffa050', 30), night=glow('night', '#27407a', 0.9), ember=glow('ember', '#ff7a2a', 6))
+    shade=glow('shade', '#2f9a5a', 1.2), redglass=glow('redglass', '#ff6a24', 0.9), redlamp=glow('redlamp', '#ff6420', 0.8), bulb=glow('bulb', '#ffa050', 30), night=glow('night', '#27407a', 0.9), ember=glow('ember', '#ff7a2a', 6))
 BOOK = [plain('book%d' % i, c, 0.6) for i, c in enumerate(['#6a1e22', '#1e3a5a', '#2e4a2a', '#7a5a22', '#3a2a4a', '#5a3a22', '#8a7a5a', '#22404a'])]
 # ---------- geometry helpers ----------
 def add(o, m=None, smooth=False):
@@ -170,7 +174,7 @@ box('desk_modesty', (0.95, 0.03, 0.5), (DX, DY + 0.38, 0.5), M['walnut'], 0.008)
 LX, LY = DX - 0.62, DY + 0.05
 cyl('lamp_base', 0.11, 0.025, (LX, LY, 0.82), M['brass'], bevel=0.006); cyl('lamp_stem', 0.012, 0.3, (LX, LY, 0.97), M['brass']); sh = cyl('lamp_shade', 0.07, 0.26, (LX + 0.02, LY, 1.14), M['shade'], (R(90), 0, R(90))); sh.scale = (1, 0.75, 1)
 sph('lamp_bulb', 0.025, (LX + 0.02, LY, 1.09), M['bulb'])
-bpy.ops.object.light_add(type='POINT', location=(LX + 0.05, LY - 0.05, 1.05)); L = bpy.context.object; L.data.energy = 200; L.data.color = (1.0, 0.45, 0.2); L.data.shadow_soft_size = 0.05
+bpy.ops.object.light_add(type='POINT', location=(LX + 0.05, LY - 0.05, 1.05)); L = bpy.context.object; L.data.energy = 70; L.data.color = (1.0, 0.45, 0.2); L.data.shadow_soft_size = 0.05
 # typewriter
 TX, TY = DX + 0.52, DY + 0.05
 box('tw_body', (0.36, 0.34, 0.09), (TX, TY, 0.855), M['black'], 0.02); box('tw_back', (0.34, 0.14, 0.11), (TX, TY + 0.12, 0.93), M['black'], 0.02); cyl('tw_platen', 0.028, 0.44, (TX, TY + 0.12, 1.0), M['iron'], (0, R(90), 0)); 
@@ -192,7 +196,7 @@ def chair(x, y, rz):
 # ---------- back wall: bookshelf, framed engraving, calendar, clock ----------
 BX = -1.95
 EX = 0.1
-fr = imp('fancy_picture_frame_01', (EX, Y1 - 0.03, 2.0), R(180), 1.95); fr.rotation_euler = (0, R(90), 0); plane('engraving', 0.66, 0.9, (EX, Y1 - 0.075, 2.0), M['engr'], (R(90), 0, 0))
+fr = imp('fancy_picture_frame_01', (EX, Y1 - 0.03, 2.0), R(180), 1.95); fr.rotation_euler = (0, R(90), 0); plane('painting', 0.66, 0.88, (EX, Y1 - 0.075, 2.0), M['paint'], (R(90), 0, 0))
 plane('calendar', 0.3, 0.39, (EX - 0.72, Y1 - 0.045, 1.7), M['cal'], (R(90), 0, 0))
 # ---------- right side: globe, side table, suitcase; left: coat stand, radiator, basket ----------
 for k in range(9): box('radiator', (0.12, 0.06, 0.6), (WX0 + 0.15 + k * 0.14, Y1 - 0.14, 0.4), M['iron'], 0.02)
@@ -254,7 +258,7 @@ except Exception: pass
 bg = w.node_tree.nodes.get('Background'); env = w.node_tree.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(HERE + '/assets/hdr/evening_road_01_puresky.hdr'); mpw = w.node_tree.nodes.new('ShaderNodeMapping'); tcw = w.node_tree.nodes.new('ShaderNodeTexCoord'); w.node_tree.links.new(tcw.outputs['Generated'], mpw.inputs['Vector']); w.node_tree.links.new(mpw.outputs[0], env.inputs['Vector']); mpw.inputs['Rotation'].default_value[2] = 0; bg.inputs[1].default_value = 0.35
 mixc = w.node_tree.nodes.new('ShaderNodeMixRGB'); mixc.blend_type = 'MULTIPLY'; mixc.inputs['Fac'].default_value = 1.0; mixc.inputs['Color2'].default_value = (0.35, 0.5, 1.0, 1); w.node_tree.links.new(env.outputs['Color'], mixc.inputs['Color1']); w.node_tree.links.new(mixc.outputs[0], bg.inputs[0])
 # warm red accent lights
-bpy.ops.object.light_add(type='AREA', location=(-1.6, -0.3, 1.7)); k = bpy.context.object; k.data.size = 0.9; k.data.energy = 50; k.data.color = (1.0, 0.42, 0.2)
+bpy.ops.object.light_add(type='AREA', location=(-1.6, -0.3, 1.7)); k = bpy.context.object; k.data.size = 0.9; k.data.energy = 32; k.data.color = (1.0, 0.42, 0.2)
 d_ = Vector((DX, DY + 0.6, 1.4)) - k.location; k.rotation_euler = d_.to_track_quat('-Z', 'Y').to_euler()
 bpy.ops.object.light_add(type='POINT', location=(DX + 0.1, DY + 1.25, 1.55)); g_ = bpy.context.object; g_.data.energy = 40; g_.data.color = (1.0, 0.4, 0.18); g_.data.shadow_soft_size = 0.3
 # a red-shaded table lamp beside the grandfather clock

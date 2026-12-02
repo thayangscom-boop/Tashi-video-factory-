@@ -87,3 +87,74 @@ def ceiling_panel():
             t = k * math.pi / 2 + math.pi / 4; d.ellipse([x + math.cos(t) * 30 - 22, y + math.sin(t) * 30 - 22, x + math.cos(t) * 30 + 22, y + math.sin(t) * 30 + 22], fill='#c99a48'); h.ellipse([x + math.cos(t) * 30 - 22, y + math.sin(t) * 30 - 22, x + math.cos(t) * 30 + 22, y + math.sin(t) * 30 + 22], fill=210)
     im.save('tex/ceiling_panel.png'); hm.filter(ImageFilter.GaussianBlur(4)).save('tex/ceiling_panel_h.png')
 ceiling_panel(); print('ceiling ok')
+def painting():
+    """Original oil painting: the iron tower at sunset over Paris rooftops and the Seine. Real proportions
+    (platforms at 19 %, 38 % and 92 % of the height), open lattice, the big arch; painted strokes on canvas (+ height map)."""
+    import numpy as np
+    W, H = 900, 1200; random.seed(21); hz = int(H * 0.72)
+    sky = np.zeros((H, W, 3), np.float32); stops = [(0, (40, 56, 104)), (0.3, (98, 92, 146)), (0.52, (214, 130, 104)), (0.7, (248, 186, 118)), (1.0, (252, 214, 150))]
+    for y in range(hz):
+        t = y / hz
+        for i in range(len(stops) - 1):
+            if t <= stops[i + 1][0]: u = (t - stops[i][0]) / (stops[i + 1][0] - stops[i][0]); sky[y] = [stops[i][1][k] + (stops[i + 1][1][k] - stops[i][1][k]) * u for k in range(3)]; break
+    base = Image.fromarray(sky.astype(np.uint8))
+    gl = Image.new('L', (W, H), 0); ImageDraw.Draw(gl).ellipse([W * 0.7 - 200, hz - 240, W * 0.7 + 200, hz + 120], fill=255); gl = gl.filter(ImageFilter.GaussianBlur(100))
+    base = Image.composite(Image.new('RGB', (W, H), (255, 222, 160)), base, gl.point(lambda v: v * 0.85))
+    cl = Image.new('L', (W, H), 0); c2 = ImageDraw.Draw(cl)
+    for _ in range(30): x, y = random.randrange(-150, W), random.randrange(40, int(H * 0.5)); c2.ellipse([x, y, x + random.randint(140, 360), y + random.randint(20, 50)], fill=random.randint(120, 230))
+    base = Image.composite(Image.new('RGB', (W, H), (230, 150, 140)), base, cl.filter(ImageFilter.GaussianBlur(16)).point(lambda v: v * 0.5)); d = ImageDraw.Draw(base)
+    for x in range(0, W, 5): h_ = 34 + 22 * math.sin(x * 0.04) + random.randint(0, 18); d.rectangle([x, hz - h_, x + 5, hz], fill=(104, 86, 112))
+    for x in range(0, W, 3): h_ = 14 + random.randint(0, 16) + (26 if (x // 60) % 3 == 0 else 0); d.rectangle([x, hz - h_, x + 3, hz + 6], fill=(66, 52, 70))
+    for _ in range(50): x = random.randrange(W); y = hz - random.randint(6, 40); d.rectangle([x, y, x + 3, y + 4], fill=(255, 196, 110))
+    # --- the tower: line work, so the sky shows through the lattice ---
+    T = Image.new('RGBA', (W, H), (0, 0, 0, 0)); td = ImageDraw.Draw(T); ink = (46, 32, 36, 255); lit = (236, 160, 104, 255)
+    cx, foot, Ht = int(W * 0.42), hz + 2, 860
+    def hw(h): return Ht * 0.215 * math.exp(-h * 3.25) + Ht * 0.004
+    Y = lambda h: foot - h * Ht
+    def legw(h): return hw(h) * (0.36 - 0.22 * h / 0.38)
+    for s_ in (-1, 1):
+        hs = [i / 200 * 0.38 for i in range(201)]; outer = [(cx + s_ * hw(h), Y(h)) for h in hs]; inner = [(cx + s_ * (hw(h) - legw(h)), Y(h)) for h in hs]
+        td.line(outer, fill=ink, width=5); td.line(inner, fill=ink, width=3)
+        for i in range(0, 200, 4): td.line([outer[i], inner[min(200, i + 4)]], fill=ink, width=1); td.line([inner[i], outer[min(200, i + 4)]], fill=ink, width=1); td.line([outer[i], inner[i]], fill=ink, width=1)
+        for i in range(0, 200, 3): td.line([outer[i], (outer[i][0] - s_ * 2, outer[i][1])], fill=lit if s_ > 0 else ink, width=2)
+    # the big arch between the legs, under the first platform
+    ax = hw(0.0) - legw(0.0); td.arc([cx - ax, Y(0.15), cx + ax, Y(-0.12)], 180, 360, fill=ink, width=4); td.arc([cx - ax + 8, Y(0.14), cx + ax - 8, Y(-0.11)], 180, 360, fill=ink, width=2)
+    # between the legs above the first platform: braced panels
+    for (h0, h1) in ((0.19, 0.38),):
+        for i in range(12):
+            ha, hb = h0 + (h1 - h0) * i / 12, h0 + (h1 - h0) * (i + 1) / 12
+            for s_ in (-1, 1): td.line([(cx + s_ * (hw(ha) - legw(ha)), Y(ha)), (cx - s_ * (hw(hb) - legw(hb)), Y(hb))], fill=ink, width=1)
+    # upper shaft: two edges + X bracing, narrowing to the top
+    hs = [0.38 + i / 300 * 0.54 for i in range(301)]; Lx = [(cx - hw(h), Y(h)) for h in hs]; Rx = [(cx + hw(h), Y(h)) for h in hs]
+    td.line(Lx, fill=ink, width=4); td.line(Rx, fill=ink, width=4)
+    for i in range(0, 300, 6): td.line([Lx[i], Rx[min(300, i + 6)]], fill=ink, width=1); td.line([Rx[i], Lx[min(300, i + 6)]], fill=ink, width=1)
+    for i in range(0, 300, 4): td.line([Rx[i], (Rx[i][0] - 2, Rx[i][1])], fill=lit, width=2)
+    # platforms with railings, the top cupola and antenna
+    for h, th in ((0.19, 14), (0.38, 11), (0.92, 7)):
+        w_ = hw(h) + 14; td.rectangle([cx - w_, Y(h) - th, cx + w_, Y(h)], fill=ink); td.line([(cx - w_, Y(h) - th - 7), (cx + w_, Y(h) - th - 7)], fill=ink, width=1)
+        for x in range(int(cx - w_), int(cx + w_), 5): td.line([(x, Y(h) - th - 7), (x, Y(h) - th)], fill=ink, width=1)
+        td.line([(cx - w_, Y(h)), (cx + w_, Y(h))], fill=lit, width=1)
+    td.rectangle([cx - 6, Y(0.92) - 30, cx + 6, Y(0.92) - 7], fill=ink); td.line([(cx, Y(0.92) - 30), (cx, Y(1.0))], fill=ink, width=3)
+    for _ in range(14): x = cx + random.randint(-int(hw(0.19)), int(hw(0.19))); td.ellipse([x - 2, Y(0.19) - 9, x + 2, Y(0.19) - 5], fill=(255, 210, 130, 255))   # lamps on the first deck
+    T = T.filter(ImageFilter.GaussianBlur(0.6)); base.alpha_composite(T) if base.mode == 'RGBA' else None
+    base = base.convert('RGBA'); base.alpha_composite(T); base = base.convert('RGB'); d = ImageDraw.Draw(base)
+    # the Seine: darker, bluer reflection of everything above the horizon, rippled
+    arr = np.asarray(base).astype(np.float32)
+    for y in range(hz, H):
+        t = (y - hz) / (H - hz); sy = max(0, hz - 1 - int((y - hz) * 1.3)); sh = int(5 * math.sin(y * 0.9))
+        row = np.roll(arr[sy], sh, axis=0); arr[y] = row * (0.5 - 0.22 * t) + np.array([20, 26, 46]) * (0.5 + 0.22 * t)
+    for y in range(hz, H, 7):
+        for _ in range(6): x = random.randrange(int(W * 0.5), W); arr[y:y + 2, x:x + random.randint(14, 40)] = [250, 200, 140]   # sun glints
+    arr[hz - 3:hz + 6] = [60, 46, 56]; base = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
+    # paint it: short strokes picking the colour underneath (skip the tower lines so they stay readable)
+    tm = T.getchannel('A').point(lambda v: 255 if v > 20 else 0).filter(ImageFilter.MaxFilter(3)); ref = base.filter(ImageFilter.GaussianBlur(1.2)); out = base.copy(); od = ImageDraw.Draw(out); hgt = Image.new('L', (W, H), 128); hd = ImageDraw.Draw(hgt)
+    for _ in range(60000):
+        x, y = random.randrange(W), random.randrange(H)
+        if tm.getpixel((x, y)): continue
+        c = tuple(max(0, min(255, v + random.randint(-8, 8))) for v in ref.getpixel((x, y))); L_ = random.randint(6, 16) if y < hz else random.randint(10, 22); a = random.uniform(-0.35, 0.35)
+        x2, y2 = x + math.cos(a) * L_, y + math.sin(a) * L_ * 0.4; w_ = random.randint(3, 5); od.line([(x, y), (x2, y2)], fill=c, width=w_); hd.line([(x, y), (x2, y2)], fill=random.randint(150, 225), width=w_)
+    out = Image.blend(out, base, 0.3); arr = np.asarray(out).astype(np.float32); yy, xx = np.mgrid[0:H, 0:W]
+    arr *= (1 - 0.25 * np.clip(((xx / W - 0.5) ** 2 + (yy / H - 0.5) ** 2) * 2.4, 0, 1))[..., None]; arr = arr * [1.0, 0.97, 0.88] + [8, 6, 0]
+    Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).save('tex/painting.png')
+    cw = np.asarray(hgt).astype(np.float32) + np.sin(xx * 1.4) * np.sin(yy * 1.4) * 10; Image.fromarray(np.clip(cw, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8)).save('tex/painting_h.png')
+painting(); print('painting ok')
