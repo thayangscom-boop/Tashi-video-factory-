@@ -1,0 +1,107 @@
+[
+ {
+  "id": "l01",
+  "who": "N",
+  "text": "He dug up a dead pope, dressed him in his robes, and put him on trial."
+ },
+ {
+  "id": "l02",
+  "who": "N",
+  "text": "You see, it's 897 in Rome, and the new pope has a serious grudge against an old one.",
+  "say": "You see, it's eight ninety-seven in Rome, and the new pope has a serious grudge against an old one."
+ },
+ {
+  "id": "l03",
+  "who": "N",
+  "text": "The old pope is dead. That's not going to stop him."
+ },
+ {
+  "id": "l04",
+  "who": "N",
+  "text": "So he has the body dug up, carried into the great church, and propped up on a throne."
+ },
+ {
+  "id": "l04b",
+  "who": "N",
+  "text": "He's been in the ground for months."
+ },
+ {
+  "id": "l05",
+  "who": "N",
+  "text": "Full robes and all. Nobody wants the seat next to him."
+ },
+ {
+  "id": "l06",
+  "who": "N",
+  "text": "Then the trial begins, and he shouts the charges right at the corpse."
+ },
+ {
+  "id": "l07",
+  "who": "N",
+  "text": "You broke the rules! You took a throne that was never yours!",
+  "speaker": "pope",
+  "quote": [
+   0,
+   10
+  ],
+  "say": "You broke the rules! You took a throne that was never yours!"
+ },
+ {
+  "id": "l08",
+  "who": "N",
+  "text": "But the corpse doesn't answer. So a terrified young deacon stands behind it and answers for him."
+ },
+ {
+  "id": "l09",
+  "who": "N",
+  "text": "It's not going well. At all."
+ },
+ {
+  "id": "l10",
+  "who": "N",
+  "text": "Guilty. On every charge."
+ },
+ {
+  "id": "l11",
+  "who": "N",
+  "text": "So they strip off the robes, cut off the three fingers he used for blessings,"
+ },
+ {
+  "id": "l12",
+  "who": "N",
+  "text": "and throw the body into the river."
+ },
+ {
+  "id": "l13",
+  "who": "N",
+  "text": "Everything he ever did as pope? Cancelled."
+ },
+ {
+  "id": "l14",
+  "who": "N",
+  "text": "But here's the thing. Rome is horrified."
+ },
+ {
+  "id": "l15",
+  "who": "N",
+  "text": "The body is pulled out of the river, and people start whispering about miracles."
+ },
+ {
+  "id": "l16",
+  "who": "N",
+  "text": "Within months, an angry crowd drags the pope who held the trial off to prison, where he's strangled.",
+  "seed": 41,
+  "say": "Within months, an angry crowd drags the pope who held the trial off to prison, where he's strangled."
+ },
+ {
+  "id": "l17",
+  "who": "N",
+  "text": "The next popes give the old one a proper burial, and ban putting dead people on trial. Forever.",
+  "seed": 23
+ },
+ {
+  "id": "l18",
+  "who": "N",
+  "text": "Which means someone, at some point, had to write that rule down."
+ }
+]

@@ -1,0 +1,8 @@
+out/
+cards_png/
+review/sheet_cells/
+review/sets/
+review/speed/
+review/posetest/
+review/*.log
+scene/cards/

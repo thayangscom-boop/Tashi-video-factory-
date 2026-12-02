@@ -1,0 +1,440 @@
+{
+ "STATES": {
+  "digger1_push_strain": {
+   "who": "digger1",
+   "pose": "push",
+   "face": "strain",
+   "blink": true
+  },
+  "digger2_push_strain": {
+   "who": "digger2",
+   "pose": "push",
+   "face": "strain",
+   "blink": true
+  },
+  "pope_hold_up_evil_L": {
+   "who": "pope",
+   "pose": "hold_up",
+   "face": "evil",
+   "dir": -1,
+   "blink": true
+  },
+  "dead_sit_chair_ko_side_L": {
+   "who": "dead",
+   "pose": "sit_chair",
+   "face": "ko",
+   "view": "side",
+   "dir": -1
+  },
+  "bishop1_sit_chair_disgust_side_L": {
+   "who": "bishop1",
+   "pose": "sit_chair",
+   "face": "disgust",
+   "view": "side",
+   "dir": -1
+  },
+  "bishop2_sit_chair_sus_side": {
+   "who": "bishop2",
+   "pose": "sit_chair",
+   "face": "sus",
+   "view": "side"
+  },
+  "bishop3_sit_chair_sick_side_L": {
+   "who": "bishop3",
+   "pose": "sit_chair",
+   "face": "sick",
+   "view": "side",
+   "dir": -1
+  },
+  "pope_point_out_rage_back": {
+   "who": "pope",
+   "pose": "point_out",
+   "face": "rage",
+   "view": "back"
+  },
+  "bishop1_sit_chair_sus_side_L": {
+   "who": "bishop1",
+   "pose": "sit_chair",
+   "face": "sus",
+   "view": "side",
+   "dir": -1
+  },
+  "bishop3_sit_chair_disgust_side_L": {
+   "who": "bishop3",
+   "pose": "sit_chair",
+   "face": "disgust",
+   "view": "side",
+   "dir": -1
+  },
+  "pope_hands_hips_evil": {
+   "who": "pope",
+   "pose": "hands_hips",
+   "face": "evil",
+   "blink": true
+  },
+  "pope_hands_hips_rage": {
+   "who": "pope",
+   "pose": "hands_hips",
+   "face": "rage",
+   "blink": true
+  },
+  "digger1_heave_strain": {
+   "who": "digger1",
+   "pose": "heave",
+   "face": "strain",
+   "blink": true
+  },
+  "digger2_reach_up_disgust": {
+   "who": "digger2",
+   "pose": "reach_up",
+   "face": "disgust",
+   "blink": true
+  },
+  "pope_point_out_evil_L": {
+   "who": "pope",
+   "pose": "point_out",
+   "face": "evil",
+   "dir": -1,
+   "blink": true
+  },
+  "digger1_walk0_strain": {
+   "who": "digger1",
+   "pose": "walk0",
+   "face": "strain"
+  },
+  "digger1_walk1_strain": {
+   "who": "digger1",
+   "pose": "walk1",
+   "face": "strain"
+  },
+  "digger2_walk0_sick": {
+   "who": "digger2",
+   "pose": "walk0",
+   "face": "sick"
+  },
+  "digger2_walk1_sick": {
+   "who": "digger2",
+   "pose": "walk1",
+   "face": "sick"
+  },
+  "deadplain_stand_ko": {
+   "who": "deadplain",
+   "pose": "stand",
+   "face": "ko",
+   "blink": true
+  },
+  "digger2_dust_sick": {
+   "who": "digger2",
+   "pose": "dust",
+   "face": "sick",
+   "blink": true
+  },
+  "deacon_hand_mouth_eek": {
+   "who": "deacon",
+   "pose": "hand_mouth",
+   "face": "eek",
+   "blink": true
+  },
+  "bishop1_hand_mouth_sick": {
+   "who": "bishop1",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": true
+  },
+  "bishop3_flinch_disgust": {
+   "who": "bishop3",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": true
+  },
+  "bishop2_sit_chair_sus_side_L": {
+   "who": "bishop2",
+   "pose": "sit_chair",
+   "face": "sus",
+   "view": "side",
+   "dir": -1
+  },
+  "bishop3_sit_chair_sus_side_L": {
+   "who": "bishop3",
+   "pose": "sit_chair",
+   "face": "sus",
+   "view": "side",
+   "dir": -1
+  },
+  "pope_point_out_rage": {
+   "who": "pope",
+   "pose": "point_out",
+   "face": "rage",
+   "blink": true
+  },
+  "pope_point_out_rage_t": {
+   "who": "pope",
+   "pose": "point_out",
+   "face": "rage",
+   "talk": true
+  },
+  "deacon_hand_mouth_terrified": {
+   "who": "deacon",
+   "pose": "hand_mouth",
+   "face": "terrified",
+   "blink": true
+  },
+  "deacon_hand_mouth_eek_t": {
+   "who": "deacon",
+   "pose": "hand_mouth",
+   "face": "eek",
+   "talk": true
+  },
+  "deacon_flinch_terrified": {
+   "who": "deacon",
+   "pose": "flinch",
+   "face": "terrified",
+   "blink": true
+  },
+  "bishop2_hand_mouth_awkward": {
+   "who": "bishop2",
+   "pose": "hand_mouth",
+   "face": "awkward",
+   "blink": true
+  },
+  "bishop1_sit_chair_bruh_side": {
+   "who": "bishop1",
+   "pose": "sit_chair",
+   "face": "bruh",
+   "view": "side"
+  },
+  "pope_point_up_evil": {
+   "who": "pope",
+   "pose": "point_up",
+   "face": "evil",
+   "blink": true
+  },
+  "bishop1_sit_chair_jawdrop_side_L": {
+   "who": "bishop1",
+   "pose": "sit_chair",
+   "face": "jawdrop",
+   "view": "side",
+   "dir": -1
+  },
+  "bishop2_sit_chair_eek_side": {
+   "who": "bishop2",
+   "pose": "sit_chair",
+   "face": "eek",
+   "view": "side"
+  },
+  "bishop3_sit_chair_awkward_side_L": {
+   "who": "bishop3",
+   "pose": "sit_chair",
+   "face": "awkward",
+   "view": "side",
+   "dir": -1
+  },
+  "digger2_hold_up_smug": {
+   "who": "digger2",
+   "pose": "hold_up",
+   "face": "smug",
+   "blink": true
+  },
+  "bishop3_hand_mouth_sick": {
+   "who": "bishop3",
+   "pose": "hand_mouth",
+   "face": "sick",
+   "blink": true
+  },
+  "bishop2_flinch_disgust": {
+   "who": "bishop2",
+   "pose": "flinch",
+   "face": "disgust",
+   "blink": true
+  },
+  "digger1_push_evil": {
+   "who": "digger1",
+   "pose": "push",
+   "face": "evil",
+   "blink": true
+  },
+  "digger2_heave_strain": {
+   "who": "digger2",
+   "pose": "heave",
+   "face": "strain",
+   "blink": true
+  },
+  "pope_dust_smug": {
+   "who": "pope",
+   "pose": "dust",
+   "face": "smug",
+   "blink": true
+  },
+  "pope_cool_smug": {
+   "who": "pope",
+   "pose": "cool",
+   "face": "smug",
+   "blink": true
+  },
+  "crowd1_hand_mouth_terrified": {
+   "who": "crowd1",
+   "pose": "hand_mouth",
+   "face": "terrified",
+   "blink": true
+  },
+  "crowd2_flinch_wail": {
+   "who": "crowd2",
+   "pose": "flinch",
+   "face": "wail",
+   "blink": true
+  },
+  "crowd3_hand_mouth_eek": {
+   "who": "crowd3",
+   "pose": "hand_mouth",
+   "face": "eek",
+   "blink": true
+  },
+  "fisher_stand_sus": {
+   "who": "fisher",
+   "pose": "stand",
+   "face": "sus",
+   "blink": true
+  },
+  "crowd2_flinch_jawdrop": {
+   "who": "crowd2",
+   "pose": "flinch",
+   "face": "jawdrop",
+   "blink": true
+  },
+  "fisher_heave_strain": {
+   "who": "fisher",
+   "pose": "heave",
+   "face": "strain",
+   "blink": true
+  },
+  "crowd1_kneel_amazed": {
+   "who": "crowd1",
+   "pose": "kneel",
+   "face": "amazed",
+   "blink": true
+  },
+  "crowd2_hand_mouth_starstruck": {
+   "who": "crowd2",
+   "pose": "hand_mouth",
+   "face": "starstruck",
+   "blink": true
+  },
+  "crowd3_kneel_amazed": {
+   "who": "crowd3",
+   "pose": "kneel",
+   "face": "amazed",
+   "blink": true
+  },
+  "fisher_hands_hips_sus": {
+   "who": "fisher",
+   "pose": "hands_hips",
+   "face": "sus",
+   "blink": true
+  },
+  "crowd1_walk0_rage": {
+   "who": "crowd1",
+   "pose": "walk0",
+   "face": "rage"
+  },
+  "crowd1_walk1_rage": {
+   "who": "crowd1",
+   "pose": "walk1",
+   "face": "rage"
+  },
+  "crowd2_walk0_rage": {
+   "who": "crowd2",
+   "pose": "walk0",
+   "face": "rage"
+  },
+  "crowd2_walk1_rage": {
+   "who": "crowd2",
+   "pose": "walk1",
+   "face": "rage"
+  },
+  "crowd3_walk0_rage": {
+   "who": "crowd3",
+   "pose": "walk0",
+   "face": "rage"
+  },
+  "crowd3_walk1_rage": {
+   "who": "crowd3",
+   "pose": "walk1",
+   "face": "rage"
+  },
+  "pope_flinch_terrified": {
+   "who": "pope",
+   "pose": "flinch",
+   "face": "terrified",
+   "blink": true
+  },
+  "pope_stand_sad": {
+   "who": "pope",
+   "pose": "stand",
+   "face": "k:sad",
+   "blink": true
+  },
+  "bishop1_stand_sad": {
+   "who": "bishop1",
+   "pose": "stand",
+   "face": "k:sad",
+   "blink": true
+  },
+  "bishop3_stand_sad": {
+   "who": "bishop3",
+   "pose": "stand",
+   "face": "k:sad",
+   "blink": true
+  },
+  "deacon_hand_mouth_sad": {
+   "who": "deacon",
+   "pose": "hand_mouth",
+   "face": "k:sad",
+   "blink": true
+  },
+  "bishop1_finger_up_proud": {
+   "who": "bishop1",
+   "pose": "finger_up",
+   "face": "proud",
+   "blink": true
+  },
+  "bishop1_point_up_proud": {
+   "who": "bishop1",
+   "pose": "point_up",
+   "face": "proud",
+   "blink": true
+  },
+  "bishop2_cheer_happy": {
+   "who": "bishop2",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": true
+  },
+  "bishop3_cheer_happy": {
+   "who": "bishop3",
+   "pose": "cheer",
+   "face": "k:happy",
+   "blink": true
+  },
+  "deacon_write_tired": {
+   "who": "deacon",
+   "pose": "write",
+   "face": "tired",
+   "blink": true
+  }
+ },
+ "CAST": {
+  "pope": 1.82,
+  "dead": 1.66,
+  "deadplain": 1.66,
+  "deacon": 1.6,
+  "bishop1": 1.76,
+  "bishop2": 1.8,
+  "bishop3": 1.84,
+  "digger1": 1.86,
+  "digger2": 1.74,
+  "crowd1": 1.78,
+  "crowd2": 1.62,
+  "crowd3": 1.25,
+  "fisher": 1.76
+ }
+}
