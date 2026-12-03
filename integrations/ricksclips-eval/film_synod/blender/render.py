@@ -10,7 +10,7 @@ spec = importlib.util.spec_from_file_location('plan', os.path.join(ROOT, 'plan.p
 import world
 args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else sys.argv[1:]
 def opt(k, d=None): return args[args.index(k) + 1] if k in args else d
-SHEET = '--sheet' in args; PCT = int(opt('--pct', 25 if SHEET else 100)); SPP = int(opt('--spp', 10 if SHEET else 20)); ONLY = opt('--shots')
+SHEET = '--sheet' in args; PCT = int(opt('--pct', 25 if SHEET else 100)); SPP = int(opt('--spp', 10 if SHEET else 12)); ONLY = opt('--shots')
 sc = bpy.context.scene; M = world.build()
 # ---------- timing ----------
 WJ = json.load(open(os.path.join(ROOT, 'voice/words.json'))); WORDS = WJ['words']
