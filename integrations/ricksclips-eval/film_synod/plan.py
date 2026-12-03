@@ -40,7 +40,7 @@ SHOTS = [
   sh('s03', 'over-the-shoulder tracking', ['put', 0, 'l01'], 'BASILICA', C((-0.55, 3.9, 1.95), (0.0, 8.85, 1.6), (-0.45, 4.3, 1.9), (0.0, 8.85, 1.65), 30), 'dead',
      [corpse('ko'), a('pope', 'point_out', 'rage', POPE, view='back')]),
   # l02 context
-  sh('s04', 'aerial drone tracking', ['You', 0, 'l02'], 'BASILICA', C((0.3, -17, 8.5), (0, 8, 2.2), (0.1, -12.5, 6.0), (0, 8, 2.4), 20), 'throne',
+  sh('s04', 'aerial drone tracking', ['You', 0, 'l02'], 'BASILICA', C((0.3, -17, 7.4), (0, 8, 2.2), (0.1, -12.5, 6.0), (0, 8, 2.4), 20), 'throne',
      [corpse('ko'), *bishops(('sus', 'sus', 'disgust')), a('pope', 'hands_hips', 'evil', POPE), a('bishop2', 'sit_chair', 'sus', BL[0], view='side')]),
   sh('s05', 'dolly in', ['new', 0, 'l02'], 'BASILICA', C((-0.2, 3.4, 1.6), (-1.3, 6.4, 1.5), (-0.5, 4.1, 1.6), (-1.3, 6.4, 1.5), 30), 'pope', [a('pope', 'hands_hips', 'rage', POPE)]),
   # l03
