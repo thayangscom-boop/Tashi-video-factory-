@@ -271,6 +271,36 @@
    "face": "smug",
    "blink": true
   },
+  "bishop1_walk0_jawdrop": {
+   "who": "bishop1",
+   "pose": "walk0",
+   "face": "jawdrop"
+  },
+  "bishop1_walk1_jawdrop": {
+   "who": "bishop1",
+   "pose": "walk1",
+   "face": "jawdrop"
+  },
+  "bishop2_walk0_sick": {
+   "who": "bishop2",
+   "pose": "walk0",
+   "face": "sick"
+  },
+  "bishop2_walk1_sick": {
+   "who": "bishop2",
+   "pose": "walk1",
+   "face": "sick"
+  },
+  "bishop3_walk0_sus": {
+   "who": "bishop3",
+   "pose": "walk0",
+   "face": "sus"
+  },
+  "bishop3_walk1_sus": {
+   "who": "bishop3",
+   "pose": "walk1",
+   "face": "sus"
+  },
   "crowd1_hand_mouth_terrified": {
    "who": "crowd1",
    "pose": "hand_mouth",

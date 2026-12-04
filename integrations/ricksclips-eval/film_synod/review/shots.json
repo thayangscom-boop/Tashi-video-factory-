@@ -1,273 +1,308 @@
 {
  "fps": 30,
- "frames": 1805,
- "end": 60.167,
+ "frames": 1926,
+ "end": 64.205,
  "shots": [
   {
    "id": "s01",
    "move": "dolly in",
    "place": "CRYPT",
    "t0": 0.0,
-   "t1": 0.98
+   "t1": 1.04
   },
   {
    "id": "s02",
    "move": "low-angle tracking",
    "place": "BASILICA",
-   "t0": 0.98,
-   "t1": 1.98
+   "t0": 1.04,
+   "t1": 2.1
   },
   {
    "id": "s03",
    "move": "over-the-shoulder tracking",
    "place": "BASILICA",
-   "t0": 1.98,
-   "t1": 3.085
+   "t0": 2.1,
+   "t1": 3.286
   },
   {
    "id": "s04",
    "move": "aerial drone tracking",
    "place": "BASILICA",
-   "t0": 3.085,
-   "t1": 5.165
+   "t0": 3.286,
+   "t1": 5.266
   },
   {
    "id": "s05",
    "move": "dolly in",
    "place": "BASILICA",
-   "t0": 5.165,
-   "t1": 7.441000000000001
+   "t0": 5.266,
+   "t1": 7.285
   },
   {
    "id": "s06",
    "move": "rack focus",
    "place": "BASILICA",
-   "t0": 7.441000000000001,
-   "t1": 8.901
+   "t0": 7.285,
+   "t1": 8.725
   },
   {
    "id": "s07",
    "move": "dolly zoom",
    "place": "BASILICA",
-   "t0": 8.901,
-   "t1": 10.289
+   "t0": 8.725,
+   "t1": 10.251999999999999
   },
   {
    "id": "s08",
    "move": "side tracking",
    "place": "CRYPT",
-   "t0": 10.289,
-   "t1": 11.568999999999999
+   "t0": 10.251999999999999,
+   "t1": 11.732
   },
   {
    "id": "s09",
    "move": "side tracking",
    "place": "BASILICA",
-   "t0": 11.568999999999999,
-   "t1": 12.729
+   "t0": 11.732,
+   "t1": 13.132
   },
   {
    "id": "s10",
    "move": "crane down",
    "place": "BASILICA",
-   "t0": 12.729,
-   "t1": 13.734
+   "t0": 13.132,
+   "t1": 14.311
   },
   {
    "id": "s11",
    "move": "macro product tracking",
    "place": "BASILICA",
-   "t0": 13.734,
-   "t1": 15.238999999999999
+   "t0": 14.311,
+   "t1": 14.751
   },
   {
    "id": "s12",
    "move": "crane up",
    "place": "BASILICA",
-   "t0": 15.238999999999999,
-   "t1": 16.259
+   "t0": 14.751,
+   "t1": 16.031000000000002
   },
   {
    "id": "s13",
    "move": "side tracking",
    "place": "BASILICA",
-   "t0": 16.259,
-   "t1": 17.886000000000003
+   "t0": 16.031000000000002,
+   "t1": 17.939
   },
   {
    "id": "s14",
    "move": "front tracking",
    "place": "BASILICA",
-   "t0": 17.886000000000003,
-   "t1": 19.626
+   "t0": 17.939,
+   "t1": 19.259
   },
   {
    "id": "s15",
    "move": "handheld",
    "place": "BASILICA",
-   "t0": 19.626,
-   "t1": 22.054000000000002
+   "t0": 19.259,
+   "t1": 20.882
   },
   {
    "id": "s16",
    "move": "dolly in",
    "place": "BASILICA",
-   "t0": 22.054000000000002,
-   "t1": 23.154
+   "t0": 20.882,
+   "t1": 22.022000000000002
   },
   {
    "id": "s17",
    "move": "over-the-shoulder tracking",
    "place": "BASILICA",
-   "t0": 23.154,
-   "t1": 25.014000000000003
+   "t0": 22.022000000000002,
+   "t1": 24.206
   },
   {
    "id": "s18",
    "move": "dolly zoom",
    "place": "BASILICA",
-   "t0": 25.014000000000003,
-   "t1": 26.314
+   "t0": 24.206,
+   "t1": 25.286
   },
   {
    "id": "s19",
    "move": "dolly in",
    "place": "BASILICA",
-   "t0": 26.314,
-   "t1": 29.465
+   "t0": 25.286,
+   "t1": 27.309
   },
   {
    "id": "s20",
    "move": "side tracking",
    "place": "BASILICA",
-   "t0": 29.465,
-   "t1": 30.885
+   "t0": 27.309,
+   "t1": 28.749000000000002
   },
   {
    "id": "s21",
    "move": "dolly in",
    "place": "BASILICA",
-   "t0": 30.885,
-   "t1": 31.795
+   "t0": 28.749000000000002,
+   "t1": 29.706
   },
   {
    "id": "s22",
    "move": "crane down",
    "place": "BASILICA",
-   "t0": 31.795,
-   "t1": 32.175
+   "t0": 29.706,
+   "t1": 30.286
   },
   {
    "id": "s23",
    "move": "crane up",
    "place": "BASILICA",
-   "t0": 32.175,
-   "t1": 33.595
+   "t0": 30.286,
+   "t1": 31.379
   },
   {
    "id": "s24",
    "move": "front tracking",
    "place": "BASILICA",
-   "t0": 33.595,
-   "t1": 35.394999999999996
+   "t0": 31.379,
+   "t1": 33.439
   },
   {
    "id": "s25",
    "move": "handheld",
    "place": "BASILICA",
-   "t0": 35.394999999999996,
-   "t1": 37.013
+   "t0": 33.439,
+   "t1": 34.763
   },
   {
    "id": "s26",
    "move": "low-angle tracking",
    "place": "RIVER",
-   "t0": 37.013,
-   "t1": 38.635
+   "t0": 34.763,
+   "t1": 36.461
   },
   {
    "id": "s27",
    "move": "dolly in",
    "place": "BASILICA",
-   "t0": 38.635,
-   "t1": 40.887
+   "t0": 36.461,
+   "t1": 38.891
+  },
+  {
+   "id": "s27a",
+   "move": "orbit",
+   "place": "BASILICA",
+   "t0": 38.891,
+   "t1": 40.699999999999996
+  },
+  {
+   "id": "s27b",
+   "move": "aerial drone tracking",
+   "place": "BASILICA",
+   "t0": 40.699999999999996,
+   "t1": 42.559999999999995
+  },
+  {
+   "id": "s27c",
+   "move": "dolly in",
+   "place": "BASILICA",
+   "t0": 42.559999999999995,
+   "t1": 43.98
+  },
+  {
+   "id": "s27d",
+   "move": "over-the-shoulder tracking",
+   "place": "BASILICA",
+   "t0": 43.98,
+   "t1": 45.419999999999995
+  },
+  {
+   "id": "s27e",
+   "move": "front tracking",
+   "place": "BASILICA",
+   "t0": 45.419999999999995,
+   "t1": 47.573
   },
   {
    "id": "s28",
    "move": "front tracking",
    "place": "RIVER",
-   "t0": 40.887,
-   "t1": 42.067
+   "t0": 47.573,
+   "t1": 47.733
   },
   {
    "id": "s29",
    "move": "dolly zoom",
    "place": "RIVER",
-   "t0": 42.067,
-   "t1": 43.556999999999995
+   "t0": 47.733,
+   "t1": 49.323
   },
   {
    "id": "s30",
    "move": "side tracking",
    "place": "RIVER",
-   "t0": 43.556999999999995,
-   "t1": 44.957
+   "t0": 49.323,
+   "t1": 50.403
   },
   {
    "id": "s31",
    "move": "crane down",
    "place": "RIVER",
-   "t0": 44.957,
-   "t1": 46.870999999999995
+   "t0": 50.403,
+   "t1": 51.949999999999996
   },
   {
    "id": "s32",
    "move": "rear tracking",
    "place": "BASILICA",
-   "t0": 46.870999999999995,
-   "t1": 49.531
+   "t0": 51.949999999999996,
+   "t1": 54.21
   },
   {
    "id": "s33",
    "move": "dolly out",
    "place": "CELL",
-   "t0": 49.531,
-   "t1": 50.974999999999994
+   "t0": 54.21,
+   "t1": 55.433
   },
   {
    "id": "s34",
    "move": "crane down",
    "place": "CRYPT",
-   "t0": 50.974999999999994,
-   "t1": 53.195
+   "t0": 55.433,
+   "t1": 57.193
   },
   {
    "id": "s35",
    "move": "low-angle tracking",
    "place": "BASILICA",
-   "t0": 53.195,
-   "t1": 54.875
+   "t0": 57.193,
+   "t1": 59.233
   },
   {
    "id": "s36",
    "move": "crane up",
    "place": "BASILICA",
-   "t0": 54.875,
-   "t1": 55.647
+   "t0": 59.233,
+   "t1": 60.065
   },
   {
    "id": "s37",
    "move": "dolly in",
    "place": "BASILICA",
-   "t0": 55.647,
-   "t1": 57.027
+   "t0": 60.065,
+   "t1": 60.964999999999996
   },
   {
    "id": "s38",
    "move": "macro product tracking",
    "place": "BASILICA",
-   "t0": 57.027,
-   "t1": 60.167
+   "t0": 60.964999999999996,
+   "t1": 64.205
   }
  ]
 }

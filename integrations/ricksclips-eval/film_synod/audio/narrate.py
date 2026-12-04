@@ -7,6 +7,6 @@ os.makedirs('voice/lines', exist_ok=True)
 model = ChatterboxTTS.from_pretrained(device='cpu')
 for ln in [l for l in LINES if l.get('who', 'N') == 'N' and (len(sys.argv) < 3 or l['id'] in sys.argv[2].split(','))]:
     torch.manual_seed(ln.get('seed', 7))
-    wav = model.generate(ln['say'] if 'say' in ln else ln['text'], exaggeration=0.72, cfg_weight=0.3)   # reference pace: fast, punchy (cfg 0.3 = quicker delivery)
+    wav = model.generate(ln['say'] if 'say' in ln else ln['text'], exaggeration=0.72, cfg_weight=float(os.environ.get('CFG', 0.3)))   # reference pace: fast, punchy (cfg 0.3 = quicker delivery)
     ta.save(f"voice/lines/{ln['id']}.wav", wav, model.sr)
     print(ln['id'], round(wav.shape[-1] / model.sr, 2), 's', flush=True)

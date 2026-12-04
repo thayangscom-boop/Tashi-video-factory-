@@ -7,3 +7,5 @@ review/posetest/
 review/*.log
 scene/cards/
 review/spp/
+voice/v1/
+review/s38_*.jpg

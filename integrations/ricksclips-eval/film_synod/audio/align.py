@@ -5,7 +5,7 @@ from scipy.signal import resample_poly
 from faster_whisper import WhisperModel
 SR = 48000
 LINES = json.load(open('voice/lines.json'))
-GAP = {'start': 0.02, 'l01': 0.3, 'l03': 0.3, 'l04b': 0.25, 'l05': 0.3, 'l08': 0.25, 'l09': 0.35, 'l11': 0.2, 'l14': 0.3, 'l15': 0.3, 'l10': 0.3, 'l12': 0.3, 'l13': 0.3, 'l16': 0.3, 'l17': 0.3}   # reference pacing: no pauses between sentences (gaps come only from trimmed breaths, about 0.08 s)
+GAP = {'start': 0.02, 'l01': 0.3, 'l03': 0.3, 'l04b': 0.25, 'l05': 0.3, 'l08': 0.25, 'l09': 0.35, 'l11': 0.2, 'l14': 0.3, 'l15': 0.3, 'l10': 0.3, 'l12': 0.3, 'l13': 0.3, 'l16': 0.3, 'l17': 0.3, 'l13q': 0.35, 'l13w': 0.3}   # reference pacing: no pauses between sentences (gaps come only from trimmed breaths, about 0.08 s)
 def load(p):
     a, sr = sf.read(p, dtype='float32'); a = a if a.ndim == 1 else a.mean(1)
     a = resample_poly(a, SR, sr).astype(np.float32)

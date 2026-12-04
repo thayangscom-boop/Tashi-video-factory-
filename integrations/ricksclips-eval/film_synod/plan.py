@@ -49,25 +49,25 @@ SHOTS = [
   # l04
   sh('s08', 'side tracking', ['So', 0, 'l04'], 'CRYPT', C((CX - 2.2, CY - 1.7, 1.3), (CX - 0.2, CY + 1.4, 0.8), (CX - 0.9, CY - 2.0, 1.3), (CX + 0.4, CY + 1.4, 0.8), 24), 'digger1',
      [a('digger1', 'heave', 'strain', (CX - 0.55, CY + 0.85, 0)), a('digger2', 'reach_up', 'disgust', (CX + 0.75, CY + 0.9, 0)), a('pope', 'point_out', 'evil', (CX + 1.7, CY + 0.2, 0), dir=-1)], lid=(0.5, 1.0)),
-  sh('s09', 'side tracking', ['carried', 0, 'l04'], 'BASILICA', C((3.4, -5.0, 1.35), (0, -3.0, 1.2), (3.4, -1.0, 1.35), (0, 1.0, 1.2), 26), 'dead',
+  sh('s09', 'side tracking', ['dragged', 0, 'l04'], 'BASILICA', C((3.4, -5.0, 1.35), (0, -3.0, 1.2), (3.4, -1.0, 1.35), (0, 1.0, 1.2), 26), 'dead',
      [walk('digger1', 'strain', (-0.65, -4.6, 0), (-0.65, 0.8, 0), 6), walk('digger2', 'sick', (0.7, -4.3, 0), (0.7, 1.1, 0), 6), a('deadplain', 'stand', 'ko', (0.0, -4.45, 0.95), rot=90, to=(0.0, 0.95, 0.95))]),
   sh('s10', 'crane down', ['propped', 0, 'l04'], 'BASILICA', C((1.5, 5.6, 3.2), (0, 9.0, 1.6), (1.25, 6.25, 1.9), (0, 9.0, 1.7), 26), 'dead',
      [corpse('ko'), a('digger1', 'push', 'strain', (-0.95, 8.55, 0.9)), a('digger2', 'dust', 'sick', (1.0, 8.5, 0.9))]),
   sh('s11', 'macro product tracking', ["He's", 0, 'l04b'], 'BASILICA', C((0.2, 7.85, 2.12), (0, 8.85, 2.1), (0.12, 8.1, 2.12), (0, 8.85, 2.12), 45), 'dead', [corpse('ko')], macro=True),
   # l05
-  sh('s12', 'crane up', ['Full', 0, 'l05'], 'BASILICA', C((0.3, 6.5, 1.0), (0, 9.0, 1.7), (0.4, 6.2, 2.5), (0, 9.0, 2.3), 26), 'dead', [corpse('ko'), a('deacon', 'hand_mouth', 'eek', DEAC)]),
+  sh('s12', 'crane up', ['ground', 0, 'l04b'], 'BASILICA', C((0.3, 6.5, 1.0), (0, 9.0, 1.7), (0.4, 6.2, 2.5), (0, 9.0, 2.3), 26), 'dead', [corpse('ko'), a('deacon', 'hand_mouth', 'eek', DEAC)]),
   sh('s13', 'side tracking', ['Nobody', 0, 'l05'], 'BASILICA', C((1.0, 3.0, 1.2), (3.0, 4.4, 0.95), (1.0, 4.6, 1.2), (3.0, 5.8, 0.95), 28), 'bishop1',
      [a('bishop1', 'hand_mouth', 'sick', BR[2]), a('bishop3', 'flinch', 'disgust', BR[1]), a('bishop2', 'sit_chair', 'sus', (3.0, 0.5, 0), view='side', dir=-1)]),
   # l06
   sh('s14', 'front tracking', ['Then', 0, 'l06'], 'BASILICA', C((0, -3.2, 2.2), (0, 7.0, 1.6), (0, -1.5, 2.0), (0, 7.0, 1.6), 22), 'pope',
      [corpse('ko'), *bishops(('sus', 'sus', 'sus')), a('pope', 'point_out', 'rage', POPE), a('bishop2', 'sit_chair', 'sus', BL[0], view='side')]),
-  sh('s15', 'handheld', ['shouts', 0, 'l06'], 'BASILICA', C((-0.1, 4.3, 1.5), (-1.3, 6.4, 1.55), (-0.15, 4.4, 1.5), (-1.3, 6.4, 1.55), 28), 'pope', [a('pope', 'point_out', 'rage', POPE)], hand=0.6),
+  sh('s15', 'handheld', ['screams', 0, 'l06'], 'BASILICA', C((-0.1, 4.3, 1.5), (-1.3, 6.4, 1.55), (-0.15, 4.4, 1.5), (-1.3, 6.4, 1.55), 28), 'pope', [a('pope', 'point_out', 'rage', POPE)], hand=0.6),
   # l07 the quote (pope lip-syncs)
   sh('s16', 'dolly in', ['You', 0, 'l07'], 'BASILICA', C((-0.5, 3.6, 1.6), (-1.3, 6.4, 1.55), (-0.75, 4.3, 1.6), (-1.3, 6.4, 1.57), 30), 'pope', [a('pope', 'point_out', 'rage', POPE, talk=True)]),
   sh('s17', 'over-the-shoulder tracking', ['You', 1, 'l07'], 'BASILICA', C((-0.65, 4.0, 1.95), (0.0, 8.85, 1.6), (-0.5, 4.45, 1.9), (0.0, 8.85, 1.65), 30), 'dead', [corpse('ko'), a('pope', 'point_out', 'rage', POPE, view='back')]),
   # l08
-  sh('s18', 'dolly zoom', ['But', 0, 'l08'], 'BASILICA', C((0, 7.7, 1.95), (0, 8.85, 1.95), (0, 6.5, 1.95), (0, 8.85, 1.95), 40, 26), 'dead', [corpse('ko')]),
-  sh('s19', 'dolly in', ['So', 0, 'l08'], 'BASILICA', C((0.55, 7.15, 1.6), (0.98, 9.3, 1.4), (0.72, 7.6, 1.55), (0.98, 9.3, 1.45), 34), 'deacon',
+  sh('s18', 'dolly zoom', ['The', 0, 'l08'], 'BASILICA', C((0, 7.7, 1.95), (0, 8.85, 1.95), (0, 6.5, 1.95), (0, 8.85, 1.95), 40, 26), 'dead', [corpse('ko')]),
+  sh('s19', 'dolly in', ['so', 0, 'l08'], 'BASILICA', C((0.55, 7.15, 1.6), (0.98, 9.3, 1.4), (0.72, 7.6, 1.55), (0.98, 9.3, 1.45), 34), 'deacon',
      [corpse('ko'), a('deacon', 'hand_mouth', 'terrified', DEAC), a('deacon', 'hand_mouth', 'eek', DEAC, at=['answers', 0, 'l08'], talk=True)]),
   # l09
   sh('s20', 'side tracking', ["It's", 0, 'l09'], 'BASILICA', C((0.6, 3.6, 1.7), (-0.3, 8.0, 1.45), (0.9, 4.4, 1.7), (-0.3, 8.0, 1.45), 24), 'pope',
@@ -88,6 +88,17 @@ SHOTS = [
   # l13
   sh('s27', 'dolly in', ['Everything', 0, 'l13'], 'BASILICA', C((-0.3, 3.7, 1.5), (-1.3, 6.4, 1.5), (-0.6, 4.3, 1.55), (-1.3, 6.4, 1.52), 28), 'pope',
      [a('pope', 'dust', 'smug', POPE), a('pope', 'cool', 'smug', POPE, at=['Cancelled', 0, 'l13'])]),
+  # l13q turn question
+  sh('s27a', 'orbit', ['So', 0, 'l13q'], 'BASILICA', C((1.6, 6.7, 1.6), (0, 8.85, 1.65), (0.3, 6.3, 1.6), (0, 8.85, 1.65), 26), 'dead',
+     [corpse('ko'), a('deacon', 'hand_mouth', 'eek', DEAC), a('bishop1', 'sit_chair', 'sus', BR[2], view='side', dir=-1)]),
+  # l13w the Well reveal: it's about power
+  sh('s27b', 'aerial drone tracking', ['Well', 0, 'l13w'], 'BASILICA', C((0.3, -14.0, 7.3), (0, 8, 2.0), (0.2, -10.0, 6.2), (0, 8, 2.1), 22), 'throne',
+     [corpse('ko'), *bishops(('sus', 'sus', 'disgust')), a('pope', 'point_out', 'rage', POPE), a('bishop2', 'sit_chair', 'sus', BL[0], view='side')]),
+  sh('s27c', 'dolly in', ['really', 0, 'l13w'], 'BASILICA', C((-0.4, 3.8, 1.6), (-1.3, 6.4, 1.6), (-0.65, 4.4, 1.6), (-1.3, 6.4, 1.6), 30), 'pope', [a('pope', 'point_up', 'evil', POPE)]),
+  sh('s27d', 'over-the-shoulder tracking', ['Declare', 0, 'l13w'], 'BASILICA', C((-0.55, 3.9, 1.95), (0.0, 8.85, 1.6), (-0.45, 4.4, 1.9), (0.0, 8.85, 1.65), 30), 'dead',
+     [corpse('ko'), a('pope', 'point_out', 'rage', POPE, view='back')]),
+  sh('s27e', 'front tracking', ['every', 0, 'l13w'], 'BASILICA', C((0, -5.2, 1.7), (0, 4.0, 1.4), (0, -4.2, 1.7), (0, 4.0, 1.4), 26), 'bishop3',
+     [walk('bishop1', 'jawdrop', (1.3, 3.0, 0), (1.5, -1.6, 0), 8), walk('bishop2', 'sick', (-1.3, 2.4, 0), (-1.4, -2.0, 0), 8), walk('bishop3', 'sus', (0.1, 1.6, 0), (0.1, -2.6, 0), 9), a('pope', 'hands_hips', 'evil', POPE)]),
   # l14 Rome is horrified
   sh('s28', 'front tracking', ['But', 0, 'l14'], 'RIVER', C((RX, RY - 6.2, 1.45), (RX, RY - 2.0, 1.3), (RX, RY - 5.4, 1.45), (RX, RY - 2.0, 1.3), 26), 'crowd2',
      [a('crowd1', 'hand_mouth', 'terrified', (RX - 1.4, RY - 2.4, 0)), a('crowd2', 'flinch', 'wail', (RX + 0.1, RY - 2.8, 0)), a('crowd3', 'hand_mouth', 'eek', (RX + 1.4, RY - 2.2, 0)), a('fisher', 'stand', 'sus', (RX + 2.8, RY - 1.6, 0))]),
@@ -108,7 +119,7 @@ SHOTS = [
   sh('s36', 'crane up', ['Forever', 0, 'l17'], 'BASILICA', C((0, 1.0, 1.8), (0, 8, 2.4), (0, -4.0, 6.5), (0, 8, 2.6), 20), 'throne', [a('bishop1', 'point_up', 'proud', POPE), *[a('bishop2', 'cheer', 'k:happy', BL[0]), a('bishop3', 'cheer', 'k:happy', BR[1])]]),
   # l18 the punchline: someone wrote it down
   sh('s37', 'dolly in', ['Which', 0, 'l18'], 'BASILICA', C((-6.3, -8.0, 1.7), (-7.4, -5.8, 1.15), (-6.75, -7.25, 1.5), (-7.4, -5.8, 1.1), 28), 'deacon', [a('deacon', 'write', 'tired', (-7.55, -5.45, 0))]),
-  sh('s38', 'macro product tracking', ['had', 0, 'l18'], 'BASILICA', C((-7.15, -6.55, 1.4), (-7.33, -6.03, 0.89), (-7.22, -6.4, 1.28), (-7.33, -6.03, 0.89), 40), 'decree', [], macro=True),
+  sh('s38', 'macro product tracking', ['had', 0, 'l18'], 'BASILICA', C((-7.15, -6.6, 1.42), (-7.35, -6.0, 0.79), (-7.22, -6.45, 1.3), (-7.35, -6.0, 0.79), 34), 'decree', [], macro=True),
 ]
 if __name__ == '__main__':   # export states + cast for the card baker
     os.makedirs(os.path.join(HERE, 'scene'), exist_ok=True)

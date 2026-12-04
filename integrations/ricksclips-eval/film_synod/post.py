@@ -43,11 +43,13 @@ def grade(im):   # identical to ../blender_test/grade.py (locked look)
     return Image.fromarray(np.clip(g, 0, 255).astype(np.uint8))
 def frame(f): return Image.open(f'out/frames/f_{f:04d}.jpg').convert('RGB')
 DISS = 8
-a0, a1 = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) > 2 else (0, NF - 1); os.makedirs('out/post', exist_ok=True)
+a0, a1 = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) > 2 else (0, NF - 1); NOCAP = os.environ.get('NOCAP') == '1'; POST = 'out/post_nc' if NOCAP else 'out/post'; os.makedirs(POST, exist_ok=True)
 for f in range(a0, min(a1, NF - 1) + 1):
-    fn = f'out/post/f_{f:04d}.jpg'
+    fn = f'{POST}/f_{f:04d}.jpg'
     if os.path.exists(fn) or not os.path.exists(f'out/frames/f_{f:04d}.jpg'): continue
     im = frame(f); c = max([c for c in CUTS if c <= f], default=None)
     if c is not None and f - c < DISS and os.path.exists(f'out/frames/f_{c - 1:04d}.jpg'): u = (f - c + 1) / (DISS + 1); u = u * u * (3 - 2 * u); im = Image.blend(frame(c - 1), im, u)
-    im = im.resize((OW, OH), Image.LANCZOS); im = grade(im); im = caption(im, f / FPS); im.save(fn, quality=92)
+    im = im.resize((OW, OH), Image.LANCZOS); im = grade(im)
+    if not NOCAP: im = caption(im, f / FPS)
+    im.save(fn, quality=95 if NOCAP else 92)
 print('post done', a0, a1)
