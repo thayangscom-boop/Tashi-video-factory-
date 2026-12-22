@@ -1,0 +1,2 @@
+{"name":"city-of-light","private":true,"scripts":{"build":"esbuild src/film.js --bundle --outfile=build/film.js --log-level=warning"},
+"dependencies":{"three":"0.170.0","esbuild":"^0.24.0","@fontsource/inter":"^5.0.0","@fontsource/instrument-serif":"^5.0.0"}}
